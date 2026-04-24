@@ -1,0 +1,36 @@
+Date/Time: 2026-04-23 16:22:37
+Method: GET
+StatementType: View
+MaintenanceType: Terminal
+SearchBy: TerminalSN List
+SearchValue: 181254465612|0||1|100|0|[NOT SPECIFIED]
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=TerminalSN List&p_SearchValue=181254465612|0||1|100|0|[NOT SPECIFIED]&action=ViewAdvanceTerminal
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal",
+  "recordcount": "1",
+  "data": [
+    {
+      "TerminalID": "56080",
+      "SerialNo": "181254465612",
+      "TerminalType": "ANDROID",
+      "TerminalModel": "S1F2-A",
+      "TerminalBrand": "CASTLES",
+      "TerminalStatus": "1",
+      "TerminalStatusDescription": "AVAILABLE",
+      "MerchantName": "-",
+      "TID": "-",
+      "MID": "-",
+      "IRNo": "-",
+      "ClientName": "-",
+      "Location": "STOCK ROOM",
+      "Allocation": "[NOT SPECIFIED]",
+      "AssetType": "CITAS",
+      "DeliveryDate": "2026-01-21",
+      "ReceiveDate": "2026-02-07",
+      "ReleaseDate": "1980-09-11"
+    }
+  ]
+}

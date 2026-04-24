@@ -1,0 +1,20 @@
+Date/Time: 2026-04-23 16:22:41
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Service TerminalSN History List
+SearchValue: 56080
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Service TerminalSN History List&p_SearchValue=56080&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Service TerminalSN History List",
+  "recordcount": "1",
+  "data": [
+    {
+      "ServiceNo": "59924",
+      "detail_info": "{\"MID\": \"000001000029407\", \"TID\": \"50011457\", \"IRNo\": \"DR260225-045711\", \"FSRNo\": 55092, \"SIMSN\": \"89464271826160291342\", \"FSRDate\": \"2026-02-27\", \"FSRTime\": \"10:00:00\", \"ServiceNo\": 59924, \"ActionMade\": \"NEGATIVE\", \"TerminalSN\": \"181254465612\", \"MerchantName\": \"FONESTYLE ROB LOS BANOS\", \"ReplaceSIMSN\": \"-\", \"ServiceReqDate\": \"2026-02-27\", \"ReplaceTerminalSN\": \"-\", \"ReqInstallationDate\": \"2026-02-25\", \"JobTypeStatusDescription\": \"COMPLETED\", \"ServiceJobTypeDescription\": \"INSTALLATION\"}"
+    }
+  ]
+}

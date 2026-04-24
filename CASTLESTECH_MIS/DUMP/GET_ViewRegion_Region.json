@@ -1,0 +1,24 @@
+Date/Time: 2026-04-23 18:37:50
+Method: GET
+StatementType: View
+MaintenanceType: Region
+SearchBy: Region
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Region&p_SearchValue=&action=ViewRegion
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Region",
+  "recordcount": "2",
+  "data": [
+    {
+      "RegionID": "4",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "5",
+      "Region": "PROVINCIAL"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Date/Time: 2026-04-08 8:20:59
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Merchant Current SN
+SearchValue: 1
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=Merchant Current SN&p_SearchValue=1&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"SIMID\": 2, \"SIMSN\": \"200000000002\", \"SIMStatus\": 7, \"TerminalID\": 501, \"TerminalSN\": \"100000000001\", \"TerminalStatus\": 7, \"SIMStatusDescription\": \"INSTALLED\", \"TerminalStatusDescription\": \"INSTALLED\"}"
+    }
+  ]
+}

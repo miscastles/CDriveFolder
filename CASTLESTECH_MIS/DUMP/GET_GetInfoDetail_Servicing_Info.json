@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:00
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Servicing Info
+SearchValue: 50
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Servicing Info&p_SearchValue=50&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "50|5555|SR250926-000050|BPII-250918-000104|09:25:18|09:25:18|JOHN WALNER L RUIZ|09-26-2025|JOMARI YVES MOSTAZA|09-30-2025|REYREN DE GUZMAN|-|1|SVC REQ INSTALLATION|PENDING|-|1.0 ANDROID|21F06AD24|INSTALLATION|9|NEGATIVE|12-31-2025|09:25:18|09-24-2025|09:00:00|0|09-24-2025|-|-|REYREN DE GUZMAN|-|-|-|BPII-250918-000104|9|HOLD SERVICE|0|-|0|2025-09-26|09:26:25.000000|567|CITAS|ROBERT SALAS|00-00-0000|0|0|0"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 5:32:16
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update Profile Config Info
+SearchValue: 3872|{"Values": {"SettleTime": "05:00:00", "Contactless": "1", "AutoSettlement": "1"}}
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update Profile Config Info","p_SearchValue":"3872|{\"Values\": {\"SettleTime\": \"05:00:00\", \"Contactless\": \"1\", \"AutoSettlement\": \"1\"}}"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update Profile Config Info Table"
+}

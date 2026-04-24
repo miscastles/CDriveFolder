@@ -1,0 +1,39 @@
+{
+  "resp_code": "200",
+  "message": "Setup",
+  "recordcount": "8",
+  "data": [
+    {
+      "ID": "19",
+      "Description": "CASHOUT SETUP"
+    },
+    {
+      "ID": "20",
+      "Description": "RESTAURANT DCC SETUP"
+    },
+    {
+      "ID": "21",
+      "Description": "RESTAURANT INST-DCC-WALLET SETUP"
+    },
+    {
+      "ID": "22",
+      "Description": "RETAIL SETUP"
+    },
+    {
+      "ID": "23",
+      "Description": "RETAIL INST-DCC SETUP"
+    },
+    {
+      "ID": "24",
+      "Description": "RETAIL INST-DCC-WALLET SETUP"
+    },
+    {
+      "ID": "25",
+      "Description": "RETAIL INST-WALLET SETUP"
+    },
+    {
+      "ID": "26",
+      "Description": "RETAIL INST SETUP"
+    }
+  ]
+}

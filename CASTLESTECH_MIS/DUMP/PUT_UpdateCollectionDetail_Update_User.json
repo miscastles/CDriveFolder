@@ -1,0 +1,15 @@
+Date/Time: 2026-04-20 16:19:35
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update User
+SearchValue: 311|DIANNEC|1764|DIANNE CORPUZ|N829GB6rAeyQFnhrmhFXZg==|ADMIN|8A87F357A187CE4A62B020030E6309A6|60
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update User","p_SearchValue":"311|DIANNEC|1764|DIANNE CORPUZ|N829GB6rAeyQFnhrmhFXZg==|ADMIN|8A87F357A187CE4A62B020030E6309A6|60"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update User Table"
+}

@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:04
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Servicing Date Info
+SearchValue: 50
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Servicing Date Info&p_SearchValue=50&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"FSRNo\": 0, \"ServiceNo\": 50, \"TicketDate\": \"0000-00-00\", \"CreatedDate\": \"09-24-2025\", \"RequestDate\": \"09-24-2025\", \"ServiceDate\": \"0000-00-00\", \"DispatchDate\": \"0000-00-00\", \"ScheduleDate\": \"12-31-2025\", \"fsrModifiedDate\": \"0000-00-00\", \"svcModifiedDate\": \"09-30-2025\", \"fsrProcessedDate\": \"0000-00-00\", \"svcProcessedDate\": \"09-26-2025\"}"
+    }
+  ]
+}

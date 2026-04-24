@@ -1,0 +1,57 @@
+{
+  "resp_code": "200",
+  "message": "List of Service Type",
+  "recordcount": "5",
+  "data": [
+    {
+      "ServiceTypeID": "12",
+      "Description": "FOR INSTALLATION",
+      "Code": "5555",
+      "ServiceStatus": "1",
+      "ServiceStatusDescription": "INSTALLED",
+      "JobType": "1",
+      "JobTypeDescription": "SVC REQ INSTALLATION",
+      "ServiceJobTypeDescription": "INSTALLATION"
+    },
+    {
+      "ServiceTypeID": "14",
+      "Description": "FOR REPROGRAMMING",
+      "Code": "3333",
+      "ServiceStatus": "3",
+      "ServiceStatusDescription": "REPROGRAMMED",
+      "JobType": "3",
+      "JobTypeDescription": "SVC REQ REPROGRAMMING",
+      "ServiceJobTypeDescription": "REPROGRAMMING"
+    },
+    {
+      "ServiceTypeID": "17",
+      "Description": "FOR SERVICING",
+      "Code": "8888",
+      "ServiceStatus": "6",
+      "ServiceStatusDescription": "SERVICING",
+      "JobType": "6",
+      "JobTypeDescription": "SVC REQ SERVICING",
+      "ServiceJobTypeDescription": "SERVICING"
+    },
+    {
+      "ServiceTypeID": "18",
+      "Description": "FOR REPLACEMENT",
+      "Code": "9999",
+      "ServiceStatus": "7",
+      "ServiceStatusDescription": "REPLACEMENT",
+      "JobType": "7",
+      "JobTypeDescription": "SVC REQ REPLACEMENT",
+      "ServiceJobTypeDescription": "REPLACEMENT"
+    },
+    {
+      "ServiceTypeID": "15",
+      "Description": "FOR PULL-OUT",
+      "Code": "2222",
+      "ServiceStatus": "4",
+      "ServiceStatusDescription": "PULLED-OUT",
+      "JobType": "4",
+      "JobTypeDescription": "SVC REQ PULL-OUT",
+      "ServiceJobTypeDescription": "PULL-OUT"
+    }
+  ]
+}

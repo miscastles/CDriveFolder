@@ -1,0 +1,28 @@
+{
+  "resp_code": "200",
+  "message": "List of Leave Type",
+  "recordcount": "3",
+  "data": [
+    {
+      "LeaveTypeID": "4",
+      "Code": "PL",
+      "Description": "PATERNITY LEAVE",
+      "CreditLimit": "7",
+      "isActive": "1"
+    },
+    {
+      "LeaveTypeID": "1",
+      "Code": "SL",
+      "Description": "SICK LEAVE",
+      "CreditLimit": "15",
+      "isActive": "1"
+    },
+    {
+      "LeaveTypeID": "2",
+      "Code": "VL",
+      "Description": "VACATION LEAVE",
+      "CreditLimit": "15",
+      "isActive": "1"
+    }
+  ]
+}

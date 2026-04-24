@@ -1,0 +1,133 @@
+{
+  "resp_code": "200",
+  "message": "List of Reason",
+  "recordcount": "21",
+  "data": [
+    {
+      "ReasonID": "31",
+      "Code": "31",
+      "Description": "CLEAR BATCH\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "28",
+      "Code": "28",
+      "Description": "CLEAR REVERSAL\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "30",
+      "Code": "30",
+      "Description": "DEACTIVATED MERCHANT\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "29",
+      "Code": "29",
+      "Description": "DEFECTIVE MERCHANT ECR POS\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "17",
+      "Code": "17",
+      "Description": "FIXED WIRING\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "37",
+      "Code": "37",
+      "Description": "INSTALLATION SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "18",
+      "Code": "18",
+      "Description": "NO PROBLEM FOUND\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "19",
+      "Code": "19",
+      "Description": "PARTS REPLACEMENT\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "20",
+      "Code": "20",
+      "Description": "PERFORM POS CONFIGURATION\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "21",
+      "Code": "21",
+      "Description": "PHONELINE PROBLEM\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "22",
+      "Code": "22",
+      "Description": "POS REPLACEMENT\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "23",
+      "Code": "23",
+      "Description": "PULLED OUT\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "38",
+      "Code": "38",
+      "Description": "PULLOUT SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "40",
+      "Code": "40",
+      "Description": "REPLACEMENT SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "61",
+      "Code": "61",
+      "Description": "REPLACEMENT/REPROGRAMMING SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "41",
+      "Code": "41",
+      "Description": "REPROGRAMMING SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "24",
+      "Code": "24",
+      "Description": "RESOCKET SIM\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "25",
+      "Code": "25",
+      "Description": "RESOLVED THROUGH PHONE",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "26",
+      "Code": "26",
+      "Description": "RESTART POS\r\n",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "39",
+      "Code": "39",
+      "Description": "SERVICING SUCCESS",
+      "Type": "RESOLUTION"
+    },
+    {
+      "ReasonID": "27",
+      "Code": "27",
+      "Description": "SIM REPLACEMENT\r\n",
+      "Type": "RESOLUTION"
+    }
+  ]
+}

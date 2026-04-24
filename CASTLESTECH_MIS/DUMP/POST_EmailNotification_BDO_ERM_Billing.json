@@ -1,0 +1,20 @@
+Date/Time: 2026-03-16 9:56:00
+Method: POST
+StatementType: Notify
+MaintenanceType: Email Notification
+SearchBy: BDO ERM Billing
+SearchValue: {"DateRange":"06-FEB-2026 to 28-FEB-2026","TCount":"579","TAmount":"2,183,532.54","TRecurring":"1,091.77","ProcessedDate":"2026-03-16","ProcessedTime":"9:55:56","ProcessedBy":"STEPHEN I. DUMILI"}
+ContentBody: {"p_StatementType":"Notify","p_SearchBy":"BDO ERM Billing","p_SearchValue":"{\"DateRange\":\"06-FEB-2026 to 28-FEB-2026\",\"TCount\":\"579\",\"TAmount\":\"2,183,532.54\",\"TRecurring\":\"1,091.77\",\"ProcessedDate\":\"2026-03-16\",\"ProcessedTime\":\"9:55:56\",\"ProcessedBy\":\"STEPHEN I. DUMILI\"}","p_MaintenanceType":"Email Notification"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=EmailNotification
+==============================
+{
+  "resp_code": "200",
+  "message": "Email sent complete",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "ERMBilling",
+      "LastInsertID": 0
+    }
+  ]
+}

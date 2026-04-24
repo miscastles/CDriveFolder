@@ -1,0 +1,21 @@
+Date/Time: 2026-04-22 11:51:29
+Method: GET
+StatementType: View
+MaintenanceType: Terminal Status
+SearchBy: FSR SN Status By Job Type
+SearchValue: SVC REQ INSTALLATION|SUCCESS|0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=FSR SN Status By Job Type&p_SearchValue=SVC REQ INSTALLATION|SUCCESS|0&action=ViewTerminalStatus
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal Status",
+  "recordcount": "1",
+  "data": [
+    {
+      "TerminalStatusID": "7",
+      "Description": "INSTALLED",
+      "TerminalStatusType": "7"
+    }
+  ]
+}

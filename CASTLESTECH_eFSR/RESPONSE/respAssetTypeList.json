@@ -1,0 +1,15 @@
+{
+  "resp_code": "200",
+  "message": "Asset Type",
+  "recordcount": "2",
+  "data": [
+    {
+      "ID": "17",
+      "Description": "CASTLES SG"
+    },
+    {
+      "ID": "18",
+      "Description": "CITAS"
+    }
+  ]
+}

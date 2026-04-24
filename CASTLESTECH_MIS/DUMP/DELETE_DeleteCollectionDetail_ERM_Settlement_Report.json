@@ -1,0 +1,15 @@
+Date/Time: 2026-01-22 10:12:55
+Method: DELETE
+StatementType: Delete
+MaintenanceType: ERM Settlement Report
+SearchBy: ERM Settlement Report
+SearchValue: 
+ContentBody: {"p_StatementType":"Delete","p_SearchBy":"ERM Settlement Report","p_SearchValue":"","p_MaintenanceType":"ERM Settlement Report"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&action=DeleteCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Delete record successfully",
+  "recordcount": "0",
+  "data": "'ERM Settlement Report' Table"
+}

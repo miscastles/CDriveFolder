@@ -1,0 +1,56 @@
+Date/Time: 2026-04-23 18:37:56
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Unclosed Ticket List
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Unclosed Ticket List&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Unclosed Ticket List",
+  "recordcount": "10",
+  "data": [
+    {
+      "ID": "651",
+      "detail_info": "{\"TCount\": 176, \"DispatchID\": \"651\", \"Dispatcher\": \"AL ZEDRICK A LAMATAO\"}"
+    },
+    {
+      "ID": "546",
+      "detail_info": "{\"TCount\": 392, \"DispatchID\": \"546\", \"Dispatcher\": \"APOLINARIO SAMALCA JR.\"}"
+    },
+    {
+      "ID": "658",
+      "detail_info": "{\"TCount\": 1, \"DispatchID\": \"658\", \"Dispatcher\": \"EDELINO SEPULVEDA\"}"
+    },
+    {
+      "ID": "3145",
+      "detail_info": "{\"TCount\": 1, \"DispatchID\": \"3145\", \"Dispatcher\": \"EDWIN L. AVIS\"}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"TCount\": 1, \"DispatchID\": \"2\", \"Dispatcher\": \"JOMARI YVES MOSTAZA\"}"
+    },
+    {
+      "ID": "565",
+      "detail_info": "{\"TCount\": 885, \"DispatchID\": \"565\", \"Dispatcher\": \"JONH ARNEL TUATIS\"}"
+    },
+    {
+      "ID": "588",
+      "detail_info": "{\"TCount\": 2, \"DispatchID\": \"588\", \"Dispatcher\": \"MIKE ANGELO OMEGA\"}"
+    },
+    {
+      "ID": "650",
+      "detail_info": "{\"TCount\": 5, \"DispatchID\": \"650\", \"Dispatcher\": \"REGGIE D. CALDITO\"}"
+    },
+    {
+      "ID": "567",
+      "detail_info": "{\"TCount\": 461, \"DispatchID\": \"567\", \"Dispatcher\": \"REYREN DE GUZMAN\"}"
+    },
+    {
+      "ID": "666",
+      "detail_info": "{\"TCount\": 2, \"DispatchID\": \"666\", \"Dispatcher\": \"RON JACOB BARELA\"}"
+    }
+  ]
+}

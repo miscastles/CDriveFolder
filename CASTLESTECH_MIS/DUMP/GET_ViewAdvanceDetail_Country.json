@@ -1,0 +1,28 @@
+Date/Time: 2026-04-23 18:37:48
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Country
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Country&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Country",
+  "recordcount": "3",
+  "data": [
+    {
+      "ID": "1",
+      "Country": "PHILIPPINES"
+    },
+    {
+      "ID": "2",
+      "Country": "SINGAPORE"
+    },
+    {
+      "ID": "3",
+      "Country": "TAIWAN"
+    }
+  ]
+}

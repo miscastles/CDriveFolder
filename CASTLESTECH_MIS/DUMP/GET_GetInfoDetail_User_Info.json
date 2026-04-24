@@ -1,0 +1,19 @@
+Date/Time: 2026-04-20 16:19:27
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: User Info
+SearchValue: 311
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=User Info&p_SearchValue=311&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "311|1764|DIANNEC|N829GB6RAEYQFNHRMHFXZG==|DIANNE CORPUZ|ADMIN|09173085784|diannececilleH@castech.asia|0|-|-|8A87F357A187CE4A62B020030E6309A6"
+    }
+  ]
+}

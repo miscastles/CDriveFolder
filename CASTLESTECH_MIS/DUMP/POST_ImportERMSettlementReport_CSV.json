@@ -1,0 +1,15 @@
+Date/Time: 2026-01-22 10:12:57
+Method: POST
+StatementType: Import
+MaintenanceType: ERM Settlement Report
+SearchBy: CSV
+SearchValue: Settlement_Report_20260122095726.csv
+ContentBody: {"p_StatementType":"Import","p_SearchBy":"CSV","p_SearchValue":"Settlement_Report_20260122095726.csv","p_MaintenanceType":"ERM Settlement Report"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&action=ImportERMSettlementReport
+==============================
+{
+  "resp_code": "200",
+  "message": "Success import file",
+  "recordcount": "0",
+  "data": "ERM Import Settlement Report CSV File"
+}

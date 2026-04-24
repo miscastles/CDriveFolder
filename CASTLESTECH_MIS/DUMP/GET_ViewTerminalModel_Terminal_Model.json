@@ -1,0 +1,196 @@
+Date/Time: 2026-04-23 18:37:46
+Method: GET
+StatementType: View
+MaintenanceType: Terminal Model
+SearchBy: Terminal Model
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Terminal Model&p_SearchValue=&action=ViewTerminalModel
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal Model",
+  "recordcount": "30",
+  "data": [
+    {
+      "TerminalModelID": "30",
+      "Description": "MAGIC BOX",
+      "TerminalTypeID": "23",
+      "TerminalTypeDescription": "MAGIC BOX"
+    },
+    {
+      "TerminalModelID": "5",
+      "Description": "MP200",
+      "TerminalTypeID": "2",
+      "TerminalTypeDescription": "MP200"
+    },
+    {
+      "TerminalModelID": "15",
+      "Description": "S1E MINI",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "31",
+      "Description": "S1E MINI2",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "7",
+      "Description": "S1F1",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "27",
+      "Description": "S1F1 POWER PACK",
+      "TerminalTypeID": "22",
+      "TerminalTypeDescription": "POWER PACK"
+    },
+    {
+      "TerminalModelID": "8",
+      "Description": "S1F2",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "28",
+      "Description": "S1F2 POWER PACK",
+      "TerminalTypeID": "22",
+      "TerminalTypeDescription": "POWER PACK"
+    },
+    {
+      "TerminalModelID": "25",
+      "Description": "S1F2- BASE",
+      "TerminalTypeID": "20",
+      "TerminalTypeDescription": "ANDROID BASE"
+    },
+    {
+      "TerminalModelID": "19",
+      "Description": "S1F2-A",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "22",
+      "Description": "S1F2-A BASE",
+      "TerminalTypeID": "20",
+      "TerminalTypeDescription": "ANDROID BASE"
+    },
+    {
+      "TerminalModelID": "29",
+      "Description": "S1F2-A POWER PACK",
+      "TerminalTypeID": "22",
+      "TerminalTypeDescription": "POWER PACK"
+    },
+    {
+      "TerminalModelID": "16",
+      "Description": "S1F3",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "21",
+      "Description": "S1FB",
+      "TerminalTypeID": "20",
+      "TerminalTypeDescription": "ANDROID BASE"
+    },
+    {
+      "TerminalModelID": "23",
+      "Description": "S1FB-A",
+      "TerminalTypeID": "20",
+      "TerminalTypeDescription": "ANDROID BASE"
+    },
+    {
+      "TerminalModelID": "18",
+      "Description": "V3 CT3",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "14",
+      "Description": "V3 M2",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "6",
+      "Description": "V3 MOBILE BASE KIT",
+      "TerminalTypeID": "4",
+      "TerminalTypeDescription": "V3 MOBILE BASE KIT"
+    },
+    {
+      "TerminalModelID": "3",
+      "Description": "V3 MOBILE TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "26",
+      "Description": "V3 POWER PACK",
+      "TerminalTypeID": "22",
+      "TerminalTypeDescription": "POWER PACK"
+    },
+    {
+      "TerminalModelID": "24",
+      "Description": "V3000",
+      "TerminalTypeID": "21",
+      "TerminalTypeDescription": "V3000 BASE"
+    },
+    {
+      "TerminalModelID": "2",
+      "Description": "V3000 COUNTERTOP NON-TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "11",
+      "Description": "V3000 COUNTERTOP TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "20",
+      "Description": "V3000 M2",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "1",
+      "Description": "V3000 MOBILE NON TOUCH",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "12",
+      "Description": "V3000 MOBILE TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "4",
+      "Description": "V3000 MOBILE TOUCH CL - WIFI",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "10",
+      "Description": "V5 COUNTERTOP",
+      "TerminalTypeID": "5",
+      "TerminalTypeDescription": "V5000"
+    },
+    {
+      "TerminalModelID": "13",
+      "Description": "V5S BASE",
+      "TerminalTypeID": "19",
+      "TerminalTypeDescription": "V5 BASE"
+    },
+    {
+      "TerminalModelID": "9",
+      "Description": "V5S MOBILE",
+      "TerminalTypeID": "5",
+      "TerminalTypeDescription": "V5000"
+    }
+  ]
+}

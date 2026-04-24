@@ -1,0 +1,24 @@
+Date/Time: 2026-04-02 12:08:39
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Helpdesk-JobType
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Helpdesk-JobType&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Helpdesk-JobType",
+  "recordcount": "2",
+  "data": [
+    {
+      "ID": "3",
+      "detail_info": "{\"ID\": 3, \"Description\": \"REPROGRAMMING\"}"
+    },
+    {
+      "ID": "6",
+      "detail_info": "{\"ID\": 6, \"Description\": \"SERVICING\"}"
+    }
+  ]
+}

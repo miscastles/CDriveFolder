@@ -1,0 +1,19 @@
+Date/Time: 2026-04-12 13:16:54
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Total Terminal Import Success
+SearchValue: 17
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=Total Terminal Import Success&p_SearchValue=17&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"Total\": 715}"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "resp_code": "200",
+  "message": "Rental Fee List list",
+  "recordcount": "5",
+  "data": [
+    {
+      "TypeID": "2",
+      "Code": "-",
+      "Description": "DIAL-UP",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "1500.00"
+    },
+    {
+      "TypeID": "6",
+      "Code": "-",
+      "Description": "GPRS WIRELESS/ANDROID",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "2000.00"
+    },
+    {
+      "TypeID": "1",
+      "Code": "-",
+      "Description": "GPRS WIRELESS/V3",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "2000.00"
+    },
+    {
+      "TypeID": "7",
+      "Code": "-",
+      "Description": "MERCHANT SET-UP FEE MPGS ",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "10000.25"
+    },
+    {
+      "TypeID": "8",
+      "Code": "-",
+      "Description": "WIRED DIALUP/LAN",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "1300.50"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Date/Time: 2026-04-22 16:56:25
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: Changes Service
+SearchValue: 61531|50115
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=Search&p_SearchBy=Changes Service&p_SearchValue=61531|50115&action=CheckRecordExist
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

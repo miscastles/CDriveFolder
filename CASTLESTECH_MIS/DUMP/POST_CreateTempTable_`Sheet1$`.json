@@ -1,0 +1,15 @@
+Date/Time: 2026-04-22 16:02:06
+Method: POST
+StatementType: Create
+MaintenanceType: `Sheet1$`
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Create","p_TableName":"`Sheet1$`"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=CreateTempTable
+==============================
+{
+  "resp_code": "200",
+  "message": "Table created successfully",
+  "recordcount": "0",
+  "data": "`Sheet1$` Table Created"
+}

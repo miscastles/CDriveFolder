@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 19:40:06
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: IRNo Check
+SearchValue: DR20260411-006783
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=IRNo Check&p_SearchValue=DR20260411-006783&action=CheckRecordExist
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

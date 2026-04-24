@@ -1,0 +1,97 @@
+{
+  "resp_code": "200",
+  "message": "List of Position",
+  "recordcount": "18",
+  "data": [
+    {
+      "PositionID": "7",
+      "Description": "ACCOUNTING ASSISTANT",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "18",
+      "Description": "ACCOUNTING MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "9",
+      "Description": "ADMIN ASSISTANT",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "8",
+      "Description": "ADMIN MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "1",
+      "Description": "DEVELOPER-LOCAL",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "13",
+      "Description": "DEVELOPER-REGION",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "4",
+      "Description": "FIELD ENGINEER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "2",
+      "Description": "GENERAL MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "12",
+      "Description": "HELPDESK",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "11",
+      "Description": "OPERATION HEAD",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "15",
+      "Description": "OPERATION SUPERVISOR",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "16",
+      "Description": "PROJECT MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "17",
+      "Description": "SALES REP",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "5",
+      "Description": "SOFTDEV MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "3",
+      "Description": "SQA",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "10",
+      "Description": "SQA MANAGER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "6",
+      "Description": "TEAM LEAD DEV-REGION",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "14",
+      "Description": "TERMINAL PREP&REPAIR",
+      "isActive": "1"
+    }
+  ]
+}

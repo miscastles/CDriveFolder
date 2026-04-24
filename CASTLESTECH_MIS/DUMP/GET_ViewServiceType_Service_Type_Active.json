@@ -1,0 +1,66 @@
+Date/Time: 2026-04-23 18:37:44
+Method: GET
+StatementType: View
+MaintenanceType: Service Type
+SearchBy: Service Type Active
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Service Type Active&p_SearchValue=&action=ViewServiceType
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Service Type",
+  "recordcount": "5",
+  "data": [
+    {
+      "ServiceTypeID": "12",
+      "Description": "FOR INSTALLATION",
+      "Code": "5555",
+      "ServiceStatus": "1",
+      "ServiceStatusDescription": "INSTALLED",
+      "JobType": "1",
+      "JobTypeDescription": "SVC REQ INSTALLATION",
+      "ServiceJobTypeDescription": "INSTALLATION"
+    },
+    {
+      "ServiceTypeID": "14",
+      "Description": "FOR REPROGRAMMING",
+      "Code": "3333",
+      "ServiceStatus": "3",
+      "ServiceStatusDescription": "REPROGRAMMED",
+      "JobType": "3",
+      "JobTypeDescription": "SVC REQ REPROGRAMMING",
+      "ServiceJobTypeDescription": "REPROGRAMMING"
+    },
+    {
+      "ServiceTypeID": "17",
+      "Description": "FOR SERVICING",
+      "Code": "8888",
+      "ServiceStatus": "6",
+      "ServiceStatusDescription": "SERVICING",
+      "JobType": "6",
+      "JobTypeDescription": "SVC REQ SERVICING",
+      "ServiceJobTypeDescription": "SERVICING"
+    },
+    {
+      "ServiceTypeID": "18",
+      "Description": "FOR REPLACEMENT",
+      "Code": "9999",
+      "ServiceStatus": "7",
+      "ServiceStatusDescription": "REPLACEMENT",
+      "JobType": "7",
+      "JobTypeDescription": "SVC REQ REPLACEMENT",
+      "ServiceJobTypeDescription": "REPLACEMENT"
+    },
+    {
+      "ServiceTypeID": "15",
+      "Description": "FOR PULL-OUT",
+      "Code": "2222",
+      "ServiceStatus": "4",
+      "ServiceStatusDescription": "PULLED-OUT",
+      "JobType": "4",
+      "JobTypeDescription": "SVC REQ PULL-OUT",
+      "ServiceJobTypeDescription": "PULL-OUT"
+    }
+  ]
+}

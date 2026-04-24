@@ -1,0 +1,20 @@
+Date/Time: 2026-04-15 15:56:31
+Method: POST
+StatementType: Insert
+MaintenanceType: Servicing Detail
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Servicing Detail","p_SQL":"('0','21','694','1','CBG-MP','ABC MERCHANT 5','STEPHEN I. DUMILI','5','SD260415-007499','5','100000000005','5','200000000005','0','-','-','SR260415-007499','2026-03-31 15:50:44','2026-03-31','15:50:44','TVES','09276327346','OIC','JOMARIYVESMOSTAZA@GMAIL.COM','-','2026-04-13','15:50:44','-','-','0','-','0','-','0','-','1','SVC REQ INSTALLATION','FOR INSTALLATION','PROCESSING','RF260415-007499','0','0','1','1','1.0 ANDROID','21F06AD24','1','STEPHEN I. DUMILI','2026-04-15 15:56:30','2026-04-15','15:56:30','STEPHEN I. DUMILI','STEPHEN I. DUMILI','2026-04-15 15:56:30','2026-04-15 15:56:30','2026-03-31','-','PLEASE DEPLOY WITH BNET PROFILE SET UP: RETAIL WITH INSTALLMENT SETUP TERMINAL TYPE: GPRS MOBILE REQUEST FOR: NEW INSTALLATION','0','0','0','CITAS','JUAN DELA CRUZ','0')"}
+EndPoint: https://sit-uat.citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "Servicing Detail",
+      "LastInsertID": "8192"
+    }
+  ]
+}

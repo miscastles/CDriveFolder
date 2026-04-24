@@ -1,0 +1,15 @@
+Date/Time: 2026-04-08 19:21:47
+Method: POST
+StatementType: Process
+MaintenanceType: ERM Temp Detail
+SearchBy: Client
+SearchValue: 21|CBG-AB
+ContentBody: {"p_StatementType":"Process","p_SearchBy":"Client","p_SearchValue":"21|CBG-AB","p_MaintenanceType":"ERM Temp Detail","p_SQL":""}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=ProcessERMDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Import process success",
+  "recordcount": "0",
+  "data": "Process ERM Detail"
+}

@@ -1,0 +1,38 @@
+{
+  "resp_code": "200",
+  "message": "MIS",
+  "data": [
+    {
+	"ID": "1",
+	"Enable": "1",
+	"Name": "MIS",
+	"Description": "MIS",
+	"Local1": "1|C:\\CASTLESTECH_MIS\\MONITORING",
+	"Local2": "1|C:\\CASTLESTECH_MIS\\REPORTS",
+	"Local3": "1|C:\\CASTLESTECH_MIS\\SETTING",
+	"Local4": "1|C:\\CASTLESTECH_MIS\\SUPPORT",
+	"Local5": "1|C:\\CASTLESTECH_MIS\\RESPONSE",
+	"Local6": "1|C:\\CASTLESTECH_MIS\\IMAGE",
+	"Local7": "1|C:\\CASTLESTECH_MIS\\DOWNLOAD",
+	"Local8": "",
+	"Local9": "",
+	"Local10": "",
+	"Local11": "",
+	"Local12": "",
+	"Local13": "",
+	"Remote1": "\\download\\CASTLESTECH_MIS\\MONITORING",
+	"Remote2": "\\download\\CASTLESTECH_MIS\\REPORTS",
+	"Remote3": "\\download\\CASTLESTECH_MIS\\SETTING",
+	"Remote4": "\\download\\CASTLESTECH_MIS\\SUPPORT",
+	"Remote5": "\\download\\CASTLESTECH_MIS\\RESPONSE",
+	"Remote6": "\\download\\CASTLESTECH_MIS\\IMAGE",
+	"Remote7": "\\download\\CASTLESTECH_MIS\\DOWNLOAD",
+	"Remote8": "",
+	"Remote9": "",
+	"Remote10": "",
+	"Remote11": "",
+	"Remote12": "",
+	"Remote13": ""
+    }
+  ]
+}

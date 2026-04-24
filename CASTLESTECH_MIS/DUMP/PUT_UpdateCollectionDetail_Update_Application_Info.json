@@ -1,0 +1,15 @@
+Date/Time: 2026-04-08 13:17:31
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update Application Info
+SearchValue: 20|11.1|4C5C1A61
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update Application Info","p_SearchValue":"20|11.1|4C5C1A61"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update Application Info Table"
+}

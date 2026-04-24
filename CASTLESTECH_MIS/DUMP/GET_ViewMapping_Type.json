@@ -1,0 +1,151 @@
+Date/Time: 2026-04-23 16:18:16
+Method: GET
+StatementType: View
+MaintenanceType: Mapping
+SearchBy: Type
+SearchValue: TERMINAL
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Type&p_SearchValue=TERMINAL&action=ViewMapping
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Mapping",
+  "recordcount": "15",
+  "data": [
+    {
+      "MapID": "1",
+      "MapFrom": "NO",
+      "MapTo": "NO",
+      "Delimeter": "0",
+      "ColumnIndex": "0",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "2",
+      "MapFrom": "SERIAL NO",
+      "MapTo": "SERIAL NO",
+      "Delimeter": "0",
+      "ColumnIndex": "1",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "103",
+      "MapFrom": "PART NUMBER",
+      "MapTo": "PART NUMBER",
+      "Delimeter": "0",
+      "ColumnIndex": "2",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "3",
+      "MapFrom": "TYPE",
+      "MapTo": "TYPE",
+      "Delimeter": "0",
+      "ColumnIndex": "3",
+      "isMust": "1",
+      "Format": "-"
+    },
+    {
+      "MapID": "4",
+      "MapFrom": "MODEL",
+      "MapTo": "MODEL",
+      "Delimeter": "0",
+      "ColumnIndex": "4",
+      "isMust": "1",
+      "Format": "-"
+    },
+    {
+      "MapID": "5",
+      "MapFrom": "BRAND",
+      "MapTo": "BRAND",
+      "Delimeter": "0",
+      "ColumnIndex": "5",
+      "isMust": "1",
+      "Format": "-"
+    },
+    {
+      "MapID": "6",
+      "MapFrom": "DELIVERY DATE",
+      "MapTo": "DELIVERY DATE",
+      "Delimeter": "0",
+      "ColumnIndex": "6",
+      "isMust": "0",
+      "Format": "YYYY-MM-DD"
+    },
+    {
+      "MapID": "7",
+      "MapFrom": "RECEIVED DATE",
+      "MapTo": "RECEIVED DATE",
+      "Delimeter": "0",
+      "ColumnIndex": "7",
+      "isMust": "0",
+      "Format": "YYYY-MM-DD"
+    },
+    {
+      "MapID": "147",
+      "MapFrom": "LOCATION",
+      "MapTo": "LOCATION",
+      "Delimeter": "0",
+      "ColumnIndex": "8",
+      "isMust": "1",
+      "Format": "-"
+    },
+    {
+      "MapID": "104",
+      "MapFrom": "PO NUMBER",
+      "MapTo": "PO NUMBER",
+      "Delimeter": "0",
+      "ColumnIndex": "9",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "105",
+      "MapFrom": "INVOICE NUMBER",
+      "MapTo": "INVOICE NUMBER",
+      "Delimeter": "0",
+      "ColumnIndex": "10",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "106",
+      "MapFrom": "STATUS",
+      "MapTo": "STATUS",
+      "Delimeter": "0",
+      "ColumnIndex": "11",
+      "isMust": "1",
+      "Format": "-"
+    },
+    {
+      "MapID": "107",
+      "MapFrom": "ALLOCATION",
+      "MapTo": "ALLOCATION",
+      "Delimeter": "0",
+      "ColumnIndex": "12",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "148",
+      "MapFrom": "ASSET TYPE",
+      "MapTo": "ASSET TYPE",
+      "Delimeter": "0",
+      "ColumnIndex": "13",
+      "isMust": "0",
+      "Format": "-"
+    },
+    {
+      "MapID": "108",
+      "MapFrom": "REMARKS",
+      "MapTo": "REMARKS",
+      "Delimeter": "0",
+      "ColumnIndex": "14",
+      "isMust": "0",
+      "Format": "-"
+    }
+  ]
+}

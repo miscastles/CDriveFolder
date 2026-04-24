@@ -1,0 +1,15 @@
+Date/Time: 2026-03-16 9:55:47
+Method: POST
+StatementType: Create
+MaintenanceType: ERM Temp Detail Type
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Create","p_TableName":"ERM Temp Detail Type"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=CreateTempTable
+==============================
+{
+  "resp_code": "200",
+  "message": "Table created successfully",
+  "recordcount": "0",
+  "data": "ERM Temp Detail Type Table Created"
+}

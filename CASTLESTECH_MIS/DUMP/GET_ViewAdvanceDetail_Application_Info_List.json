@@ -1,0 +1,76 @@
+Date/Time: 2026-04-08 13:17:33
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Application Info List
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=View&p_SearchBy=Application Info List&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Application Info List",
+  "recordcount": "15",
+  "data": [
+    {
+      "ID": "7",
+      "detail_info": "{\"AppCRC\": \"C05B5750B\", \"AppVersion\": \"15.1 ANDROID\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1F1\", \"TerminalTypeID\": 3, \"TerminalModelID\": 7}"
+    },
+    {
+      "ID": "8",
+      "detail_info": "{\"AppCRC\": \"21F06AD24\", \"AppVersion\": \"1.0 ANDROID\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1F2\", \"TerminalTypeID\": 3, \"TerminalModelID\": 8}"
+    },
+    {
+      "ID": "15",
+      "detail_info": "{\"AppCRC\": \"E8108ED3E\", \"AppVersion\": \"16.05\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1E MINI\", \"TerminalTypeID\": 3, \"TerminalModelID\": 15}"
+    },
+    {
+      "ID": "16",
+      "detail_info": "{\"AppCRC\": \"D22988A55\", \"AppVersion\": \"16.0 ANDROID\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1F3\", \"TerminalTypeID\": 3, \"TerminalModelID\": 16}"
+    },
+    {
+      "ID": "19",
+      "detail_info": "{\"AppCRC\": \"21F06AD24\", \"AppVersion\": \"1.0 ANDROID\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1F2-A\", \"TerminalTypeID\": 3, \"TerminalModelID\": 19}"
+    },
+    {
+      "ID": "31",
+      "detail_info": "{\"AppCRC\": \"F3DA9DCB5\", \"AppVersion\": \"16.05\", \"TerminalType\": \"ANDROID\", \"TerminalModel\": \"S1E-MINI2\", \"TerminalTypeID\": 3, \"TerminalModelID\": 31}"
+    },
+    {
+      "ID": "5",
+      "detail_info": "{\"AppCRC\": \"66643D72\", \"AppVersion\": \"15.05\", \"TerminalType\": \"MP200\", \"TerminalModel\": \"MP200\", \"TerminalTypeID\": 2, \"TerminalModelID\": 5}"
+    },
+    {
+      "ID": "1",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 MOBILE NON TOUCH\", \"TerminalTypeID\": 1, \"TerminalModelID\": 1}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 COUNTERTOP NON-TOUCH CL\", \"TerminalTypeID\": 1, \"TerminalModelID\": 2}"
+    },
+    {
+      "ID": "4",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 MOBILE TOUCH CL - WIFI\", \"TerminalTypeID\": 1, \"TerminalModelID\": 4}"
+    },
+    {
+      "ID": "11",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 COUNTERTOP TOUCH CL\", \"TerminalTypeID\": 1, \"TerminalModelID\": 11}"
+    },
+    {
+      "ID": "12",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 MOBILE TOUCH CL\", \"TerminalTypeID\": 1, \"TerminalModelID\": 12}"
+    },
+    {
+      "ID": "14",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3 M2\", \"TerminalTypeID\": 1, \"TerminalModelID\": 14}"
+    },
+    {
+      "ID": "18",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3 CT3\", \"TerminalTypeID\": 1, \"TerminalModelID\": 18}"
+    },
+    {
+      "ID": "20",
+      "detail_info": "{\"AppCRC\": \"4C5C1A61\", \"AppVersion\": \"11.1\", \"TerminalType\": \"V3000\", \"TerminalModel\": \"V3000 M2\", \"TerminalTypeID\": 1, \"TerminalModelID\": 20}"
+    }
+  ]
+}

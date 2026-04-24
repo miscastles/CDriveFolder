@@ -1,0 +1,15 @@
+{
+  "resp_code": "200",
+  "message": "List of Region",
+  "recordcount": "2",
+  "data": [
+    {
+      "RegionID": "4",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "5",
+      "Region": "PROVINCIAL"
+    }
+  ]
+}

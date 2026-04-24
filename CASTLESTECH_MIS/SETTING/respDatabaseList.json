@@ -1,0 +1,106 @@
+{
+"resp_code": "200",
+"message": "List of Bank",
+"recordcount": "2",
+"data": [
+	{
+		"code": "mcc",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "miscastlesdb",
+		"username": "miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "msp",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "msp_miscastlesdb",
+		"username": "msp_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "bpi",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "bpi_miscastlesdb",
+		"username": "bpi_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "clg",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "clg_miscastlesdb",
+		"username": "clg_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "tbg",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "tbg_miscastlesdb",
+		"username": "tbg_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "rcbc",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "rcbc_miscastlesdb",
+		"username": "rcbc_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "wpy",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "wpy_miscastlesdb",
+		"username": "wpy_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "sec",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "sec_miscastlesdb",
+		"username": "sec_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "mcsi",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "mcsi_miscastlesdb",
+		"username": "mcsi_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	}
+]
+}

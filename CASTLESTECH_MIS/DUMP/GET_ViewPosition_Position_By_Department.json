@@ -1,0 +1,46 @@
+Date/Time: 2026-04-22 14:32:38
+Method: GET
+StatementType: View
+MaintenanceType: Position
+SearchBy: Position By Department
+SearchValue: 1|5
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Position By Department&p_SearchValue=1|5&action=ViewPosition
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Position",
+  "recordcount": "6",
+  "data": [
+    {
+      "PositionID": "4",
+      "Description": "FIELD ENGINEER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "12",
+      "Description": "HELPDESK",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "19",
+      "Description": "HELPDESK/DISPATCHER",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "21",
+      "Description": "INVENTORY",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "15",
+      "Description": "OPERATION SUPERVISOR",
+      "isActive": "1"
+    },
+    {
+      "PositionID": "14",
+      "Description": "TERMINAL PREP&REPAIR",
+      "isActive": "1"
+    }
+  ]
+}

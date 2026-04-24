@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 16:22:40
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Last ControlNo Info
+SearchValue: Terminal|56080
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=Search&p_SearchBy=Last ControlNo Info&p_SearchValue=Terminal|56080&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"FEID\": 0, \"FSRNo\": 0, \"IRIDNo\": 0, \"ClientID\": 0, \"FSRCount\": 0, \"ServiceNo\": 0, \"MerchantID\": 0, \"TerminalID\": 0, \"TerminalSN\": \"-\", \"ServiceCount\": 0}"
+    }
+  ]
+}

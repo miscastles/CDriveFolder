@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 5:11:51
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: IR RawData Info
+SearchValue: 1151|DR20260411-000123|52001543|000009182491837
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=IR RawData Info&p_SearchValue=1151|DR20260411-000123|52001543|000009182491837&action=CheckRecordExist
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

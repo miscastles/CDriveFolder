@@ -1,0 +1,983 @@
+{
+  "resp_code": "200",
+  "message": "All Type list",
+  "recordcount": "122",
+  "data": [
+    {
+      "TypeID": "37",
+      "Code": "-",
+      "Description": "12 MONTHS TERM",
+      "Remarks": "12 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "12"
+    },
+    {
+      "TypeID": "35",
+      "Code": "-",
+      "Description": "3 MONTHS TERM",
+      "Remarks": "3 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "3"
+    },
+    {
+      "TypeID": "36",
+      "Code": "-",
+      "Description": "6 MONTHS TERM",
+      "Remarks": "6 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "6"
+    },
+    {
+      "TypeID": "87",
+      "Code": "-",
+      "Description": "ACQUIRER-MCC",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "5",
+      "Code": "-",
+      "Description": "ADDITIONAL POS",
+      "Remarks": "ADDITIONAL POS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "66",
+      "Code": "-",
+      "Description": "APPLIANCES",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "95",
+      "Code": "-",
+      "Description": "APPLICATION SUBMITTED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "97",
+      "Code": "-",
+      "Description": "APPROVED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "86",
+      "Code": "-",
+      "Description": "APPROVED-INSTALLED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "58",
+      "Code": "-",
+      "Description": "AUTO SETTLE EVERY 1ST TRANSACTION",
+      "Remarks": "AUTO SETTLE EVERY 1ST TRANSACTION",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "59",
+      "Code": "-",
+      "Description": "AUTO SHUTDOWN / HUNG",
+      "Remarks": "AUTO SHUTDOWN / HUNG",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "15",
+      "Code": "-",
+      "Description": "BDOPAY",
+      "Remarks": "WALLET APPLICATION",
+      "QueryString": "(WECHAT AND ALIPAY)^(BDOPAY)^(QRPH)^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "60",
+      "Code": "-",
+      "Description": "BLANK SCREEN / NO DISPLAY",
+      "Remarks": "BLANK SCREEN / NO DISPLAY",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "100",
+      "Code": "-",
+      "Description": "BPI",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "139",
+      "Code": "-",
+      "Description": "BPI TNS SIM",
+      "Remarks": "BPI TNS SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "141",
+      "Code": "-",
+      "Description": "BULK",
+      "Remarks": "BULK",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "82",
+      "Code": "-",
+      "Description": "CANCELLED-MERCHANT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "83",
+      "Code": "-",
+      "Description": "CANCELLED-SALES",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "19",
+      "Code": "-",
+      "Description": "CASHOUT SETUP",
+      "Remarks": "0",
+      "QueryString": "ATM CASH OUT SET UP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "17",
+      "Code": "-",
+      "Description": "CASTLES SG",
+      "Remarks": "CASTLES SG",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "98",
+      "Code": "-",
+      "Description": "CATEGORY 6",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "18",
+      "Code": "-",
+      "Description": "CITAS",
+      "Remarks": "CITAS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "43",
+      "Code": "-",
+      "Description": "CITAS MY EVO",
+      "Remarks": "CITAS MY EVO",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "47",
+      "Code": "-",
+      "Description": "CITAS SIM",
+      "Remarks": "CITAS SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "42",
+      "Code": "-",
+      "Description": "CITAS TNS",
+      "Remarks": "CITAS TNS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "85",
+      "Code": "-",
+      "Description": "COMPLETED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "61",
+      "Code": "-",
+      "Description": "COMS ERROR / FAILED / TIMEOUT / MTI (GRPS)",
+      "Remarks": "COMS ERROR / FAILED / TIMEOUT / MTI (GRPS)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "73",
+      "Code": "-",
+      "Description": "CORPORATION",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "62",
+      "Code": "-",
+      "Description": "CORRUPTED APP",
+      "Remarks": "CORRUPTED APP",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "12",
+      "Code": "-",
+      "Description": "CREDIT",
+      "Remarks": "CREDIT APPLICATION",
+      "QueryString": "(CREDIT AND DINERS)^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "16",
+      "Code": "-",
+      "Description": "CUP",
+      "Remarks": "CUP APPLICATION",
+      "QueryString": "(CUP)^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "13",
+      "Code": "-",
+      "Description": "DEBIT",
+      "Remarks": "DEBIT APPLICATION",
+      "QueryString": "(DEBIT)^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "133",
+      "Code": "-",
+      "Description": "DEBIT / BANCNET ISSUE\r\n",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "84",
+      "Code": "-",
+      "Description": "DECLINED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "70",
+      "Code": "-",
+      "Description": "DENTIST AND ORTHODONTISTS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "68",
+      "Code": "-",
+      "Description": "DRUGSTORES",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "48",
+      "Code": "-",
+      "Description": "EMAIL (AUTHS)",
+      "Remarks": "EMAIL (AUTHS)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "49",
+      "Code": "-",
+      "Description": "EMAIL (CB)",
+      "Remarks": "EMAIL (CB)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "50",
+      "Code": "-",
+      "Description": "EMAIL (MARVIN)",
+      "Remarks": "EMAIL (MARVIN)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "51",
+      "Code": "-",
+      "Description": "EMAIL (MERCHANT)",
+      "Remarks": "EMAIL (MERCHANT)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "52",
+      "Code": "-",
+      "Description": "EMAIL (MF)",
+      "Remarks": "EMAIL (MF)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "99",
+      "Code": "-",
+      "Description": "EMAIL (PS)",
+      "Remarks": "EMAIL (PS)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "104",
+      "Code": "-",
+      "Description": "EMAIL (RM)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "105",
+      "Code": "-",
+      "Description": "EMAIL (VENDOR)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "106",
+      "Code": "-",
+      "Description": "EMAIL (VINCE)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "6",
+      "Code": "-",
+      "Description": "EXHIBIT POS",
+      "Remarks": "EXHIBIT POS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "136",
+      "Code": "-",
+      "Description": "EXHIBIT TERMINAL\r\n",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "65",
+      "Code": "-",
+      "Description": "FOOD SHOPS/FAST FOOD",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "40",
+      "Code": "-",
+      "Description": "GLOBE - CITAS",
+      "Remarks": "GLOBE - CITAS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "41",
+      "Code": "-",
+      "Description": "GLOBE - MCC",
+      "Remarks": "GLOBE - MCC",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "31",
+      "Code": "-",
+      "Description": "GLOBE SIM",
+      "Remarks": "GLOBE SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "63",
+      "Code": "-",
+      "Description": "IFREND",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "80",
+      "Code": "-",
+      "Description": "IN PROCESS-BANK",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "75",
+      "Code": "-",
+      "Description": "IN-HOUSE SALES REFERRAL",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "14",
+      "Code": "-",
+      "Description": "INSTALLMENT",
+      "Remarks": "INSTALLMENT APPLICATION",
+      "QueryString": "(ZERO INST)^(ZERO BNPL)^(REG INST)^(REG BNPL)^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "10",
+      "Code": "-",
+      "Description": "LEASING",
+      "Remarks": "LEASING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "44",
+      "Code": "-",
+      "Description": "LEASING BILLING TYPE",
+      "Remarks": "LEASING BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "107",
+      "Code": "-",
+      "Description": "MACQ SND",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "53",
+      "Code": "-",
+      "Description": "MAINTENANCE",
+      "Remarks": "MAINTENANCE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "74",
+      "Code": "-",
+      "Description": "MCC REFERRAL",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "119",
+      "Code": "-",
+      "Description": "MCC TEST TERMINAL",
+      "Remarks": "MCC TEST TERMINAL",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "88",
+      "Code": "-",
+      "Description": "MDR CREDIT 1.5%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "91",
+      "Code": "-",
+      "Description": "MDR CREDIT 1.75%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "94",
+      "Code": "-",
+      "Description": "MDR CREDIT 2.0%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "92",
+      "Code": "-",
+      "Description": "MDR DEBIT 1.75%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "89",
+      "Code": "-",
+      "Description": "MDR DEBIT 2.5%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "93",
+      "Code": "-",
+      "Description": "MDR INST 1.75%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "90",
+      "Code": "-",
+      "Description": "MDR INST 3.5%",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "102",
+      "Code": "-",
+      "Description": "MERCHANT DEPENDENCY",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "38",
+      "Code": "-",
+      "Description": "MY EVO SIM",
+      "Remarks": "MY EVO SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "4",
+      "Code": "-",
+      "Description": "NEW INSTALLATION",
+      "Remarks": "NEW INSTALLATION",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "109",
+      "Code": "-",
+      "Description": "NO POWER",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "77",
+      "Code": "-",
+      "Description": "NON-RENTED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "64",
+      "Code": "-",
+      "Description": "NON-SERVICE MERCHANT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "57",
+      "Code": "-",
+      "Description": "OTHERS",
+      "Remarks": "OTHERS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "118",
+      "Code": "-",
+      "Description": "OTHERS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "46",
+      "Code": "-",
+      "Description": "OTHERS BILLING TYPE",
+      "Remarks": "OTHERS BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "11",
+      "Code": "-",
+      "Description": "OUTRIGHT",
+      "Remarks": "OUTRIGHT",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "78",
+      "Code": "-",
+      "Description": "OUTRIGHT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "45",
+      "Code": "-",
+      "Description": "OUTRIGHT BILLING TYPE",
+      "Remarks": "OUTRIGHT BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "72",
+      "Code": "-",
+      "Description": "PARTNERSHIP",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "79",
+      "Code": "-",
+      "Description": "PENDING-MSE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "67",
+      "Code": "-",
+      "Description": "PETROL",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "117",
+      "Code": "-",
+      "Description": "POS CASH NOW NOT WORKING DUE TO ITS DEFECTIVE BATTERY. ",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "110",
+      "Code": "-",
+      "Description": "POS PARTS / ACCESSORIES ISSUE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "138",
+      "Code": "-",
+      "Description": "POS SND",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "111",
+      "Code": "-",
+      "Description": "POS SWAP",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "8",
+      "Code": "-",
+      "Description": "POS SWAPPING",
+      "Remarks": "POS SWAPPING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "34",
+      "Code": "-",
+      "Description": "PREPAID PLAN",
+      "Remarks": "PREPAID PLAN",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "112",
+      "Code": "-",
+      "Description": "PRINTER",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "137",
+      "Code": "-",
+      "Description": "PULLOUT\r\n\r\n",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "56",
+      "Code": "-",
+      "Description": "PULLOUT",
+      "Remarks": "PULLOUT",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "134",
+      "Code": "-",
+      "Description": "PULLOUT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "76",
+      "Code": "-",
+      "Description": "RENTED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "54",
+      "Code": "-",
+      "Description": "REPLACEMENT",
+      "Remarks": "REPLACEMENT",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "55",
+      "Code": "-",
+      "Description": "REPLACEMENT/MAINTENANCE",
+      "Remarks": "REPLACEMENT/MAINTENANCE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "9",
+      "Code": "-",
+      "Description": "REPROGRAMMING",
+      "Remarks": "REPROGRAMMING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "20",
+      "Code": "-",
+      "Description": "RESTAURANT DCC SETUP",
+      "Remarks": "0",
+      "QueryString": "RESTAURANT SET UP DCC MERCHANT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "21",
+      "Code": "-",
+      "Description": "RESTAURANT INST-DCC-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RESTAURANT WITH INSTALLMENT SET UP DCC MERCHANT WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "26",
+      "Code": "-",
+      "Description": "RETAIL INST SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SETUP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "23",
+      "Code": "-",
+      "Description": "RETAIL INST-DCC SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP DCC MERCHANT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "24",
+      "Code": "-",
+      "Description": "RETAIL INST-DCC-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP DCC MERCHANT WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "25",
+      "Code": "-",
+      "Description": "RETAIL INST-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "22",
+      "Code": "-",
+      "Description": "RETAIL SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL SETUP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "81",
+      "Code": "-",
+      "Description": "RETURNED-BANK",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "135",
+      "Code": "-",
+      "Description": "RM (TO)\r\n",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "113",
+      "Code": "-",
+      "Description": "SETTLEMENT PROBLEM",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "71",
+      "Code": "-",
+      "Description": "SINGLE PROPRIETORSHIP",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "32",
+      "Code": "-",
+      "Description": "SMART SIM",
+      "Remarks": "SMART SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "140",
+      "Code": "-",
+      "Description": "STANDARD",
+      "Remarks": "STANDARD",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "33",
+      "Code": "-",
+      "Description": "STANDARD PLAN",
+      "Remarks": "STANDARD PLAN",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "69",
+      "Code": "-",
+      "Description": "SUPERMARKET",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "114",
+      "Code": "-",
+      "Description": "TAMPERED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "115",
+      "Code": "-",
+      "Description": "TECHNICAL ASSISTANCE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "7",
+      "Code": "-",
+      "Description": "TEST TERMINAL",
+      "Remarks": "TEST TERMINAL",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "30",
+      "Code": "-",
+      "Description": "TNS SIM",
+      "Remarks": "TNS SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "101",
+      "Code": "-",
+      "Description": "VENDOR",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "103",
+      "Code": "-",
+      "Description": "VENDOR DEPENDENCY",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "96",
+      "Code": "-",
+      "Description": "VERIFICATION IN PROGRESS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "108",
+      "Code": "-",
+      "Description": "WORKPLACE (REGULAR)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "116",
+      "Code": "-",
+      "Description": "WRONG DATE / CMOS BATTERY",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "0",
+      "Code": "-",
+      "Description": "[NOT SPECIFIED]",
+      "Remarks": "[NOT SPECIFIED]",
+      "QueryString": "-",
+      "TypeValue": "0"
+    }
+  ]
+}

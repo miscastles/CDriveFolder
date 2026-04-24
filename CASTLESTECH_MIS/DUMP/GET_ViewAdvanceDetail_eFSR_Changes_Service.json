@@ -1,0 +1,15 @@
+Date/Time: 2026-04-23 17:54:03
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: eFSR Changes Service
+SearchValue: 50|119
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=eFSR Changes Service&p_SearchValue=50|119&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

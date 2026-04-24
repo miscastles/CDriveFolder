@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:05
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Multi Merchant Info
+SearchValue: 119
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Multi Merchant Info&p_SearchValue=119&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"MM_MID_1\": \"-\", \"MM_MID_2\": \"-\", \"MM_MID_3\": \"-\", \"MM_MID_4\": \"-\", \"MM_MID_5\": \"-\", \"MM_TID_1\": \"-\", \"MM_TID_2\": \"-\", \"MM_TID_3\": \"-\", \"MM_TID_4\": \"-\", \"MM_TID_5\": \"-\", \"MM_Name_1\": \"-\", \"MM_Name_2\": \"-\", \"MM_Name_3\": \"-\", \"MM_Name_4\": \"-\", \"MM_Name_5\": \"-\"}"
+    }
+  ]
+}

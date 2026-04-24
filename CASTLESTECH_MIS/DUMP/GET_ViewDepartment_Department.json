@@ -1,0 +1,51 @@
+Date/Time: 2026-04-23 18:37:47
+Method: GET
+StatementType: View
+MaintenanceType: Department
+SearchBy: Department
+SearchValue: 1|
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Department&p_SearchValue=1|&action=ViewDepartment
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Department",
+  "recordcount": "7",
+  "data": [
+    {
+      "DepartmentID": "4",
+      "Description": "ADMIN&FINANCE",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "3",
+      "Description": "GM&MANAGER",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "7",
+      "Description": "HELPDESK",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "5",
+      "Description": "OPERATIONS",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "2",
+      "Description": "SALES",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "1",
+      "Description": "SOFTDEV",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "6",
+      "Description": "SQA",
+      "isActive": "1"
+    }
+  ]
+}

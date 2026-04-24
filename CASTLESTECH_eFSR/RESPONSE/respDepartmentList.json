@@ -1,0 +1,37 @@
+{
+  "resp_code": "200",
+  "message": "List of Department",
+  "recordcount": "6",
+  "data": [
+    {
+      "DepartmentID": "4",
+      "Description": "ADMIN&FINANCE",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "3",
+      "Description": "GM&MANAGER",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "5",
+      "Description": "OPERATIONS",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "2",
+      "Description": "SALES",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "1",
+      "Description": "SOFTDEV",
+      "isActive": "1"
+    },
+    {
+      "DepartmentID": "6",
+      "Description": "SQA",
+      "isActive": "1"
+    }
+  ]
+}

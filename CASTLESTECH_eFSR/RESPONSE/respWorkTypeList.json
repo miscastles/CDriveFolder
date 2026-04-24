@@ -1,0 +1,31 @@
+{
+  "resp_code": "200",
+  "message": "WorkType list",
+  "recordcount": "3",
+  "data": [
+    {
+      "WorkTypeID": "1",
+      "Code": "WFH",
+      "Description": "WORK FROM HOME",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "WorkTypeID": "2",
+      "Code": "DTC",
+      "Description": "DIRECT TO CLIENT",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "WorkTypeID": "3",
+      "Code": "DO",
+      "Description": "DAYOFF",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    }
+  ]
+}

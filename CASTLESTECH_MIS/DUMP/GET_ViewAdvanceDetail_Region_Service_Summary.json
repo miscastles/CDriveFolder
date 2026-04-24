@@ -1,0 +1,24 @@
+Date/Time: 2026-04-22 16:32:21
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Region Service Summary
+SearchValue: PENDING|2026-04-01|2026-04-30
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Region Service Summary&p_SearchValue=PENDING|2026-04-01|2026-04-30&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Region Service Summary",
+  "recordcount": "2",
+  "data": [
+    {
+      "ID": "1",
+      "detail_info": "{\"Region\": \"METRO MANILA\", \"JobType\": 1, \"TPullOut\": 6, \"RegionType\": \"4\", \"TServicing\": 0, \"TReplacement\": 0, \"TInstallation\": 163, \"TReprogramming\": 1, \"ServiceJobTypeDescription\": \"INSTALLATION\"}"
+    },
+    {
+      "ID": "1",
+      "detail_info": "{\"Region\": \"PROVINCIAL\", \"JobType\": 1, \"TPullOut\": 0, \"RegionType\": \"5\", \"TServicing\": 0, \"TReplacement\": 0, \"TInstallation\": 674, \"TReprogramming\": 1, \"ServiceJobTypeDescription\": \"INSTALLATION\"}"
+    }
+  ]
+}

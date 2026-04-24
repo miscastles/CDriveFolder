@@ -1,0 +1,28 @@
+{
+  "resp_code": "200",
+  "message": "List of Particular",
+  "recordcount": "1",
+  "data": [
+    {
+      "ParticularID": "21",
+      "Name": "BPI",
+      "Address": "-",
+      "Mobile": "00000000000",
+      "ContactPerson": "-",
+      "TelNo": "-",
+      "Email": "MISCASTLES@GMAIL.COM",
+      "Department": "-",
+      "Position": "-",
+      "EmploymentStatus": "[NOT SPECIFIED]",
+      "IRIDNo": "0",
+      "IRNo": "-",
+      "TID": "-",
+      "MID": "-",
+      "IRStatus": "0",
+      "IRStatusDescription": "-",
+      "ClientID": "0",
+      "Region": "METRO MANILA",
+      "Province": "PASIG CITY"
+    }
+  ]
+}

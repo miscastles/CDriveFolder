@@ -1,0 +1,15 @@
+Date/Time: 2026-04-23 17:36:07
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Report Status
+SearchValue: SERVICE MAINTENANCE REPORT|2|PROCESSING|2026-04-23 17:36:07|STEPHEN I. DUMILI
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Report Status","p_SearchValue":"SERVICE MAINTENANCE REPORT|2|PROCESSING|2026-04-23 17:36:07|STEPHEN I. DUMILI"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Report Status Table"
+}

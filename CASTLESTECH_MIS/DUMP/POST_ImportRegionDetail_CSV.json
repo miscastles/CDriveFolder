@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 19:40:58
+Method: POST
+StatementType: Import
+MaintenanceType: Region Detail
+SearchBy: CSV
+SearchValue: im_clg_region_20260412_000011.csv
+ContentBody: {"p_StatementType":"Import","p_SearchBy":"CSV","p_SearchValue":"im_clg_region_20260412_000011.csv","p_MaintenanceType":"Region Detail"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=ImportRegionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Success import file",
+  "recordcount": "0",
+  "data": "Region CSV File"
+}

@@ -1,0 +1,35 @@
+{
+  "resp_code": "200",
+  "message": "List of Terminal Type",
+  "recordcount": "7",
+  "data": [
+    {
+      "TerminalTypeID": "3",
+      "Description": "ANDROID"
+    },
+    {
+      "TerminalTypeID": "20",
+      "Description": "ANDROID BASE"
+    },
+    {
+      "TerminalTypeID": "23",
+      "Description": "MAGIC BOX"
+    },
+    {
+      "TerminalTypeID": "2",
+      "Description": "MP200"
+    },
+    {
+      "TerminalTypeID": "22",
+      "Description": "POWER PACK"
+    },
+    {
+      "TerminalTypeID": "1",
+      "Description": "V3000"
+    },
+    {
+      "TerminalTypeID": "21",
+      "Description": "V3000 BASE"
+    }
+  ]
+}

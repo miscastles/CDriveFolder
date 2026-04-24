@@ -1,0 +1,160 @@
+Date/Time: 2026-04-22 16:30:49
+Method: GET
+StatementType: View
+MaintenanceType: IR
+SearchBy: Multi-Merchant Info
+SearchValue: 4448
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Multi-Merchant Info&p_SearchValue=4448&action=ViewAdvanceIR
+==============================
+{
+  "resp_code": "200",
+  "message": "List of IR",
+  "recordcount": "16",
+  "data": [
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3480",
+      "IRNo": "BPII-260413-0010001",
+      "TID": "60501287",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3481",
+      "IRNo": "BPII-260413-0010002",
+      "TID": "60501288",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3482",
+      "IRNo": "BPII-260413-0010003",
+      "TID": "60501289",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3483",
+      "IRNo": "BPII-260413-0010004",
+      "TID": "60501290",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3484",
+      "IRNo": "BPII-260413-0010005",
+      "TID": "60501291",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3485",
+      "IRNo": "BPII-260413-0010006",
+      "TID": "60501292",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3486",
+      "IRNo": "BPII-260413-0010007",
+      "TID": "60501293",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3487",
+      "IRNo": "BPII-260413-0010008",
+      "TID": "60501294",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3488",
+      "IRNo": "BPII-260413-0010009",
+      "TID": "60501295",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3489",
+      "IRNo": "BPII-260413-0010010",
+      "TID": "60501296",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3490",
+      "IRNo": "BPII-260413-0010011",
+      "TID": "60501297",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3491",
+      "IRNo": "BPII-260413-0010012",
+      "TID": "60501298",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3492",
+      "IRNo": "BPII-260413-0010013",
+      "TID": "60501299",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3493",
+      "IRNo": "BPII-260413-0010014",
+      "TID": "60501300",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3494",
+      "IRNo": "BPII-260413-0010015",
+      "TID": "60501301",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    },
+    {
+      "MerchantID": "4448",
+      "IRIDNo": "3495",
+      "IRNo": "BPII-260413-0010016",
+      "TID": "60501302",
+      "MID": "000006080002420",
+      "IRStatus": "7",
+      "IRStatusDescription": "INSTALLED"
+    }
+  ]
+}

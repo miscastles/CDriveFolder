@@ -1,0 +1,327 @@
+{
+  "resp_code": "200",
+  "message": "Type List list",
+  "recordcount": "40",
+  "data": [
+    {
+      "TypeID": "0",
+      "Code": "-",
+      "Description": "[NOT SPECIFIED]",
+      "Remarks": "[NOT SPECIFIED]",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "4",
+      "Code": "-",
+      "Description": "NEW INSTALLATION",
+      "Remarks": "NEW INSTALLATION",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "5",
+      "Code": "-",
+      "Description": "ADDITIONAL POS",
+      "Remarks": "ADDITIONAL POS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "6",
+      "Code": "-",
+      "Description": "EXHIBIT POS",
+      "Remarks": "EXHIBIT POS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "7",
+      "Code": "-",
+      "Description": "TEST TERMINAL",
+      "Remarks": "TEST TERMINAL",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "8",
+      "Code": "-",
+      "Description": "POS SWAPPING",
+      "Remarks": "POS SWAPPING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "9",
+      "Code": "-",
+      "Description": "REPROGRAMMING",
+      "Remarks": "REPROGRAMMING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "10",
+      "Code": "-",
+      "Description": "LEASING",
+      "Remarks": "LEASING",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "11",
+      "Code": "-",
+      "Description": "OUTRIGHT",
+      "Remarks": "OUTRIGHT",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "12",
+      "Code": "-",
+      "Description": "CREDIT",
+      "Remarks": "CREDIT APPLICATION",
+      "QueryString": "CREDIT^DINERS^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "13",
+      "Code": "-",
+      "Description": "DEBIT",
+      "Remarks": "DEBIT APPLICATION",
+      "QueryString": "DEBIT^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "14",
+      "Code": "-",
+      "Description": "INSTALLMENT",
+      "Remarks": "INSTALLMENT APPLICATION",
+      "QueryString": "ZERO INST^ZERO BNPL^REG INST^REG BNPL^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "15",
+      "Code": "-",
+      "Description": "BDOPAY",
+      "Remarks": "WALLET APPLICATION",
+      "QueryString": "WECHAT^ALIPAY^GRABPAY^GCASH^WECHAT AND ALIPAY^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "16",
+      "Code": "-",
+      "Description": "CUP",
+      "Remarks": "CUP APPLICATION",
+      "QueryString": "CUP^",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "17",
+      "Code": "-",
+      "Description": "CASTLES SG",
+      "Remarks": "CASTLES SG",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "18",
+      "Code": "-",
+      "Description": "CITAS",
+      "Remarks": "CITAS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "19",
+      "Code": "-",
+      "Description": "CASHOUT SETUP",
+      "Remarks": "0",
+      "QueryString": "ATM CASH OUT SET UP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "20",
+      "Code": "-",
+      "Description": "RESTAURANT DCC SETUP",
+      "Remarks": "0",
+      "QueryString": "RESTAURANT SET UP DCC MERCHANT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "21",
+      "Code": "-",
+      "Description": "RESTAURANT INST-DCC-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RESTAURANT WITH INSTALLMENT SET UP DCC MERCHANT WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "22",
+      "Code": "-",
+      "Description": "RETAIL SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL SETUP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "23",
+      "Code": "-",
+      "Description": "RETAIL INST-DCC SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP DCC MERCHANT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "24",
+      "Code": "-",
+      "Description": "RETAIL INST-DCC-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP DCC MERCHANT WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "25",
+      "Code": "-",
+      "Description": "RETAIL INST-WALLET SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SET UP WITH ALIPAY AND WITH WECHAT",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "26",
+      "Code": "-",
+      "Description": "RETAIL INST SETUP",
+      "Remarks": "0",
+      "QueryString": "RETAIL WITH INSTALLMENT SETUP",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "30",
+      "Code": "-",
+      "Description": "TNS SIM",
+      "Remarks": "TNS SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "31",
+      "Code": "-",
+      "Description": "GLOBE SIM",
+      "Remarks": "GLOBE SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "32",
+      "Code": "-",
+      "Description": "SMART SIM",
+      "Remarks": "SMART SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "33",
+      "Code": "-",
+      "Description": "STANDARD PLAN",
+      "Remarks": "STANDARD PLAN",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "34",
+      "Code": "-",
+      "Description": "PREPAID PLAN",
+      "Remarks": "PREPAID PLAN",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "35",
+      "Code": "-",
+      "Description": "3 MONTHS TERM",
+      "Remarks": "3 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "3"
+    },
+    {
+      "TypeID": "36",
+      "Code": "-",
+      "Description": "6 MONTHS TERM",
+      "Remarks": "6 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "6"
+    },
+    {
+      "TypeID": "37",
+      "Code": "-",
+      "Description": "12 MONTHS TERM",
+      "Remarks": "12 MONTHS TERM",
+      "QueryString": "-",
+      "TypeValue": "12"
+    },
+    {
+      "TypeID": "38",
+      "Code": "-",
+      "Description": "MY EVO SIM",
+      "Remarks": "MY EVO SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "40",
+      "Code": "-",
+      "Description": "GLOBE - CITAS",
+      "Remarks": "GLOBE - CITAS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "41",
+      "Code": "-",
+      "Description": "GLOBE - MCC",
+      "Remarks": "GLOBE - MCC",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "42",
+      "Code": "-",
+      "Description": "CITAS TNS",
+      "Remarks": "CITAS TNS",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "43",
+      "Code": "-",
+      "Description": "CITAS MY EVO",
+      "Remarks": "CITAS MY EVO",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "44",
+      "Code": "-",
+      "Description": "LEASING BILLING TYPE",
+      "Remarks": "LEASING BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "45",
+      "Code": "-",
+      "Description": "OUTRIGHT BILLING TYPE",
+      "Remarks": "OUTRIGHT BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "46",
+      "Code": "-",
+      "Description": "OTHERS BILLING TYPE",
+      "Remarks": "OTHERS BILLING TYPE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    }
+  ]
+}

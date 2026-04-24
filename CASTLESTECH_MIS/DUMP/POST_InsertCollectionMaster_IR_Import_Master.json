@@ -1,0 +1,20 @@
+Date/Time: 2026-04-12 19:50:53
+Method: POST
+StatementType: Insert
+MaintenanceType: IR Import Master
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"IR Import Master","p_SQL":" ('2026-04-12 19:32:03',  'S1E MINI BATCH 3_WITHOUT_SN.XLSX',  'S1E MINI BATCH 3_WITHOUT_SN.XLSX',  '',  '2026-04-12 19:32:03',  'STEPHEN I. DUMILI',  'STEPHEN I. DUMILI') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=InsertCollectionMaster
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "IR Import Master",
+      "LastInsertID": "23"
+    }
+  ]
+}

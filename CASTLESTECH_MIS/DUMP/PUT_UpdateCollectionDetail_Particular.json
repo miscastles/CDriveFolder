@@ -1,0 +1,15 @@
+Date/Time: 2026-04-22 14:30:39
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Particular
+SearchValue: 1766|DIANNE CECILLE CORPUZ|BACOOR CAVITE|-|-|-|0|0|3|EMPLOYEE|-||09173085784||hernandezdiannececille@gmail.com||148|BACOOR CAVITE|5|PROVINCIAL|6|3|PROVISIONARY|||1|0|0|0|0|0|||-|2026-04-14|-|-|-|-|[NOT SPECIFIED]|-|[NOT SPECIFIED]|2000-01-01|-|-|2026-04-14|-|-|-|-
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Particular","p_SearchValue":"1766|DIANNE CECILLE CORPUZ|BACOOR CAVITE|-|-|-|0|0|3|EMPLOYEE|-||09173085784||hernandezdiannececille@gmail.com||148|BACOOR CAVITE|5|PROVINCIAL|6|3|PROVISIONARY|||1|0|0|0|0|0|||-|2026-04-14|-|-|-|-|[NOT SPECIFIED]|-|[NOT SPECIFIED]|2000-01-01|-|-|2026-04-14|-|-|-|-"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Particular Table"
+}

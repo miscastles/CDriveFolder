@@ -1,0 +1,32 @@
+Date/Time: 2026-04-23 18:37:56
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Whos Dashboard Online
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Whos Dashboard Online&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Whos Dashboard Online",
+  "recordcount": "4",
+  "data": [
+    {
+      "ID": "2994",
+      "detail_info": "{\"LogID\": 2994, \"UserID\": 11, \"LogDate\": \"2026-04-23\", \"LogTime\": \"14:09:33.000000\", \"FullName\": \"STEPHEN I. DUMILI\", \"UserName\": \"ADMIN\", \"ComputerName\": \"Web Access\", \"PublishVersion\": \"v1.0.0.0\"}"
+    },
+    {
+      "ID": "2991",
+      "detail_info": "{\"LogID\": 2991, \"UserID\": 182, \"LogDate\": \"2026-04-23\", \"LogTime\": \"13:18:42.000000\", \"FullName\": \"REYREN DE GUZMAN\", \"UserName\": \"REYREN\", \"ComputerName\": \"Web Access\", \"PublishVersion\": \"v1.0.0.0\"}"
+    },
+    {
+      "ID": "2987",
+      "detail_info": "{\"LogID\": 2987, \"UserID\": 293, \"LogDate\": \"2026-04-23\", \"LogTime\": \"10:33:17.000000\", \"FullName\": \"AJ DIAZ-BPI\", \"UserName\": \"AJDIAZ\", \"ComputerName\": \"Web Access\", \"PublishVersion\": \"v1.0.0.0\"}"
+    },
+    {
+      "ID": "2979",
+      "detail_info": "{\"LogID\": 2979, \"UserID\": 306, \"LogDate\": \"2026-04-23\", \"LogTime\": \"08:25:06.000000\", \"FullName\": \"ROBERT T.SALAS JR-BPI\", \"UserName\": \"SALASR\", \"ComputerName\": \"Web Access\", \"PublishVersion\": \"v1.0.0.0\"}"
+    }
+  ]
+}

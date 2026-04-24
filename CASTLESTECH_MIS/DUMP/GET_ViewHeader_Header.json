@@ -1,0 +1,25 @@
+Date/Time: 2026-04-23 18:37:51
+Method: GET
+StatementType: View
+MaintenanceType: Header
+SearchBy: 
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=&p_SearchValue=&action=ViewHeader
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Header",
+  "recordcount": "1",
+  "data": [
+    {
+      "HeaderID": "1",
+      "Name": "CASTLES INTL. TECH & SERVICES PH",
+      "Header1": "UNIT 616, CITY AND LAND MEGA PLAZA ADB AVE. COR GARNET ROAD,",
+      "Header2": "ORTIGAS CENTER, SAN ANTONIO, PASIG CITY, 1605 PHILIPPINES",
+      "Header3": "T (+632) 584-3540",
+      "Header4": "REGISTRATION NO.:CS201622249",
+      "Header5": "-"
+    }
+  ]
+}

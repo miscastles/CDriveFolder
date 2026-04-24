@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:35:47
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Report Status Info
+SearchValue: SERVICE MAINTENANCE REPORT
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Report Status Info&p_SearchValue=SERVICE MAINTENANCE REPORT&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"ID\": 2, \"Status\": \"PROCESSING\", \"isReset\": 1, \"StatusID\": 2, \"ReportDesc\": \"SERVICE MAINTENANCE REPORT\", \"ProcessedAt\": \"02-12-2026 06:13 PM\", \"ProcessedBy\": \"REYREN DE GUZMAN\", \"DateTimeStamp\": \"07-02-2025 03:06 PM\"}"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "resp_code": "200",
+  "message": "List of Terminal Type",
+  "recordcount": "3",
+  "data": [
+    {
+      "TerminalTypeID": "3",
+      "Description": "ANDROID"
+    },
+    {
+      "TerminalTypeID": "2",
+      "Description": "MP200"
+    },
+    {
+      "TerminalTypeID": "1",
+      "Description": "V3000"
+    }
+  ]
+}

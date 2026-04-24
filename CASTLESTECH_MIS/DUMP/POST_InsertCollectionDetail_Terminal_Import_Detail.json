@@ -1,0 +1,20 @@
+Date/Time: 2026-03-11 13:57:03
+Method: POST
+StatementType: Insert
+MaintenanceType: Terminal Import Detail
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Terminal Import Detail","p_SQL":"('11','0','100000000010','100000000010','ANDROID','S1E-MINI2','CASTLES','2026-03-11','2026-03-11','3','31','3','0','0','0','2','CITAS F.E','0','[NOT SPECIFIED]','CITAS','','0','0','AVAILABLE','1')"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "Terminal Import Detail",
+      "LastInsertID": "510"
+    }
+  ]
+}

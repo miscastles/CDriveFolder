@@ -1,0 +1,15 @@
+Date/Time: 2026-04-21 14:48:38
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Reset eFSR Generator
+SearchValue: 62544|57563|0
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Reset eFSR Generator","p_SearchValue":"62544|57563|0"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Reset eFSR Generator Table"
+}

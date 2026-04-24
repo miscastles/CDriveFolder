@@ -1,0 +1,456 @@
+Date/Time: 2026-04-20 16:19:27
+Method: GET
+StatementType: View
+MaintenanceType: Privacy
+SearchBy: Privacy Detail
+SearchValue: 311|0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=View&p_SearchBy=Privacy Detail&p_SearchValue=311|0&action=ViewPrivacy
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Privacy",
+  "recordcount": "40",
+  "data": [
+    {
+      "PrivacyID": "1",
+      "Form": "ADMINISTRATIVE",
+      "Description": "ADMIN-SERVICE BILLING",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "5",
+      "Form": "FINANCE",
+      "Description": "FINANCE-ERM BILLING",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "12",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-MERCHANT",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "13",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-CLIENT",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "14",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-EMPLOYEE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "16",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-TERMINAL TYPE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "17",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-TERMINAL MODEL",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "18",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-TERMINAL BRAND",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "19",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-TERMINAL STATUS",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "20",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-SERVICE PROVIDER",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "21",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-SERVICE TYPE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "22",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-PROVINCE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "23",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-REGION",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "24",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-REASON",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "25",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-RESOLUTION",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "26",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-EXPENSES",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "27",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-LEAVE TYPE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "28",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-HOLIDAY",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "29",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-WORK TYPE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "30",
+      "Form": "SERVICE",
+      "Description": "SERVICE-IR",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "32",
+      "Form": "SERVICE",
+      "Description": "SERVICE-JOB ORDER",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "33",
+      "Form": "SERVICE",
+      "Description": "SERVICE-FSR",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "34",
+      "Form": "REPORTS",
+      "Description": "REPORTS-ADMINISTRATIVE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "35",
+      "Form": "REPORTS",
+      "Description": "REPORTS-FINANCE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "36",
+      "Form": "REPORTS",
+      "Description": "REPORTS-OPERATION",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "37",
+      "Form": "USER",
+      "Description": "ENROLLMENT-USER",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "38",
+      "Form": "INVENTORY",
+      "Description": "INVENTORY-TERMINAL",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "41",
+      "Form": "INVENTORY",
+      "Description": "INVENTORY-SIM",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "47",
+      "Form": "SERVICE",
+      "Description": "MAINTENACE-CLOSE TICKET",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "48",
+      "Form": "INVENTORY",
+      "Description": "INVENTORY-COMPONENTS",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "49",
+      "Form": "SERVICE",
+      "Description": "MAITENANCE-APPLICATION INFORMATION",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "50",
+      "Form": "SERVICE",
+      "Description": "MAINTENANCE-UPDATE DIAGNOSTIC",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "51",
+      "Form": "ENROLLMENT",
+      "Description": "ENROLLMENT-TYPE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "53",
+      "Form": "MSP",
+      "Description": "MSP-MERCHANT ONBOARDING",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "54",
+      "Form": "MSP",
+      "Description": "MSP-MERCHANT VALIDATION",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "55",
+      "Form": "SERVICE",
+      "Description": "SERVICE-HELPDESK",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "56",
+      "Form": "SERVICE",
+      "Description": "MAINTENANCE-UPDATE REQUEST ID",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "57",
+      "Form": "SERVICE",
+      "Description": "MAINTENANCE-UPDATE SERVICE STATUS",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "60",
+      "Form": "SERVICE",
+      "Description": "MAINTENANCE-UPDATE OVERRIDE SERVICE",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    },
+    {
+      "PrivacyID": "61",
+      "Form": "FINANCE",
+      "Description": "FINANCE-ERM SETTLEMENT REPORT",
+      "isAdd": "1",
+      "isDelete": "1",
+      "isUpdate": "1",
+      "isView": "1",
+      "isPrint": "1",
+      "isChecked": "1"
+    }
+  ]
+}

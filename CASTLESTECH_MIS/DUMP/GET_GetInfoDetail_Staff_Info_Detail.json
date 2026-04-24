@@ -1,0 +1,19 @@
+Date/Time: 2026-04-22 14:32:39
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Staff Info Detail
+SearchValue: 697|0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Staff Info Detail&p_SearchValue=697|0&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"ParticularID\":697, \"JobDescription\":\"-\", \"OnBoardDate\":\"2025-09-19\", \"TINNo\":\"-\", \"PhilhealthNo\":\"-\", \"SSSNo\":\"-\", \"HDMFNo\":\"-\", \"EducLevel\":\"[NOT SPECIFIED]\", \"PresentID\":\"-\", \"BirthDate\":\"2025-09-19\", \"Gender\":\"[NOT SPECIFIED]\", \"ResignDate\":\"2000-01-01\", \"PresentIDNo\":\"-\", \"AccountInfo\":\"-\", \"NbiReq\":\"-\", \"SchoolReq\":\"-\", \"AppFormReq\":\"-\", \"WaiverReq\":\"-\", \"TenureYears\":\"0.07\", \"Age\":\"0.07\"}"
+    }
+  ]
+}

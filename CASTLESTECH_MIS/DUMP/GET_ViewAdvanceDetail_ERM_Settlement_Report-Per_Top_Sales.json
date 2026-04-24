@@ -1,0 +1,76 @@
+Date/Time: 2026-02-19 12:37:51
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: ERM Settlement Report-Per Top Sales
+SearchValue: 0000-00-00|0000-00-00|
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&p_StatementType=View&p_SearchBy=ERM Settlement Report-Per Top Sales&p_SearchValue=0000-00-00|0000-00-00|&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "ERM Settlement Report-Per Top Sales",
+  "recordcount": "15",
+  "data": [
+    {
+      "ID": "30054125",
+      "detail_info": "{\"TID\": \"30054125\", \"Total\": \"3,126,716.64\", \"MerchantName\": \"LING CHAN RESTAURANT\"}"
+    },
+    {
+      "ID": "50009197",
+      "detail_info": "{\"TID\": \"50009197\", \"Total\": \"2,373,918.76\", \"MerchantName\": \"CAFE ALEJAN GOOD PASTRY CAFE\"}"
+    },
+    {
+      "ID": "30055700",
+      "detail_info": "{\"TID\": \"30055700\", \"Total\": \"1,840,040.08\", \"MerchantName\": \"AMAZING STAR COMM MKTG\"}"
+    },
+    {
+      "ID": "30053084",
+      "detail_info": "{\"TID\": \"30053084\", \"Total\": \"1,608,000.00\", \"MerchantName\": \"CPAP AND SLEEP DISORDER CLINIC\"}"
+    },
+    {
+      "ID": "30052527",
+      "detail_info": "{\"TID\": \"30052527\", \"Total\": \"1,421,715.45\", \"MerchantName\": \"PETOLOGY ANIMAL HOSP\"}"
+    },
+    {
+      "ID": "30055544",
+      "detail_info": "{\"TID\": \"30055544\", \"Total\": \"1,417,312.00\", \"MerchantName\": \"SHE SHOPS GADGETS SHOP\"}"
+    },
+    {
+      "ID": "30023811",
+      "detail_info": "{\"TID\": \"30023811\", \"Total\": \"1,368,021.35\", \"MerchantName\": \"RESTAURANT DEPOT PASAY\"}"
+    },
+    {
+      "ID": "30054829",
+      "detail_info": "{\"TID\": \"30054829\", \"Total\": \"1,261,110.97\", \"MerchantName\": \"826 AUTO AESTHETIC CAINTA\"}"
+    },
+    {
+      "ID": "30023812",
+      "detail_info": "{\"TID\": \"30023812\", \"Total\": \"1,209,263.55\", \"MerchantName\": \"RESTAURANT DEPOT PASAY\"}"
+    },
+    {
+      "ID": "50007810",
+      "detail_info": "{\"TID\": \"50007810\", \"Total\": \"1,129,600.00\", \"MerchantName\": \"THE PHYSIO SPA INC\"}"
+    },
+    {
+      "ID": "50010278",
+      "detail_info": "{\"TID\": \"50010278\", \"Total\": \"986,998.02\", \"MerchantName\": \"KALORIZIKO FOOD SERVICES INC TSURUMARU UDON\"}"
+    },
+    {
+      "ID": "30051995",
+      "detail_info": "{\"TID\": \"30051995\", \"Total\": \"954,885.00\", \"MerchantName\": \"PINEHILLS ANDY DYE\"}"
+    },
+    {
+      "ID": "30053605",
+      "detail_info": "{\"TID\": \"30053605\", \"Total\": \"938,273.53\", \"MerchantName\": \"MQ LIGHTING ENTERPRISES INC\"}"
+    },
+    {
+      "ID": "50007904",
+      "detail_info": "{\"TID\": \"50007904\", \"Total\": \"918,450.00\", \"MerchantName\": \"WAVESKINBACOOR SKIN CARE CLINIC\"}"
+    },
+    {
+      "ID": "50011039",
+      "detail_info": "{\"TID\": \"50011039\", \"Total\": \"908,502.01\", \"MerchantName\": \"HANYAH JEWELRY SHOP\"}"
+    }
+  ]
+}
