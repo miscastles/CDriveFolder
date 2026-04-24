@@ -1,0 +1,20 @@
+Date/Time: 2026-04-12 13:16:11
+Method: POST
+StatementType: Insert
+MaintenanceType: Terminal Import Master
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Terminal Import Master","p_SQL":" ('2026-04-12 13:16:11',  'S1E MINI2_TERMINAL IMPORT_1.XLSX',  'S1E MINI2_TERMINAL IMPORT_1.XLSX',  '',  '2026-04-12 13:16:11',  'STEPHEN I. DUMILI',  'STEPHEN I. DUMILI') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=InsertCollectionMaster
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "Terminal Import Master",
+      "LastInsertID": "17"
+    }
+  ]
+}

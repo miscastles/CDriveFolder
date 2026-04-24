@@ -1,0 +1,15 @@
+Date/Time: 2026-04-23 18:38:34
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: User LogOut
+SearchValue: 3011|11|User LogOut|2026-04-23 18:38:34|1|SUCCESS|PUBLISH VERSION
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"User LogOut","p_SearchValue":"3011|11|User LogOut|2026-04-23 18:38:34|1|SUCCESS|PUBLISH VERSION"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "User LogOut Table"
+}

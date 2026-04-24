@@ -1,0 +1,24 @@
+﻿[INFO] Logs backed up to C:\CASTLESTECH_EMAILER\LOGS\Logs_2026_02_18.txt and cleared successfully. ─ 02-18-2026 18:00:00
+
+[INFO] Application Started ─ 02-18-2026 18:05:49
+
+[INFO] Application will START every: 18:09:00 ─ 02-18-2026 18:05:49
+
+[INFO] Application will STOP every: 18:08:00 ─ 02-18-2026 18:05:49
+
+[INFO] Sending emails every: 3m ─ 02-18-2026 18:05:49
+
+[INFO] Bounce emails checking every: 1m ─ 02-18-2026 18:05:49
+
+[INFO] Clear Logs Schedule: 06:07 PM ─ 02-18-2026 18:05:49
+
+[INFO] Clear Logs Schedule: 18:07:00 ─ 02-18-2026 18:05:49
+
+[INFO] Failed email scheduler started. ─ 02-18-2026 18:05:49
+
+[INFO] Failed report scheduled at: 17:43:00 ─ 02-18-2026 18:05:49
+
+[INFO] Daily schedule reset ─ 02-18-2026 18:05:49
+
+[INFO] Start Clearing Logs ─ 02-18-2026 18:07:00
+

@@ -1,0 +1,52 @@
+{
+  "resp_code": "200",
+  "message": "List of Terminal Status",
+  "recordcount": "9",
+  "data": [
+    {
+      "TerminalStatusID": "7",
+      "Description": "INSTALLED",
+      "TerminalStatusType": "7"
+    },
+    {
+      "TerminalStatusID": "1",
+      "Description": "AVAILABLE",
+      "TerminalStatusType": "1"
+    },
+    {
+      "TerminalStatusID": "8",
+      "Description": "DISPATCH",
+      "TerminalStatusType": "8"
+    },
+    {
+      "TerminalStatusID": "2",
+      "Description": "ALLOCATED",
+      "TerminalStatusType": "2"
+    },
+    {
+      "TerminalStatusID": "4",
+      "Description": "DEFECTIVE",
+      "TerminalStatusType": "4"
+    },
+    {
+      "TerminalStatusID": "5",
+      "Description": "LOST",
+      "TerminalStatusType": "5"
+    },
+    {
+      "TerminalStatusID": "6",
+      "Description": "LOAN/BORROW",
+      "TerminalStatusType": "6"
+    },
+    {
+      "TerminalStatusID": "3",
+      "Description": "FOR REPAIR",
+      "TerminalStatusType": "3"
+    },
+    {
+      "TerminalStatusID": "15",
+      "Description": "LEASING",
+      "TerminalStatusType": "15"
+    }
+  ]
+}

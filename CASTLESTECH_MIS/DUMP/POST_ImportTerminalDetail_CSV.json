@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 13:16:49
+Method: POST
+StatementType: Import
+MaintenanceType: Import Terminal Detail
+SearchBy: CSV
+SearchValue: im_clg_sern_20260412_000011_001.csv
+ContentBody: {"p_StatementType":"Import","p_SearchBy":"CSV","p_SearchValue":"im_clg_sern_20260412_000011_001.csv","p_MaintenanceType":"Import Terminal Detail"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=ImportTerminalDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Success import file",
+  "recordcount": "0",
+  "data": "Terminal Detail CSV File"
+}

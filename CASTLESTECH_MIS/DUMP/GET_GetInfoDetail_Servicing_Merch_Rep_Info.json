@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:02
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Servicing Merch Rep Info
+SearchValue: 50
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Servicing Merch Rep Info&p_SearchValue=50&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "50|ROBERT T. SALAS|-|9171604961|-"
+    }
+  ]
+}

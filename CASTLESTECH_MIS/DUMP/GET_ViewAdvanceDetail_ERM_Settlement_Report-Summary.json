@@ -1,0 +1,32 @@
+Date/Time: 2026-02-19 12:37:28
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: ERM Settlement Report-Summary
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&p_StatementType=View&p_SearchBy=ERM Settlement Report-Summary&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "ERM Settlement Report-Summary",
+  "recordcount": "4",
+  "data": [
+    {
+      "ID": "1",
+      "detail_info": "{\"TCount\": \"6337\", \"EndDate\": \"2026-02-16\", \"TAmount\": \"82,975,447.73\", \"StartDate\": \"2026-02-01\", \"Description\": \"Credit\", \"TransTypeID\": 1}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"TCount\": \"3753\", \"EndDate\": \"2026-02-16\", \"TAmount\": \"18,366,153.85\", \"StartDate\": \"2026-02-01\", \"Description\": \"Debit\", \"TransTypeID\": 2}"
+    },
+    {
+      "ID": "3",
+      "detail_info": "{\"TCount\": \"17\", \"EndDate\": \"2026-02-15\", \"TAmount\": \"10,762.10\", \"StartDate\": \"2026-02-01\", \"Description\": \"QRPay\", \"TransTypeID\": 3}"
+    },
+    {
+      "ID": "4",
+      "detail_info": "{\"TCount\": \"2526\", \"EndDate\": \"2026-02-16\", \"TAmount\": \"7,896,480.31\", \"StartDate\": \"2026-02-01\", \"Description\": \"QRPh\", \"TransTypeID\": 4}"
+    }
+  ]
+}

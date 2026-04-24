@@ -1,0 +1,63 @@
+{
+"resp_code": "200",
+"message": "List of Bank",
+"recordcount": "2",
+"data": [
+	{
+		"code": "bpi",
+		"source": "MYSQLSERVER",
+		"server": "127.0.0.1",
+		"database": "bpi_miscastlesdb",
+		"username": "bpi_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "mcc",
+		"source": "MYSQLSERVER",
+		"server": "127.0.0.1",
+		"database": "miscastlesdb",
+		"username": "miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "msp",
+		"source": "MYSQLSERVER",
+		"server": "127.0.0.1",
+		"database": "msp_miscastlesdb",
+		"username": "msp_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "tbg",
+		"source": "MYSQLSERVER",
+		"server": "127.0.0.1",
+		"database": "tbg_miscastlesdb",
+		"username": "tbg_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
+		"code": "clg",
+		"source": "MYSQLSERVER",
+		"server": "127.0.0.1",
+		"database": "clg_miscastlesdb",
+		"username": "clg_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	}
+
+]
+}

@@ -1,0 +1,40 @@
+Date/Time: 2026-04-23 18:37:48
+Method: GET
+StatementType: View
+MaintenanceType: Type
+SearchBy: WorkType
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=WorkType&p_SearchValue=&action=ViewType
+==============================
+{
+  "resp_code": "200",
+  "message": "WorkType list",
+  "recordcount": "3",
+  "data": [
+    {
+      "WorkTypeID": "1",
+      "Code": "WFH",
+      "Description": "WORK FROM HOME",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "WorkTypeID": "2",
+      "Code": "DTC",
+      "Description": "DIRECT TO CLIENT",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "WorkTypeID": "3",
+      "Code": "DO",
+      "Description": "DAYOFF",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0"
+    }
+  ]
+}

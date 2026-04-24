@@ -1,0 +1,112 @@
+Date/Time: 2026-04-22 16:56:26
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: eFSR Changes Mapping
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=eFSR Changes Mapping&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "eFSR Changes Mapping",
+  "recordcount": "24",
+  "data": [
+    {
+      "MapID": "480",
+      "detail_info": "{\"MapID\": 480, \"MapTo\": \"Change TID To\", \"MapFrom\": \"Change Merchant TID From\", \"MaxLimit\": 8, \"FieldName\": \"TID\", \"FieldType\": 3, \"TableName\": \"tblirdetail\", \"Description\": \"Merchant-TID\", \"FieldKeyValue\": \"0\", \"FieldNestedObj\": \"0\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "481",
+      "detail_info": "{\"MapID\": 481, \"MapTo\": \"Change MID To\", \"MapFrom\": \"Change Merchant MID From\", \"MaxLimit\": 15, \"FieldName\": \"MID\", \"FieldType\": 3, \"TableName\": \"tblirdetail\", \"Description\": \"Merchant-MID\", \"FieldKeyValue\": \"0\", \"FieldNestedObj\": \"0\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "482",
+      "detail_info": "{\"MapID\": 482, \"MapTo\": \"Change MERHANT NAME To\", \"MapFrom\": \"Change MERHANT NAME From\", \"MaxLimit\": 255, \"FieldName\": \"Name\", \"FieldType\": 3, \"TableName\": \"tblparticular\", \"Description\": \"Merchant-Name\", \"FieldKeyValue\": \"0\", \"FieldNestedObj\": \"0\", \"FieldSearchKey\": \"ParticularID\"}"
+    },
+    {
+      "MapID": "483",
+      "detail_info": "{\"MapID\": 483, \"MapTo\": \"Change MERHANT ADDRESS To\", \"MapFrom\": \"Change MERHANT ADDRESS From\", \"MaxLimit\": 255, \"FieldName\": \"Address\", \"FieldType\": 3, \"TableName\": \"tblparticular\", \"Description\": \"Merchant Address\", \"FieldKeyValue\": \"0\", \"FieldNestedObj\": \"0\", \"FieldSearchKey\": \"ParticularID\"}"
+    },
+    {
+      "MapID": "485",
+      "detail_info": "{\"MapID\": 485, \"MapTo\": \"Change Tip Adjust Limit To\", \"MapFrom\": \"Change Tip Adjust Limit From\", \"MaxLimit\": 255, \"FieldName\": \"profile_info\", \"FieldType\": 2, \"TableName\": \"tblirdetail\", \"Description\": \"Tip Adjust Limit\", \"FieldKeyValue\": \"Tip Adjust Limit (To be specified)\", \"FieldNestedObj\": \"\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "488",
+      "detail_info": "{\"MapID\": 488, \"MapTo\": \"Change Alipay TID To\", \"MapFrom\": \"Change Alipay TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Alipay-TID\", \"FieldKeyValue\": \"Alipay TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "489",
+      "detail_info": "{\"MapID\": 489, \"MapTo\": \"Change Alipay MID To\", \"MapFrom\": \"Change Alipay MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Alipay-MID\", \"FieldKeyValue\": \"Alipay MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "490",
+      "detail_info": "{\"MapID\": 490, \"MapTo\": \"Change QR-P2M TID To\", \"MapFrom\": \"Change QR-P2M TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"QR-P2M-TID\", \"FieldKeyValue\": \"QR-P2M (TID)\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "491",
+      "detail_info": "{\"MapID\": 491, \"MapTo\": \"Change QR-P2M MID To\", \"MapFrom\": \"Change QR-P2M MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"QR-P2M-MID\", \"FieldKeyValue\": \"QR-P2M (MID)\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "492",
+      "detail_info": "{\"MapID\": 492, \"MapTo\": \"Change Multi-Merchant 1-Name To\", \"MapFrom\": \"Change Multi-Merchant 1-Name From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 1-Name\", \"FieldKeyValue\": \"Multi-merchant 1 - Name\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "493",
+      "detail_info": "{\"MapID\": 493, \"MapTo\": \"Change Multi-Merchant 1-TID To\", \"MapFrom\": \"Change Multi-Merchant 1-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 1-TID\", \"FieldKeyValue\": \"Multi-merchant 1 - TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "494",
+      "detail_info": "{\"MapID\": 494, \"MapTo\": \"Change Multi-Merchant 1-MID To\", \"MapFrom\": \"Change Multi-Merchant 1-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 1-MID\", \"FieldKeyValue\": \"Multi-merchant 1 - MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "495",
+      "detail_info": "{\"MapID\": 495, \"MapTo\": \"Change Multi-Merchant 2-Name To\", \"MapFrom\": \"Change Multi-Merchant 2-Name From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 2-Name\", \"FieldKeyValue\": \"Multi-merchant 2 - Name\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "496",
+      "detail_info": "{\"MapID\": 496, \"MapTo\": \"Change Multi-Merchant 2-TID To\", \"MapFrom\": \"Change Multi-Merchant 2-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 2-TID\", \"FieldKeyValue\": \"Multi-merchant 2 - TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "497",
+      "detail_info": "{\"MapID\": 497, \"MapTo\": \"Change Multi-Merchant 2-MID To\", \"MapFrom\": \"Change Multi-Merchant 2-MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 2-MID\", \"FieldKeyValue\": \"Multi-merchant 2 - MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "498",
+      "detail_info": "{\"MapID\": 498, \"MapTo\": \"Change Multi-Merchant 3-Name To\", \"MapFrom\": \"Change Multi-Merchant 3-Name From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 3-Name\", \"FieldKeyValue\": \"Multi-merchant 3 - Name\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "499",
+      "detail_info": "{\"MapID\": 499, \"MapTo\": \"Change Multi-Merchant 3-TID To\", \"MapFrom\": \"Change Multi-Merchant 3-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 3-TID\", \"FieldKeyValue\": \"Multi-merchant 3 - TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "500",
+      "detail_info": "{\"MapID\": 500, \"MapTo\": \"Change Multi-Merchant 3-MID To\", \"MapFrom\": \"Change Multi-Merchant 3-MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 3-MID\", \"FieldKeyValue\": \"Multi-merchant 3 - MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "501",
+      "detail_info": "{\"MapID\": 501, \"MapTo\": \"Change Multi-Merchant 4-Name To\", \"MapFrom\": \"Change Multi-Merchant 4-Name From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 4-Name\", \"FieldKeyValue\": \"Multi-merchant 4 - Name\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "502",
+      "detail_info": "{\"MapID\": 502, \"MapTo\": \"Change Multi-Merchant 4-TID To\", \"MapFrom\": \"Change Multi-Merchant 4-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 4-TID\", \"FieldKeyValue\": \"Multi-merchant 4 - TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "503",
+      "detail_info": "{\"MapID\": 503, \"MapTo\": \"Change Multi-Merchant 4-MID To\", \"MapFrom\": \"Change Multi-Merchant 4-MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 4-MID\", \"FieldKeyValue\": \"Multi-merchant 4 - MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "504",
+      "detail_info": "{\"MapID\": 504, \"MapTo\": \"Change Multi-Merchant 5-Name To\", \"MapFrom\": \"Change Multi-Merchant 5-Name From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 5-Name\", \"FieldKeyValue\": \"Multi-merchant 5 - Name\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "505",
+      "detail_info": "{\"MapID\": 505, \"MapTo\": \"Change Multi-Merchant 5-TID To\", \"MapFrom\": \"Change Multi-Merchant 5-TID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 5-TID\", \"FieldKeyValue\": \"Multi-merchant 5 - TID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    },
+    {
+      "MapID": "506",
+      "detail_info": "{\"MapID\": 506, \"MapTo\": \"Change Multi-Merchant 5-MID To\", \"MapFrom\": \"Change Multi-Merchant 5-MID From\", \"MaxLimit\": 255, \"FieldName\": \"rawdata_info\", \"FieldType\": 4, \"TableName\": \"tblirdetail\", \"Description\": \"Multi-Merchant 5-MID\", \"FieldKeyValue\": \"Multi-merchant 5 - MID\", \"FieldNestedObj\": \"Values\", \"FieldSearchKey\": \"IRIDNo\"}"
+    }
+  ]
+}

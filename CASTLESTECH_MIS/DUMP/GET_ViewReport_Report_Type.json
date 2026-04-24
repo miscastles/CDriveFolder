@@ -1,0 +1,100 @@
+Date/Time: 2026-04-23 17:35:28
+Method: GET
+StatementType: View
+MaintenanceType: Report
+SearchBy: Report Type
+SearchValue: 2|
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Report Type&p_SearchValue=2|&action=ViewReport
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Report",
+  "recordcount": "14",
+  "data": [
+    {
+      "ReportID": "45",
+      "ReportDesc": "INSTALLATION SUMMARY REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "1"
+    },
+    {
+      "ReportID": "46",
+      "ReportDesc": "INSTALLATION DETAIL REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "2"
+    },
+    {
+      "ReportID": "43",
+      "ReportDesc": "SERVICE SUMMARY REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "5"
+    },
+    {
+      "ReportID": "44",
+      "ReportDesc": "SERVICE DETAIL REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "6"
+    },
+    {
+      "ReportID": "11",
+      "ReportDesc": "MERCHANT SERVICE HISTORY REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "13"
+    },
+    {
+      "ReportID": "47",
+      "ReportDesc": "ACTIVE POS SUMMARY REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "14"
+    },
+    {
+      "ReportID": "49",
+      "ReportDesc": "ACTIVE POS DETAIL REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "15"
+    },
+    {
+      "ReportID": "52",
+      "ReportDesc": "MONTHLY SERVICE REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "20"
+    },
+    {
+      "ReportID": "53",
+      "ReportDesc": "SERVICE INSTALLATION & REPROGRAMMING REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "21"
+    },
+    {
+      "ReportID": "54",
+      "ReportDesc": "SERVICE MAINTENANCE REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "22"
+    },
+    {
+      "ReportID": "55",
+      "ReportDesc": "SERVICE PULLOUT REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "23"
+    },
+    {
+      "ReportID": "56",
+      "ReportDesc": "UNCLOSED TICKET REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "24"
+    },
+    {
+      "ReportID": "57",
+      "ReportDesc": "HELPDESK DETAIL REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "25"
+    },
+    {
+      "ReportID": "58",
+      "ReportDesc": "HELPDESK KPI REPORT",
+      "ReportType": "2",
+      "ReportOrderDisplay": "26"
+    }
+  ]
+}

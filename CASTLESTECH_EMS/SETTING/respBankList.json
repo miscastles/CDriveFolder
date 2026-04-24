@@ -1,0 +1,73 @@
+{
+"resp_code": "200",
+"message": "List of Bank",
+"recordcount": "2",
+"data": [
+		{
+			"enable":"1",
+			"autoemail":"0",
+			"genfsr":"1",
+			"gendiag":"1",
+			"id": "21",
+			"code": "mcc",
+			"bank": "metrobank",
+			"displayName": "MCC",
+			"mainColor": "#0053A0",
+			"primaryColor": "#0053A0",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"autoemail":"0",
+			"genfsr":"1",
+			"gendiag":"1",
+			"id": "0",
+			"code": "msp",
+			"bank": "msp",
+			"displayName": "MSP",
+			"mainColor": "#a300cc",
+			"primaryColor": "#a300cc",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"autoemail":"0",
+			"genfsr":"1",
+			"gendiag":"1",
+			"id": "0",
+			"code": "bpi",
+			"bank": "bpi",
+			"displayName": "BPI",
+			"mainColor": "#cc3333",
+			"primaryColor": "#cc3333",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"autoemail":"0",
+			"genfsr":"1",
+			"gendiag":"1",
+			"id": "0",
+			"code": "tbg",
+			"bank": "tbg",
+			"displayName": "TBG",
+			"mainColor": "#cc3333",
+			"primaryColor": "#cc3333",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"autoemail":"0",
+			"genfsr":"1",
+			"gendiag":"1",
+			"id": "0",
+			"code": "clg",
+			"bank": "clg",
+			"displayName": "CLG",
+			"mainColor": "#cc3333",
+			"primaryColor": "#cc3333",
+			"secondaryColor": "#333333"
+		}
+
+	]
+}

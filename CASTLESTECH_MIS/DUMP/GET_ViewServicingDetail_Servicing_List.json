@@ -1,0 +1,54 @@
+Date/Time: 2026-04-23 17:54:04
+Method: GET
+StatementType: View
+MaintenanceType: Servicing Detail
+SearchBy: Servicing List
+SearchValue: 119||0|0|0|60508866|000006080016398
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Servicing List&p_SearchValue=119||0|0|0|60508866|000006080016398&action=ViewServicingDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Servicing Detail",
+  "recordcount": "1",
+  "data": [
+    {
+      "ServiceNo": "50",
+      "IRIDNo": "119",
+      "TAIDNo": "0",
+      "ClientID": "21",
+      "FEID": "567",
+      "MerchantID": "799",
+      "RegionID": "0",
+      "RegionType": "0",
+      "RequestNo": "SR250926-000050",
+      "ReferenceNo": "BPII-250918-000104",
+      "ServiceDateTime": "2025-09-24 09:25:18",
+      "ServiceDate": "2025-09-24",
+      "ServiceTime": "09:25:18",
+      "ServiceReqDate": "2025-12-31",
+      "ServiceReqTime": "09:25:18",
+      "JobTypeDescription": "SVC REQ INSTALLATION",
+      "ServiceJobTypeDescription": "INSTALLATION",
+      "JobTypeStatusDescription": "PENDING",
+      "ServiceStatus": "9",
+      "ServiceStatusDescription": "HOLD SERVICE",
+      "IRNo": "BPII-250918-000104",
+      "MerchantName": "MOVIEWORLD - NUSTAR",
+      "TID": "60508866",
+      "MID": "000006080016398",
+      "TerminalSN": "181251702851",
+      "SIMSN": "89320284390424902050",
+      "ReplaceTerminalSN": "-",
+      "ReplaceSIMSN": "-",
+      "FSRNo": "0",
+      "ActionMade": "-",
+      "PrimaryNum": "-",
+      "SecondaryNum": "-",
+      "ProcessedBy": "JOHN WALNER L RUIZ",
+      "ProcessedDateTime": "09-26-2025 09:26 AM",
+      "ModifiedBy": "JOMARI YVES MOSTAZA",
+      "ModifiedDateTime": "09-30-2025 01:28 PM"
+    }
+  ]
+}

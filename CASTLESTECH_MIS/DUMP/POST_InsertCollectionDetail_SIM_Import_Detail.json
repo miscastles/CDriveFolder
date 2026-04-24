@@ -1,0 +1,20 @@
+Date/Time: 2026-03-11 14:01:28
+Method: POST
+StatementType: Insert
+MaintenanceType: SIM Import Detail
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"SIM Import Detail","p_SQL":"('0','10','200000000010','200000000010','30','TNS SIM','[NOT SPECIFIED]','2','CITAS F.E','0','[NOT SPECIFIED]','-','2026-03-11','2026-03-11','0','-','1','AVAILABLE')"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "SIM Import Detail",
+      "LastInsertID": "10"
+    }
+  ]
+}

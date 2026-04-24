@@ -1,0 +1,15 @@
+Date/Time: 2026-04-15 16:56:16
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update Servicing Dispatch
+SearchValue: 8192|5|2026-04-15|16:56:16|STEPHEN I. DUMILI|2026-04-15 16:56:16|1
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update Servicing Dispatch","p_SearchValue":"8192|5|2026-04-15|16:56:16|STEPHEN I. DUMILI|2026-04-15 16:56:16|1"}
+EndPoint: https://sit-uat.citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update Servicing Dispatch Table"
+}

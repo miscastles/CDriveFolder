@@ -1,0 +1,868 @@
+﻿[INFO] Logs backed up to C:\CASTLESTECH_EMAILER\LOGS\Logs_2026_04_23.txt and cleared successfully. ─ 04-23-2026 23:50:00
+
+[INFO] Failed email check started at 23:50:17 ─ 04-23-2026 23:50:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:50:21
+
+[INFO] Failed email check started at 23:51:21 ─ 04-23-2026 23:51:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:51:25
+
+[INFO] Failed email check started at 23:52:25 ─ 04-23-2026 23:52:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:52:30
+
+[INFO] Failed email check started at 23:53:30 ─ 04-23-2026 23:53:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:53:35
+
+[INFO] Failed email check started at 23:54:35 ─ 04-23-2026 23:54:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:54:39
+
+[INFO] Failed email check started at 23:55:39 ─ 04-23-2026 23:55:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:55:47
+
+[INFO] Failed email check started at 23:56:47 ─ 04-23-2026 23:56:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:56:51
+
+[INFO] Failed email check started at 23:57:51 ─ 04-23-2026 23:57:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:58:13
+
+[INFO] Failed email check started at 23:59:13 ─ 04-23-2026 23:59:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-23-2026 23:59:17
+
+[INFO] Daily schedule reset ─ 04-24-2026 00:00:00
+
+[INFO] Application Stopped ─ 04-24-2026 00:00:00
+
+[INFO] Clear Logs Schedule stopped ─ 04-24-2026 00:00:00
+
+[INFO] Failed email scheduler stopped. ─ 04-24-2026 00:00:00
+
+[INFO] Auto-stopped at scheduled time ─ 04-24-2026 00:00:00
+
+[INFO] Application Started ─ 04-24-2026 05:00:00
+
+[INFO] Application Start Schedule: 05:00 AM ─ 04-24-2026 05:00:00
+
+[INFO] Application Stop Schedule: 12:00 AM ─ 04-24-2026 05:00:00
+
+[INFO] Sending email every: 3m ─ 04-24-2026 05:00:00
+
+[INFO] Sending email reports schedule: 06:00 PM ─ 04-24-2026 05:00:00
+
+[INFO] Bounce emails checking every: 1m ─ 04-24-2026 05:00:00
+
+[INFO] Clearing Logs schedule: 11:50 PM ─ 04-24-2026 05:00:00
+
+[INFO] Clear Logs schedule started  ─ 04-24-2026 05:00:00
+
+[INFO] Failed email scheduler started. ─ 04-24-2026 05:00:00
+
+[INFO] Initial Sending Emails Started ─ 04-24-2026 05:00:00
+
+[INFO] [Emailer] Email sent: acctngatcatering@gmail.com | Statement of Account (SOA) – Due in 45 Days (30055834) ─ 04-24-2026 05:00:05
+
+[INFO] Attachment - TID: 30055834 | File's: 1 ─ 04-24-2026 05:00:05
+
+[INFO] Initial Sending Emails Completed ─ 04-24-2026 05:00:05
+
+[INFO] Auto-started at scheduled time ─ 04-24-2026 05:00:05
+
+[INFO] Failed email check started at 05:01:05 ─ 04-24-2026 05:01:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:01:10
+
+[INFO] Failed email check started at 05:02:10 ─ 04-24-2026 05:02:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:02:14
+
+[INFO] Failed email check started at 05:03:14 ─ 04-24-2026 05:03:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:03:19
+
+[INFO] Failed email check started at 05:04:19 ─ 04-24-2026 05:04:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:04:24
+
+[INFO] Failed email check started at 05:05:24 ─ 04-24-2026 05:05:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:05:30
+
+[INFO] Failed email check started at 05:06:30 ─ 04-24-2026 05:06:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:06:37
+
+[INFO] Failed email check started at 05:07:37 ─ 04-24-2026 05:07:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:07:42
+
+[INFO] Failed email check started at 05:08:42 ─ 04-24-2026 05:08:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:08:47
+
+[INFO] Failed email check started at 05:09:47 ─ 04-24-2026 05:09:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:09:54
+
+[INFO] Failed email check started at 05:10:54 ─ 04-24-2026 05:10:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:10:59
+
+[INFO] Failed email check started at 05:11:59 ─ 04-24-2026 05:11:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:12:04
+
+[INFO] Failed email check started at 05:13:04 ─ 04-24-2026 05:13:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:13:09
+
+[INFO] Failed email check started at 05:14:09 ─ 04-24-2026 05:14:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:14:13
+
+[INFO] Failed email check started at 05:15:13 ─ 04-24-2026 05:15:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:15:19
+
+[INFO] Failed email check started at 05:16:19 ─ 04-24-2026 05:16:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:16:24
+
+[INFO] Failed email check started at 05:17:24 ─ 04-24-2026 05:17:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:17:28
+
+[INFO] Failed email check started at 05:18:28 ─ 04-24-2026 05:18:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:18:32
+
+[INFO] Failed email check started at 05:19:33 ─ 04-24-2026 05:19:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:19:37
+
+[INFO] Failed email check started at 05:20:37 ─ 04-24-2026 05:20:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:20:42
+
+[INFO] Failed email check started at 05:21:42 ─ 04-24-2026 05:21:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:21:48
+
+[INFO] Failed email check started at 05:22:48 ─ 04-24-2026 05:22:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:22:53
+
+[INFO] Failed email check started at 05:23:53 ─ 04-24-2026 05:23:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:23:59
+
+[INFO] Failed email check started at 05:24:59 ─ 04-24-2026 05:24:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:25:06
+
+[INFO] Failed email check started at 05:26:06 ─ 04-24-2026 05:26:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:26:10
+
+[INFO] Failed email check started at 05:27:10 ─ 04-24-2026 05:27:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:27:15
+
+[INFO] Failed email check started at 05:28:15 ─ 04-24-2026 05:28:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:28:25
+
+[INFO] Failed email check started at 05:29:25 ─ 04-24-2026 05:29:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:29:31
+
+[INFO] Failed email check started at 05:30:31 ─ 04-24-2026 05:30:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:30:36
+
+[INFO] Failed email check started at 05:31:36 ─ 04-24-2026 05:31:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:31:40
+
+[INFO] Failed email check started at 05:32:40 ─ 04-24-2026 05:32:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:32:45
+
+[INFO] Failed email check started at 05:33:45 ─ 04-24-2026 05:33:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:33:50
+
+[INFO] Failed email check started at 05:34:50 ─ 04-24-2026 05:34:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:34:54
+
+[INFO] Failed email check started at 05:35:54 ─ 04-24-2026 05:35:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:35:58
+
+[INFO] Failed email check started at 05:36:58 ─ 04-24-2026 05:36:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:37:03
+
+[INFO] Failed email check started at 05:38:03 ─ 04-24-2026 05:38:03
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:38:07
+
+[INFO] Failed email check started at 05:39:07 ─ 04-24-2026 05:39:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:39:12
+
+[INFO] Failed email check started at 05:40:12 ─ 04-24-2026 05:40:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:40:16
+
+[INFO] Failed email check started at 05:41:16 ─ 04-24-2026 05:41:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:41:21
+
+[INFO] Failed email check started at 05:42:21 ─ 04-24-2026 05:42:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:42:25
+
+[INFO] Failed email check started at 05:43:25 ─ 04-24-2026 05:43:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:43:30
+
+[INFO] Failed email check started at 05:44:30 ─ 04-24-2026 05:44:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:44:34
+
+[INFO] Failed email check started at 05:45:34 ─ 04-24-2026 05:45:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:45:39
+
+[INFO] Failed email check started at 05:46:40 ─ 04-24-2026 05:46:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:46:44
+
+[INFO] Failed email check started at 05:47:44 ─ 04-24-2026 05:47:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:47:50
+
+[INFO] Failed email check started at 05:48:50 ─ 04-24-2026 05:48:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:48:54
+
+[INFO] Failed email check started at 05:49:54 ─ 04-24-2026 05:49:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:49:59
+
+[INFO] Failed email check started at 05:50:59 ─ 04-24-2026 05:50:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:51:04
+
+[INFO] Failed email check started at 05:52:04 ─ 04-24-2026 05:52:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:52:08
+
+[INFO] Failed email check started at 05:53:08 ─ 04-24-2026 05:53:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:53:13
+
+[INFO] Failed email check started at 05:54:13 ─ 04-24-2026 05:54:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:54:17
+
+[INFO] Failed email check started at 05:55:17 ─ 04-24-2026 05:55:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:55:23
+
+[INFO] Failed email check started at 05:56:23 ─ 04-24-2026 05:56:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:56:28
+
+[INFO] Failed email check started at 05:57:28 ─ 04-24-2026 05:57:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:57:34
+
+[INFO] Failed email check started at 05:58:34 ─ 04-24-2026 05:58:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:58:39
+
+[INFO] Failed email check started at 05:59:39 ─ 04-24-2026 05:59:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 05:59:44
+
+[INFO] Failed email check started at 06:00:44 ─ 04-24-2026 06:00:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:00:51
+
+[INFO] Failed email check started at 06:01:51 ─ 04-24-2026 06:01:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:01:56
+
+[INFO] Failed email check started at 06:02:56 ─ 04-24-2026 06:02:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:03:01
+
+[INFO] Failed email check started at 06:04:01 ─ 04-24-2026 06:04:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:04:06
+
+[INFO] Failed email check started at 06:05:06 ─ 04-24-2026 06:05:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:05:10
+
+[INFO] Failed email check started at 06:06:10 ─ 04-24-2026 06:06:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:06:15
+
+[INFO] Failed email check started at 06:07:15 ─ 04-24-2026 06:07:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:07:19
+
+[INFO] Failed email check started at 06:08:19 ─ 04-24-2026 06:08:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:08:23
+
+[INFO] Failed email check started at 06:09:23 ─ 04-24-2026 06:09:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:09:28
+
+[INFO] Failed email check started at 06:10:28 ─ 04-24-2026 06:10:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:10:33
+
+[INFO] Failed email check started at 06:11:33 ─ 04-24-2026 06:11:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:11:38
+
+[INFO] Failed email check started at 06:12:38 ─ 04-24-2026 06:12:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:12:42
+
+[INFO] Failed email check started at 06:13:42 ─ 04-24-2026 06:13:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:13:47
+
+[INFO] Failed email check started at 06:14:47 ─ 04-24-2026 06:14:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:14:54
+
+[INFO] Failed email check started at 06:15:54 ─ 04-24-2026 06:15:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:15:59
+
+[INFO] Failed email check started at 06:16:59 ─ 04-24-2026 06:16:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:17:04
+
+[INFO] Failed email check started at 06:18:04 ─ 04-24-2026 06:18:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:18:09
+
+[INFO] Failed email check started at 06:19:09 ─ 04-24-2026 06:19:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:19:14
+
+[INFO] Failed email check started at 06:20:14 ─ 04-24-2026 06:20:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:20:19
+
+[INFO] Failed email check started at 06:21:19 ─ 04-24-2026 06:21:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:21:25
+
+[INFO] Failed email check started at 06:22:25 ─ 04-24-2026 06:22:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:22:29
+
+[INFO] Failed email check started at 06:23:30 ─ 04-24-2026 06:23:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:23:34
+
+[INFO] Failed email check started at 06:24:34 ─ 04-24-2026 06:24:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:24:39
+
+[INFO] Failed email check started at 06:25:39 ─ 04-24-2026 06:25:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:25:45
+
+[INFO] Failed email check started at 06:26:45 ─ 04-24-2026 06:26:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:26:50
+
+[INFO] Failed email check started at 06:27:50 ─ 04-24-2026 06:27:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:27:55
+
+[INFO] Failed email check started at 06:28:55 ─ 04-24-2026 06:28:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:29:02
+
+[INFO] Failed email check started at 06:30:02 ─ 04-24-2026 06:30:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:30:08
+
+[INFO] Failed email check started at 06:31:08 ─ 04-24-2026 06:31:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:31:21
+
+[INFO] Failed email check started at 06:32:21 ─ 04-24-2026 06:32:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:32:26
+
+[INFO] Failed email check started at 06:33:26 ─ 04-24-2026 06:33:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:33:30
+
+[INFO] Failed email check started at 06:34:30 ─ 04-24-2026 06:34:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:34:35
+
+[INFO] Failed email check started at 06:35:35 ─ 04-24-2026 06:35:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:35:40
+
+[INFO] Failed email check started at 06:36:40 ─ 04-24-2026 06:36:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:36:45
+
+[INFO] Failed email check started at 06:37:45 ─ 04-24-2026 06:37:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:37:50
+
+[INFO] Failed email check started at 06:38:50 ─ 04-24-2026 06:38:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:38:55
+
+[INFO] Failed email check started at 06:39:55 ─ 04-24-2026 06:39:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:40:00
+
+[INFO] Failed email check started at 06:41:00 ─ 04-24-2026 06:41:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:41:05
+
+[INFO] Failed email check started at 06:42:05 ─ 04-24-2026 06:42:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:42:43
+
+[INFO] Failed email check started at 06:43:43 ─ 04-24-2026 06:43:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:43:48
+
+[INFO] Failed email check started at 06:44:48 ─ 04-24-2026 06:44:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:44:53
+
+[INFO] Failed email check started at 06:45:53 ─ 04-24-2026 06:45:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:45:57
+
+[INFO] Failed email check started at 06:46:57 ─ 04-24-2026 06:46:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:47:02
+
+[INFO] Failed email check started at 06:48:02 ─ 04-24-2026 06:48:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:48:07
+
+[INFO] Failed email check started at 06:49:07 ─ 04-24-2026 06:49:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:49:13
+
+[INFO] Failed email check started at 06:50:13 ─ 04-24-2026 06:50:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:50:29
+
+[INFO] Failed email check started at 06:51:29 ─ 04-24-2026 06:51:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:51:34
+
+[INFO] Failed email check started at 06:52:34 ─ 04-24-2026 06:52:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:52:39
+
+[INFO] Failed email check started at 06:53:39 ─ 04-24-2026 06:53:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:53:43
+
+[INFO] Failed email check started at 06:54:43 ─ 04-24-2026 06:54:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:54:48
+
+[INFO] Failed email check started at 06:55:48 ─ 04-24-2026 06:55:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:55:52
+
+[INFO] Failed email check started at 06:56:52 ─ 04-24-2026 06:56:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:56:59
+
+[INFO] Failed email check started at 06:57:59 ─ 04-24-2026 06:57:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:58:06
+
+[INFO] Failed email check started at 06:59:06 ─ 04-24-2026 06:59:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 06:59:10
+
+[INFO] Failed email check started at 07:00:10 ─ 04-24-2026 07:00:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:00:15
+
+[INFO] Failed email check started at 07:01:15 ─ 04-24-2026 07:01:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:01:20
+
+[INFO] Failed email check started at 07:02:20 ─ 04-24-2026 07:02:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:02:24
+
+[INFO] Failed email check started at 07:03:24 ─ 04-24-2026 07:03:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:03:28
+
+[INFO] Failed email check started at 07:04:28 ─ 04-24-2026 07:04:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:04:35
+
+[INFO] Failed email check started at 07:05:35 ─ 04-24-2026 07:05:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:05:40
+
+[INFO] Failed email check started at 07:06:40 ─ 04-24-2026 07:06:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:06:45
+
+[INFO] Failed email check started at 07:07:45 ─ 04-24-2026 07:07:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:07:50
+
+[INFO] Failed email check started at 07:08:50 ─ 04-24-2026 07:08:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:08:55
+
+[INFO] Failed email check started at 07:09:55 ─ 04-24-2026 07:09:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:10:00
+
+[INFO] Failed email check started at 07:11:00 ─ 04-24-2026 07:11:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:11:05
+
+[INFO] Failed email check started at 07:12:05 ─ 04-24-2026 07:12:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:12:10
+
+[INFO] Failed email check started at 07:13:10 ─ 04-24-2026 07:13:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:13:17
+
+[INFO] Failed email check started at 07:14:17 ─ 04-24-2026 07:14:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:14:21
+
+[INFO] Failed email check started at 07:15:21 ─ 04-24-2026 07:15:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:15:26
+
+[INFO] Failed email check started at 07:16:26 ─ 04-24-2026 07:16:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:16:31
+
+[INFO] Failed email check started at 07:17:31 ─ 04-24-2026 07:17:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:17:36
+
+[INFO] Failed email check started at 07:18:36 ─ 04-24-2026 07:18:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:18:41
+
+[INFO] Failed email check started at 07:19:41 ─ 04-24-2026 07:19:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:19:46
+
+[INFO] Failed email check started at 07:20:46 ─ 04-24-2026 07:20:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:20:51
+
+[INFO] Failed email check started at 07:21:51 ─ 04-24-2026 07:21:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:22:06
+
+[INFO] Failed email check started at 07:23:06 ─ 04-24-2026 07:23:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:23:14
+
+[INFO] Failed email check started at 07:24:14 ─ 04-24-2026 07:24:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:24:18
+
+[INFO] Failed email check started at 07:25:18 ─ 04-24-2026 07:25:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:25:22
+
+[INFO] Failed email check started at 07:26:22 ─ 04-24-2026 07:26:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:26:27
+
+[INFO] Failed email check started at 07:27:27 ─ 04-24-2026 07:27:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:27:31
+
+[INFO] Failed email check started at 07:28:31 ─ 04-24-2026 07:28:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:28:36
+
+[INFO] Failed email check started at 07:29:36 ─ 04-24-2026 07:29:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:29:41
+
+[INFO] Failed email check started at 07:30:41 ─ 04-24-2026 07:30:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:30:49
+
+[INFO] Failed email check started at 07:31:49 ─ 04-24-2026 07:31:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:31:55
+
+[INFO] Failed email check started at 07:32:55 ─ 04-24-2026 07:32:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:33:00
+
+[INFO] Failed email check started at 07:34:00 ─ 04-24-2026 07:34:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:34:04
+
+[INFO] Failed email check started at 07:35:04 ─ 04-24-2026 07:35:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:35:10
+
+[INFO] Failed email check started at 07:36:10 ─ 04-24-2026 07:36:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:36:14
+
+[INFO] Failed email check started at 07:37:14 ─ 04-24-2026 07:37:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:37:19
+
+[INFO] Failed email check started at 07:38:19 ─ 04-24-2026 07:38:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:38:23
+
+[INFO] Failed email check started at 07:39:23 ─ 04-24-2026 07:39:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:39:28
+
+[INFO] Failed email check started at 07:40:28 ─ 04-24-2026 07:40:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:40:34
+
+[INFO] Failed email check started at 07:41:34 ─ 04-24-2026 07:41:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:41:38
+
+[INFO] Failed email check started at 07:42:38 ─ 04-24-2026 07:42:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:42:43
+
+[INFO] Failed email check started at 07:43:43 ─ 04-24-2026 07:43:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:43:47
+
+[INFO] Failed email check started at 07:44:48 ─ 04-24-2026 07:44:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:44:53
+
+[INFO] Failed email check started at 07:45:53 ─ 04-24-2026 07:45:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:45:58
+
+[INFO] Failed email check started at 07:46:58 ─ 04-24-2026 07:46:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:47:02
+
+[INFO] Failed email check started at 07:48:02 ─ 04-24-2026 07:48:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:48:07
+
+[INFO] Failed email check started at 07:49:07 ─ 04-24-2026 07:49:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:50:04
+
+[INFO] Failed email check started at 07:51:04 ─ 04-24-2026 07:51:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:51:09
+
+[INFO] Failed email check started at 07:52:09 ─ 04-24-2026 07:52:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:52:17
+
+[INFO] Failed email check started at 07:53:17 ─ 04-24-2026 07:53:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:53:23
+
+[INFO] Failed email check started at 07:54:23 ─ 04-24-2026 07:54:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:54:27
+
+[INFO] Failed email check started at 07:55:27 ─ 04-24-2026 07:55:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:55:33
+
+[INFO] Failed email check started at 07:56:33 ─ 04-24-2026 07:56:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:56:37
+
+[INFO] Failed email check started at 07:57:37 ─ 04-24-2026 07:57:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:57:42
+
+[INFO] Failed email check started at 07:58:42 ─ 04-24-2026 07:58:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:58:47
+
+[INFO] Failed email check started at 07:59:47 ─ 04-24-2026 07:59:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 07:59:51
+
+[INFO] Failed email check started at 08:00:51 ─ 04-24-2026 08:00:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:00:58
+
+[INFO] Failed email check started at 08:01:58 ─ 04-24-2026 08:01:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:02:02
+
+[INFO] Failed email check started at 08:03:02 ─ 04-24-2026 08:03:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:03:07
+
+[INFO] Failed email check started at 08:04:07 ─ 04-24-2026 08:04:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:04:14
+
+[INFO] Failed email check started at 08:05:14 ─ 04-24-2026 08:05:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:05:19
+
+[INFO] Failed email check started at 08:06:19 ─ 04-24-2026 08:06:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:06:24
+
+[INFO] Failed email check started at 08:07:24 ─ 04-24-2026 08:07:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:07:30
+
+[INFO] Failed email check started at 08:08:30 ─ 04-24-2026 08:08:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:08:35
+
+[INFO] Failed email check started at 08:09:35 ─ 04-24-2026 08:09:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:09:40
+
+[INFO] Failed email check started at 08:10:40 ─ 04-24-2026 08:10:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:10:44
+
+[INFO] Failed email check started at 08:11:44 ─ 04-24-2026 08:11:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:11:52
+
+[INFO] Failed email check started at 08:12:52 ─ 04-24-2026 08:12:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:12:56
+
+[INFO] Failed email check started at 08:13:56 ─ 04-24-2026 08:13:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:14:02
+
+[INFO] Failed email check started at 08:15:02 ─ 04-24-2026 08:15:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:15:07
+
+[INFO] Failed email check started at 08:16:07 ─ 04-24-2026 08:16:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:16:12
+
+[INFO] Failed email check started at 08:17:12 ─ 04-24-2026 08:17:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:17:16
+
+[INFO] Failed email check started at 08:18:16 ─ 04-24-2026 08:18:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:18:21
+
+[INFO] Failed email check started at 08:19:21 ─ 04-24-2026 08:19:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:19:30
+
+[INFO] Failed email check started at 08:20:30 ─ 04-24-2026 08:20:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:20:35
+
+[INFO] Failed email check started at 08:21:35 ─ 04-24-2026 08:21:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:21:39
+
+[INFO] Failed email check started at 08:22:39 ─ 04-24-2026 08:22:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:22:44
+
+[INFO] Failed email check started at 08:23:44 ─ 04-24-2026 08:23:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:23:48
+
+[INFO] Failed email check started at 08:24:48 ─ 04-24-2026 08:24:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:24:53
+
+[INFO] Failed email check started at 08:25:53 ─ 04-24-2026 08:25:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:25:59
+
+[INFO] Failed email check started at 08:26:59 ─ 04-24-2026 08:26:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:27:13
+
+[INFO] Failed email check started at 08:28:13 ─ 04-24-2026 08:28:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:28:18
+
+[INFO] Failed email check started at 08:29:18 ─ 04-24-2026 08:29:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:29:22
+
+[INFO] Failed email check started at 08:30:22 ─ 04-24-2026 08:30:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:30:27
+
+[INFO] Failed email check started at 08:31:27 ─ 04-24-2026 08:31:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:31:32
+
+[INFO] Failed email check started at 08:32:32 ─ 04-24-2026 08:32:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:32:37
+
+[INFO] Failed email check started at 08:33:37 ─ 04-24-2026 08:33:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:33:42
+
+[INFO] Failed email check started at 08:34:42 ─ 04-24-2026 08:34:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:34:47
+
+[INFO] Failed email check started at 08:35:47 ─ 04-24-2026 08:35:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:35:52
+
+[INFO] Failed email check started at 08:36:52 ─ 04-24-2026 08:36:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 04-24-2026 08:36:55
+

@@ -1,0 +1,15 @@
+Date/Time: 2026-02-19 12:37:49
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: ERM Settlement Report
+SearchValue: x
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"ERM Settlement Report","p_SearchValue":"x"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "ERM Settlement Report Table"
+}

@@ -1,0 +1,121 @@
+{
+  "resp_code": "200",
+  "message": "List of Terminal Model",
+  "recordcount": "19",
+  "data": [
+    {
+      "TerminalModelID": "5",
+      "Description": "MP200",
+      "TerminalTypeID": "2",
+      "TerminalTypeDescription": "MP200"
+    },
+    {
+      "TerminalModelID": "15",
+      "Description": "S1E MINI",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "7",
+      "Description": "S1F1",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "8",
+      "Description": "S1F2",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "19",
+      "Description": "S1F2-A",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "16",
+      "Description": "S1F3",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "18",
+      "Description": "V3 CT3",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "14",
+      "Description": "V3 M2",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "6",
+      "Description": "V3 MOBILE BASE KIT",
+      "TerminalTypeID": "4",
+      "TerminalTypeDescription": "V3 MOBILE BASE KIT"
+    },
+    {
+      "TerminalModelID": "3",
+      "Description": "V3 MOBILE TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "2",
+      "Description": "V3000 COUNTERTOP NON-TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "11",
+      "Description": "V3000 COUNTERTOP TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "20",
+      "Description": "V3000 M2",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "1",
+      "Description": "V3000 MOBILE NON TOUCH",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "12",
+      "Description": "V3000 MOBILE TOUCH CL",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "4",
+      "Description": "V3000 MOBILE TOUCH CL - WIFI",
+      "TerminalTypeID": "1",
+      "TerminalTypeDescription": "V3000"
+    },
+    {
+      "TerminalModelID": "10",
+      "Description": "V5 COUNTERTOP",
+      "TerminalTypeID": "5",
+      "TerminalTypeDescription": "V5000"
+    },
+    {
+      "TerminalModelID": "13",
+      "Description": "V5S BASE",
+      "TerminalTypeID": "19",
+      "TerminalTypeDescription": "V5 BASE"
+    },
+    {
+      "TerminalModelID": "9",
+      "Description": "V5S MOBILE",
+      "TerminalTypeID": "5",
+      "TerminalTypeDescription": "V5000"
+    }
+  ]
+}

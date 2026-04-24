@@ -1,0 +1,15 @@
+Date/Time: 2026-04-07 18:43:34
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: SIM Detail
+SearchValue: 2283|0||8944501109246041473|MY EVO SIM|[NOT SPECIFIED]|MSP|2026-04-01|2026-04-01|7|INSTALLED|PRODUCTION|[NOT SPECIFIED]|0|18|1|38|1980-09-11|MSP|21|1|2026-04-07 18:43:33
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"SIM Detail","p_SearchValue":"2283|0||8944501109246041473|MY EVO SIM|[NOT SPECIFIED]|MSP|2026-04-01|2026-04-01|7|INSTALLED|PRODUCTION|[NOT SPECIFIED]|0|18|1|38|1980-09-11|MSP|21|1|2026-04-07 18:43:33"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "SIM Detail Table"
+}

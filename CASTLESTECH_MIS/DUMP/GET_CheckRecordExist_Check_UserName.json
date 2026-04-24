@@ -1,0 +1,15 @@
+Date/Time: 2026-04-14 9:10:20
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: Check UserName
+SearchValue: DIANNE
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&p_StatementType=Search&p_SearchBy=Check UserName&p_SearchValue=DIANNE&action=CheckRecordExist
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

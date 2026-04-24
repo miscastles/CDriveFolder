@@ -1,0 +1,19 @@
+Date/Time: 2026-04-21 14:48:17
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Particular
+SearchValue: 22
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=Search&p_SearchBy=Particular&p_SearchValue=22&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "22|APOLINARIO SAMALCA JR.|5|OPERATIONS|4|ApolinarioSamalcaJr@castech.asia|09868972563|FIELD ENGINEER"
+    }
+  ]
+}

@@ -1,0 +1,1393 @@
+{
+  "resp_code": "200",
+  "message": "List of Reason",
+  "recordcount": "198",
+  "data": [
+    {
+      "ReasonID": "96",
+      "Code": "96",
+      "Description": "2 OR 3 RECEIPT",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "201",
+      "Code": "201",
+      "Description": "ALWAYS COM FAILED",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "54",
+      "Code": "54",
+      "Description": "APPLICATION CLOSED OR RESTARTED",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "71",
+      "Code": "71",
+      "Description": "ASSISTED THRU PHONE",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "87",
+      "Code": "87",
+      "Description": "ASSISTED THRU PHONE",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "97",
+      "Code": "97",
+      "Description": "AUTO RESTART/SHUTDOWN",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "70",
+      "Code": "70",
+      "Description": "BANCNET",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "85",
+      "Code": "85",
+      "Description": "BANCNET",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "100",
+      "Code": "100",
+      "Description": "BATCH TC-WAIT - RC:95",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "44",
+      "Code": "44",
+      "Description": "BATTERY HEALTH STATUS",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "101",
+      "Code": "101",
+      "Description": "CALL CARD ISSUER - RC:01",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "102",
+      "Code": "102",
+      "Description": "CALL CARD ISSUER - RC:02",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "103",
+      "Code": "103",
+      "Description": "CALL CARD ISSUER - RC:34 OR RC:59",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "104",
+      "Code": "104",
+      "Description": "CALL CARD ISSUER - RC:35 & RC:37",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "105",
+      "Code": "105",
+      "Description": "CALL CARD ISSUER - RC:36 OR RC:62",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "106",
+      "Code": "106",
+      "Description": "CALL CARD ISSUER - RC:60",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "107",
+      "Code": "107",
+      "Description": "CALL CARD ISSUER - RC:66",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "108",
+      "Code": "108",
+      "Description": "CALL CARD ISSUER - RC:91",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "109",
+      "Code": "109",
+      "Description": "CALL CARD ISSUER - RC:92",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "110",
+      "Code": "110",
+      "Description": "CARD EXPIRED - RC:54",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "48",
+      "Code": "48",
+      "Description": "CHIP CARD READING",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "111",
+      "Code": "111",
+      "Description": "CHIP NOT DETECTED",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "31",
+      "Code": "31",
+      "Description": "CLEAR BATCH\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "28",
+      "Code": "28",
+      "Description": "CLEAR REVERSAL\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "1",
+      "Code": "1",
+      "Description": "CLOSED MERCHANT",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "43",
+      "Code": "43",
+      "Description": "CMOS BATTERY STATUS CMOS BATTERY STATUS",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "55",
+      "Code": "55",
+      "Description": "CONNECT FAILED WITH HOST DETAILS",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "56",
+      "Code": "56",
+      "Description": "CONNECTION TERMINATED",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "47",
+      "Code": "47",
+      "Description": "CTLS CARD READING",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "30",
+      "Code": "30",
+      "Description": "DEACTIVATED MERCHANT\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "67",
+      "Code": "67",
+      "Description": "DEACTIVATED PROFILE",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "75",
+      "Code": "75",
+      "Description": "DEACTIVATED PROFILE",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "50",
+      "Code": "50",
+      "Description": "DECLINE RESPONSE FROM HOST",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "112",
+      "Code": "112",
+      "Description": "DECLINED - RC:05",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "113",
+      "Code": "113",
+      "Description": "DECLINED - RC:12",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "114",
+      "Code": "114",
+      "Description": "DECLINED - RC:15",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "115",
+      "Code": "115",
+      "Description": "DECLINED - RC:18",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "116",
+      "Code": "116",
+      "Description": "DECLINED - RC:23",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "117",
+      "Code": "117",
+      "Description": "DECLINED - RC:25",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "118",
+      "Code": "118",
+      "Description": "DECLINED - RC:26",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "119",
+      "Code": "119",
+      "Description": "DECLINED - RC:27",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "120",
+      "Code": "120",
+      "Description": "DECLINED - RC:28",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "121",
+      "Code": "121",
+      "Description": "DECLINED - RC:29",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "122",
+      "Code": "122",
+      "Description": "DECLINED - RC:30",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "123",
+      "Code": "123",
+      "Description": "DECLINED - RC:31",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "124",
+      "Code": "124",
+      "Description": "DECLINED - RC:32",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "125",
+      "Code": "125",
+      "Description": "DECLINED - RC:33",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "126",
+      "Code": "126",
+      "Description": "DECLINED - RC:38 OR RC:75",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "127",
+      "Code": "127",
+      "Description": "DECLINED - RC:39",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "128",
+      "Code": "128",
+      "Description": "DECLINED - RC:42",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "129",
+      "Code": "129",
+      "Description": "DECLINED - RC:44",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "130",
+      "Code": "130",
+      "Description": "DECLINED - RC:51",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "131",
+      "Code": "131",
+      "Description": "DECLINED - RC:52",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "132",
+      "Code": "132",
+      "Description": "DECLINED - RC:53",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "133",
+      "Code": "133",
+      "Description": "DECLINED - RC:56",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "134",
+      "Code": "134",
+      "Description": "DECLINED - RC:57",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "135",
+      "Code": "135",
+      "Description": "DECLINED - RC:58",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "136",
+      "Code": "136",
+      "Description": "DECLINED - RC:61",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "137",
+      "Code": "137",
+      "Description": "DECLINED - RC:63",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "138",
+      "Code": "138",
+      "Description": "DECLINED - RC:65",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "139",
+      "Code": "139",
+      "Description": "DECLINED - RC:81",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "140",
+      "Code": "140",
+      "Description": "DECLINED - RC:87",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "141",
+      "Code": "141",
+      "Description": "DECLINED - RC:88",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "142",
+      "Code": "142",
+      "Description": "DECLINED - RC:89",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "143",
+      "Code": "143",
+      "Description": "DECLINED - RC:93",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "144",
+      "Code": "144",
+      "Description": "DECLINED INV AMT - RC:13",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "145",
+      "Code": "145",
+      "Description": "DECLINED INV CARD - RC:14",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "146",
+      "Code": "146",
+      "Description": "DEFECTIVE BATTERY",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "196",
+      "Code": "196",
+      "Description": "DEFECTIVE CHARGER",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "147",
+      "Code": "147",
+      "Description": "DEFECTIVE CHARGING PORT",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "148",
+      "Code": "148",
+      "Description": "DEFECTIVE CHIP CARD",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "88",
+      "Code": "88",
+      "Description": "DEFECTIVE MERCH ECR POS",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "29",
+      "Code": "29",
+      "Description": "DEFECTIVE MERCHANT ECR POS\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "149",
+      "Code": "149",
+      "Description": "DEFECTIVE PRINTER",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "150",
+      "Code": "150",
+      "Description": "DEFECTIVE TOUCH SCREEN",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "151",
+      "Code": "151",
+      "Description": "DEFFECTIVE CHARGER",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "198",
+      "Code": "198",
+      "Description": "DEFFECTIVE CHIP CARD",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "152",
+      "Code": "152",
+      "Description": "DUPLICATE TRANS - RC:94",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "153",
+      "Code": "153",
+      "Description": "EASILY DRAINED / BATTERY FAST DRAIN",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "17",
+      "Code": "17",
+      "Description": "FIXED WIRING\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "81",
+      "Code": "81",
+      "Description": "FIXED WIRING",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "203",
+      "Code": "203",
+      "Description": "FOR CONTINUATION",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "204",
+      "Code": "204",
+      "Description": "FOR CONTINUATION",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "207",
+      "Code": "207",
+      "Description": "FOR CONTINUATION",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "11",
+      "Code": "11",
+      "Description": "FOR PARTS REPLACEMENT",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "12",
+      "Code": "12",
+      "Description": "FOR SIM REPLACEMENT\r\n",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "15",
+      "Code": "15",
+      "Description": "FOR TERMINAL REPLACEMENT\r\n",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "194",
+      "Code": "194",
+      "Description": "GGIVES/GCARD",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "154",
+      "Code": "154",
+      "Description": "HOST SELECTION ERROR",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "155",
+      "Code": "155",
+      "Description": "INCORRECT PIN - RC:55",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "57",
+      "Code": "57",
+      "Description": "INCORRECT YEAR",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "156",
+      "Code": "156",
+      "Description": "INJECT KEY / TLE INJECT KEY / TLE KEY ENCRYPT",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "37",
+      "Code": "37",
+      "Description": "INSTALLATION SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "90",
+      "Code": "90",
+      "Description": "INSTALLED",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "157",
+      "Code": "157",
+      "Description": "INVALID MERCHANT - RC:03",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "158",
+      "Code": "158",
+      "Description": "MAINBOARD FAULTY - NOT CHARGING / NOT BOOTING",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "159",
+      "Code": "159",
+      "Description": "MAINBOARD FAULTY / SE CONNECT FAIL",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "160",
+      "Code": "160",
+      "Description": "MCC KEEPS STOPPING",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "3",
+      "Code": "3",
+      "Description": "MERCHANT NOT FOUND",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "2",
+      "Code": "2",
+      "Description": "MOVED OUT",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "161",
+      "Code": "161",
+      "Description": "MUST SETTLE",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "197",
+      "Code": "197",
+      "Description": "NO HOST RESPONSE",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "162",
+      "Code": "162",
+      "Description": "NO MERCHANT NAME/ADDRESS ON RECEIPTS",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "163",
+      "Code": "163",
+      "Description": "NO POWER",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "18",
+      "Code": "18",
+      "Description": "NO PROBLEM FOUND\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "58",
+      "Code": "58",
+      "Description": "NO PROBLEM FOUND",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "59",
+      "Code": "59",
+      "Description": "NO PROBLEM FOUND",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "80",
+      "Code": "80",
+      "Description": "NO PROBLEM FOUND",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "164",
+      "Code": "164",
+      "Description": "NO RESPONSE FROM HOST",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "52",
+      "Code": "52",
+      "Description": "NO SIGNAL",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "165",
+      "Code": "165",
+      "Description": "NO SIGNAL/CONNECTION PROBLEM",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "98",
+      "Code": "98",
+      "Description": "NUMBER UNREACHABLE",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "166",
+      "Code": "166",
+      "Description": "ORG AMOUNT INCORRECT - RC:64",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "202",
+      "Code": "202",
+      "Description": "OTHERS",
+      "Type": "PROBLEM",
+      "isInput": "1"
+    },
+    {
+      "ReasonID": "19",
+      "Code": "19",
+      "Description": "PARTS REPLACEMENT\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "62",
+      "Code": "62",
+      "Description": "PARTS REPLACEMENT",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "79",
+      "Code": "79",
+      "Description": "PARTS REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "66",
+      "Code": "66",
+      "Description": "PERFORM CLEAR REVERSAL",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "74",
+      "Code": "74",
+      "Description": "PERFORM CLEAR REVERSAL",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "20",
+      "Code": "20",
+      "Description": "PERFORM POS CONFIGURATION\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "21",
+      "Code": "21",
+      "Description": "PHONELINE PROBLEM\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "4",
+      "Code": "4",
+      "Description": "PHONELINE PROBLEM",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "83",
+      "Code": "83",
+      "Description": "PHONELINE PROBLEM",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "167",
+      "Code": "167",
+      "Description": "PICK-UP CARD - RC:04",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "168",
+      "Code": "168",
+      "Description": "PICK-UP CARD - RC:41",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "169",
+      "Code": "169",
+      "Description": "PICK-UP CARD - RC:43",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "170",
+      "Code": "170",
+      "Description": "PICK-UP CARD - RC:67",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "171",
+      "Code": "171",
+      "Description": "PLEASE TRY AGAIN - RC:06",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "172",
+      "Code": "172",
+      "Description": "PLEASE TRY AGAIN - RC:09",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "173",
+      "Code": "173",
+      "Description": "PLEASE TRY AGAIN - RC:19",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "174",
+      "Code": "174",
+      "Description": "PLEASE TRY AGAIN - RC:20",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "175",
+      "Code": "175",
+      "Description": "PLEASE TRY AGAIN - RC:21",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "176",
+      "Code": "176",
+      "Description": "PLEASE TRY AGAIN - RC:22",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "177",
+      "Code": "177",
+      "Description": "PLEASE TRY AGAIN - RC:24",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "178",
+      "Code": "178",
+      "Description": "PLEASE TRY AGAIN - RC:40",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "179",
+      "Code": "179",
+      "Description": "PLEASE TRY AGAIN - RC:68",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "180",
+      "Code": "180",
+      "Description": "PLEASE TRY AGAIN - RC:90",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "181",
+      "Code": "181",
+      "Description": "PLEASE TRY AGAIN - RC:96",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "63",
+      "Code": "63",
+      "Description": "POS CONFIGURATION",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "65",
+      "Code": "65",
+      "Description": "POS CONFIGURATION",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "73",
+      "Code": "73",
+      "Description": "POS CONFIGURATION",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "182",
+      "Code": "182",
+      "Description": "POS HANG",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "195",
+      "Code": "195",
+      "Description": "POS MAINTENANCE / CHECKING",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "22",
+      "Code": "22",
+      "Description": "POS REPLACEMENT",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "78",
+      "Code": "78",
+      "Description": "POS REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "82",
+      "Code": "82",
+      "Description": "POS RESTART",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "183",
+      "Code": "183",
+      "Description": "POWER BUTTON FAULTY",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "184",
+      "Code": "184",
+      "Description": "PRESENT ONE CARD ONLY",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "45",
+      "Code": "45",
+      "Description": "PRINTER CHECK",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "23",
+      "Code": "23",
+      "Description": "PULLED OUT",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "36",
+      "Code": "36",
+      "Description": "PULLED OUT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "38",
+      "Code": "38",
+      "Description": "PULLOUT SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "185",
+      "Code": "185",
+      "Description": "QRPH NOT AUTHORIZE / QR NOT VALID",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "51",
+      "Code": "51",
+      "Description": "QRPH NOT AUTHORIZED",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "186",
+      "Code": "186",
+      "Description": "READ CARD FAILED",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "72",
+      "Code": "72",
+      "Description": "RECHARGE POS/BATTERY",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "89",
+      "Code": "89",
+      "Description": "RECHARGE POS/BATTERY",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "5",
+      "Code": "5",
+      "Description": "REFUSED BY MERCHANT\r\n",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "208",
+      "Code": "208",
+      "Description": "REPLACEMENT BOTH TERMINAL AND SIM",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "40",
+      "Code": "40",
+      "Description": "REPLACEMENT SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "61",
+      "Code": "61",
+      "Description": "REPLACEMENT/REPROGRAMMING SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "91",
+      "Code": "91",
+      "Description": "REPROGRAMMED",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "206",
+      "Code": "206",
+      "Description": "REPROGRAMMED/POS AND SIM REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "60",
+      "Code": "60",
+      "Description": "REPROGRAMMED/POS REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "205",
+      "Code": "205",
+      "Description": "REPROGRAMMED/SIM REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "41",
+      "Code": "41",
+      "Description": "REPROGRAMMING SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "6",
+      "Code": "6",
+      "Description": "RESCHEDULED BY MERCHANT\r\n",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "24",
+      "Code": "24",
+      "Description": "RESOCKET SIM\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "86",
+      "Code": "86",
+      "Description": "RESOCKET SIM",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "25",
+      "Code": "25",
+      "Description": "RESOLVED THROUGH PHONE",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "26",
+      "Code": "26",
+      "Description": "RESTART POS\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "93",
+      "Code": "93",
+      "Description": "RESTRICTED/UNSERVICEABLE AREA",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "69",
+      "Code": "69",
+      "Description": "RTR/SPECIAL PROFILE ISSUE",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "84",
+      "Code": "84",
+      "Description": "RTR/SPECIAL PROFILE ISSUE",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "33",
+      "Code": "33",
+      "Description": "SERVICING COMPLETE",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "39",
+      "Code": "39",
+      "Description": "SERVICING SUCCESS",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "187",
+      "Code": "187",
+      "Description": "SETTLEMENT PROBLEM / SETTLE FAILED",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "7",
+      "Code": "7",
+      "Description": "SIGNAL PROBLEM BOTH TELCO\r\n",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "77",
+      "Code": "77",
+      "Description": "SIGNAL PROBLEM BOTH TELCO",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "68",
+      "Code": "68",
+      "Description": "SIGNAL PROBLEM-BOTH TELCO",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "49",
+      "Code": "49",
+      "Description": "SIM CARD SLOT",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "27",
+      "Code": "27",
+      "Description": "SIM REPLACEMENT\r\n",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "64",
+      "Code": "64",
+      "Description": "SIM REPLACEMENT",
+      "Type": "RESOLUTION",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "76",
+      "Code": "76",
+      "Description": "SIM REPLACEMENT",
+      "Type": "REASON",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "188",
+      "Code": "188",
+      "Description": "TAMPERED",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "42",
+      "Code": "42",
+      "Description": "TERMINAL DATE/TIME-TERMINAL CURRENT DATE AND TIME",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "8",
+      "Code": "8",
+      "Description": "TERMINAL NOT FOUND",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "53",
+      "Code": "53",
+      "Description": "TLE DECRYPT ERROR",
+      "Type": "SOFTWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "199",
+      "Code": "199",
+      "Description": "TLE ENCRYPT-HARWWARE/ INJECT KEY",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "189",
+      "Code": "189",
+      "Description": "TLE INVALID MAC / TLE DECRYPT",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "46",
+      "Code": "46",
+      "Description": "TOUCH SCREEN",
+      "Type": "HARDWARE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "190",
+      "Code": "190",
+      "Description": "TRANS CANCELLED - RC:17",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "191",
+      "Code": "191",
+      "Description": "TRANS NOT ALLOWED - RC:07",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "192",
+      "Code": "192",
+      "Description": "UNABLE TO SCAN",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "99",
+      "Code": "99",
+      "Description": "UNANSWERED CALL",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "9",
+      "Code": "9",
+      "Description": "UNDER CONSTRUCTION",
+      "Type": "NEGATIVE",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "200",
+      "Code": "200",
+      "Description": "VERSION UPDATE",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    },
+    {
+      "ReasonID": "193",
+      "Code": "193",
+      "Description": "WRONG DATE/TIME",
+      "Type": "PROBLEM",
+      "isInput": "0"
+    }
+  ]
+}

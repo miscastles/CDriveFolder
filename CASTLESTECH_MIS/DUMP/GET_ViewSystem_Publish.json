@@ -1,0 +1,21 @@
+Date/Time: 2026-04-23 18:38:02
+Method: GET
+StatementType: View
+MaintenanceType: System
+SearchBy: Publish
+SearchValue: MIS
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Publish&p_SearchValue=MIS&action=ViewSystem
+==============================
+{
+  "resp_code": "200",
+  "message": "List of System Setting",
+  "recordcount": "1",
+  "data": [
+    {
+      "SysID": "1",
+      "PublishDate": "03-13-2024",
+      "PublishVersion": "2.0.0.48"
+    }
+  ]
+}

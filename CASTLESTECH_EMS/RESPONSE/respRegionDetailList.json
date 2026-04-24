@@ -1,0 +1,1055 @@
+{
+  "resp_code": "200",
+  "message": "List of Region",
+  "recordcount": "262",
+  "data": [
+    {
+      "RegionID": "2",
+      "Province": "ABRA"
+    },
+    {
+      "RegionID": "56",
+      "Province": "AGUSAN DEL NORTE"
+    },
+    {
+      "RegionID": "57",
+      "Province": "AGUSAN DEL SUR"
+    },
+    {
+      "RegionID": "40",
+      "Province": "AKLAN"
+    },
+    {
+      "RegionID": "3",
+      "Province": "ALBAY"
+    },
+    {
+      "RegionID": "145",
+      "Province": "ANGELES"
+    },
+    {
+      "RegionID": "146",
+      "Province": "ANGELES CITY"
+    },
+    {
+      "RegionID": "147",
+      "Province": "ANTIPOLO CITY"
+    },
+    {
+      "RegionID": "325",
+      "Province": "ANTIPOLO CITY RIZAL"
+    },
+    {
+      "RegionID": "41",
+      "Province": "ANTIQUE"
+    },
+    {
+      "RegionID": "4",
+      "Province": "APAYAO"
+    },
+    {
+      "RegionID": "5",
+      "Province": "AURORA"
+    },
+    {
+      "RegionID": "208",
+      "Province": "BACOLOD"
+    },
+    {
+      "RegionID": "209",
+      "Province": "BACOLOD CITY"
+    },
+    {
+      "RegionID": "309",
+      "Province": "BACOOR"
+    },
+    {
+      "RegionID": "148",
+      "Province": "BACOOR CAVITE"
+    },
+    {
+      "RegionID": "149",
+      "Province": "BAGUIO CITY"
+    },
+    {
+      "RegionID": "357",
+      "Province": "BALAGTAS"
+    },
+    {
+      "RegionID": "314",
+      "Province": "BALIWAG"
+    },
+    {
+      "RegionID": "305",
+      "Province": "BANGUED"
+    },
+    {
+      "RegionID": "366",
+      "Province": "BANGUED ABRA 2800"
+    },
+    {
+      "RegionID": "58",
+      "Province": "BASILAN"
+    },
+    {
+      "RegionID": "6",
+      "Province": "BATAAN"
+    },
+    {
+      "RegionID": "318",
+      "Province": "BATAC CITY"
+    },
+    {
+      "RegionID": "7",
+      "Province": "BATANES"
+    },
+    {
+      "RegionID": "8",
+      "Province": "BATANGAS"
+    },
+    {
+      "RegionID": "150",
+      "Province": "BATANGAS CITY"
+    },
+    {
+      "RegionID": "9",
+      "Province": "BENGUET"
+    },
+    {
+      "RegionID": "275",
+      "Province": "BICOL"
+    },
+    {
+      "RegionID": "151",
+      "Province": "BICOL PROVINCE"
+    },
+    {
+      "RegionID": "42",
+      "Province": "BILIRAN"
+    },
+    {
+      "RegionID": "333",
+      "Province": "BINMALEY"
+    },
+    {
+      "RegionID": "326",
+      "Province": "BOCAUE"
+    },
+    {
+      "RegionID": "210",
+      "Province": "BOGO CITY"
+    },
+    {
+      "RegionID": "43",
+      "Province": "BOHOL"
+    },
+    {
+      "RegionID": "384",
+      "Province": "BORACAY"
+    },
+    {
+      "RegionID": "350",
+      "Province": "BORACAY MALAY"
+    },
+    {
+      "RegionID": "59",
+      "Province": "BUKIDNON"
+    },
+    {
+      "RegionID": "10",
+      "Province": "BULACAN"
+    },
+    {
+      "RegionID": "152",
+      "Province": "BULACAN PROVINCE"
+    },
+    {
+      "RegionID": "211",
+      "Province": "BUTUAN CITY"
+    },
+    {
+      "RegionID": "153",
+      "Province": "CABANATUAN"
+    },
+    {
+      "RegionID": "154",
+      "Province": "CABANATUAN CITY"
+    },
+    {
+      "RegionID": "373",
+      "Province": "CABUGAO"
+    },
+    {
+      "RegionID": "11",
+      "Province": "CAGAYAN"
+    },
+    {
+      "RegionID": "239",
+      "Province": "CAGAYAN DE ORO"
+    },
+    {
+      "RegionID": "240",
+      "Province": "CAGAYAN DE ORO CITY"
+    },
+    {
+      "RegionID": "300",
+      "Province": "CAINTA"
+    },
+    {
+      "RegionID": "155",
+      "Province": "CALAMBA CITY"
+    },
+    {
+      "RegionID": "272",
+      "Province": "CALBAYOG"
+    },
+    {
+      "RegionID": "273",
+      "Province": "CAMARINES NORTE"
+    },
+    {
+      "RegionID": "156",
+      "Province": "CAMARINES SUR"
+    },
+    {
+      "RegionID": "12",
+      "Province": "CAMARINES-NORTE"
+    },
+    {
+      "RegionID": "13",
+      "Province": "CAMARINES-SUR"
+    },
+    {
+      "RegionID": "60",
+      "Province": "CAMIGUIN"
+    },
+    {
+      "RegionID": "368",
+      "Province": "CANDON"
+    },
+    {
+      "RegionID": "369",
+      "Province": "CAOAYAN"
+    },
+    {
+      "RegionID": "44",
+      "Province": "CAPIZ"
+    },
+    {
+      "RegionID": "14",
+      "Province": "CATANDUANES"
+    },
+    {
+      "RegionID": "212",
+      "Province": "CATBALOGAN CITY"
+    },
+    {
+      "RegionID": "157",
+      "Province": "CAUAYAN CITY"
+    },
+    {
+      "RegionID": "15",
+      "Province": "CAVITE"
+    },
+    {
+      "RegionID": "389",
+      "Province": "CAVITE CITY"
+    },
+    {
+      "RegionID": "158",
+      "Province": "CAVITE PROVINCE"
+    },
+    {
+      "RegionID": "359",
+      "Province": "CDO"
+    },
+    {
+      "RegionID": "45",
+      "Province": "CEBU"
+    },
+    {
+      "RegionID": "213",
+      "Province": "CEBU CITY"
+    },
+    {
+      "RegionID": "214",
+      "Province": "CEBU PROVINCE"
+    },
+    {
+      "RegionID": "61",
+      "Province": "COMPOSTELA VALLEY"
+    },
+    {
+      "RegionID": "345",
+      "Province": "CORDOVA"
+    },
+    {
+      "RegionID": "62",
+      "Province": "COTABATO (NORTH COTABATO)"
+    },
+    {
+      "RegionID": "241",
+      "Province": "COTABATO CITY"
+    },
+    {
+      "RegionID": "159",
+      "Province": "DAGUPAN CITY"
+    },
+    {
+      "RegionID": "385",
+      "Province": "DANAO"
+    },
+    {
+      "RegionID": "386",
+      "Province": "DANAO CITY"
+    },
+    {
+      "RegionID": "160",
+      "Province": "DASMARINAS CAVITE"
+    },
+    {
+      "RegionID": "161",
+      "Province": "DASMARINAS CITY"
+    },
+    {
+      "RegionID": "242",
+      "Province": "DAVAO"
+    },
+    {
+      "RegionID": "243",
+      "Province": "DAVAO CITY"
+    },
+    {
+      "RegionID": "63",
+      "Province": "DAVAO DEL NORTE"
+    },
+    {
+      "RegionID": "64",
+      "Province": "DAVAO DEL SUR"
+    },
+    {
+      "RegionID": "65",
+      "Province": "DAVAO ORIENTAL"
+    },
+    {
+      "RegionID": "244",
+      "Province": "DIGOS CITY"
+    },
+    {
+      "RegionID": "66",
+      "Province": "DINAGAT ISLANDS"
+    },
+    {
+      "RegionID": "328",
+      "Province": "DIPOLOG"
+    },
+    {
+      "RegionID": "245",
+      "Province": "DIPOLOG CITY"
+    },
+    {
+      "RegionID": "271",
+      "Province": "DUMAGUETE CITY"
+    },
+    {
+      "RegionID": "46",
+      "Province": "EASTERN SAMAR"
+    },
+    {
+      "RegionID": "302",
+      "Province": "GEN SANTOS CITY"
+    },
+    {
+      "RegionID": "246",
+      "Province": "GENERAL SANTOS"
+    },
+    {
+      "RegionID": "247",
+      "Province": "GENERAL SANTOS CITY"
+    },
+    {
+      "RegionID": "323",
+      "Province": "GUAGUA PAMPANGA"
+    },
+    {
+      "RegionID": "329",
+      "Province": "GUIGUINTO"
+    },
+    {
+      "RegionID": "47",
+      "Province": "GUIMARAS"
+    },
+    {
+      "RegionID": "16",
+      "Province": "IFUGAO"
+    },
+    {
+      "RegionID": "352",
+      "Province": "IGACOS"
+    },
+    {
+      "RegionID": "248",
+      "Province": "ILIGAN CITY"
+    },
+    {
+      "RegionID": "162",
+      "Province": "ILOCOS"
+    },
+    {
+      "RegionID": "163",
+      "Province": "ILOCOS NORTE"
+    },
+    {
+      "RegionID": "164",
+      "Province": "ILOCOS SUR"
+    },
+    {
+      "RegionID": "17",
+      "Province": "ILOCOS-NORTE"
+    },
+    {
+      "RegionID": "18",
+      "Province": "ILOCOS-SUR"
+    },
+    {
+      "RegionID": "48",
+      "Province": "ILOILO"
+    },
+    {
+      "RegionID": "215",
+      "Province": "ILOILO CITY"
+    },
+    {
+      "RegionID": "371",
+      "Province": "ILOILO CITY ILOILO"
+    },
+    {
+      "RegionID": "216",
+      "Province": "ILOILO PROVINCE"
+    },
+    {
+      "RegionID": "372",
+      "Province": "IMUS CITY"
+    },
+    {
+      "RegionID": "337",
+      "Province": "IRIGA CITY"
+    },
+    {
+      "RegionID": "19",
+      "Province": "ISABELA"
+    },
+    {
+      "RegionID": "217",
+      "Province": "KALIBO"
+    },
+    {
+      "RegionID": "20",
+      "Province": "KALINGA"
+    },
+    {
+      "RegionID": "379",
+      "Province": "KAWIT"
+    },
+    {
+      "RegionID": "249",
+      "Province": "KIDAPAWAN CITY"
+    },
+    {
+      "RegionID": "396",
+      "Province": "KORONADAL"
+    },
+    {
+      "RegionID": "397",
+      "Province": "KORONADAL CITY"
+    },
+    {
+      "RegionID": "348",
+      "Province": "LA TRINIDAD"
+    },
+    {
+      "RegionID": "165",
+      "Province": "LA UNION"
+    },
+    {
+      "RegionID": "21",
+      "Province": "LA-UNION"
+    },
+    {
+      "RegionID": "388",
+      "Province": "LAGUA"
+    },
+    {
+      "RegionID": "22",
+      "Province": "LAGUNA"
+    },
+    {
+      "RegionID": "67",
+      "Province": "LANAO DEL NORTE"
+    },
+    {
+      "RegionID": "68",
+      "Province": "LANAO DEL SUR"
+    },
+    {
+      "RegionID": "166",
+      "Province": "LAOAG CITY"
+    },
+    {
+      "RegionID": "218",
+      "Province": "LAPU LAPU"
+    },
+    {
+      "RegionID": "219",
+      "Province": "LAPU LAPU CITY"
+    },
+    {
+      "RegionID": "362",
+      "Province": "LEGAZPI"
+    },
+    {
+      "RegionID": "167",
+      "Province": "LEGAZPI CITY"
+    },
+    {
+      "RegionID": "375",
+      "Province": "LEMERY"
+    },
+    {
+      "RegionID": "49",
+      "Province": "LEYTE"
+    },
+    {
+      "RegionID": "220",
+      "Province": "LEYTE PROVINCE"
+    },
+    {
+      "RegionID": "340",
+      "Province": "LINGAYEN"
+    },
+    {
+      "RegionID": "383",
+      "Province": "LIPA"
+    },
+    {
+      "RegionID": "168",
+      "Province": "LIPA CITY"
+    },
+    {
+      "RegionID": "324",
+      "Province": "LIPA CITY BATANGAS"
+    },
+    {
+      "RegionID": "286",
+      "Province": "LOBOC"
+    },
+    {
+      "RegionID": "301",
+      "Province": "LUBAO"
+    },
+    {
+      "RegionID": "169",
+      "Province": "LUCENA"
+    },
+    {
+      "RegionID": "170",
+      "Province": "LUCENA CITY"
+    },
+    {
+      "RegionID": "322",
+      "Province": "MABALACAT PAMPANGA"
+    },
+    {
+      "RegionID": "349",
+      "Province": "MABINI"
+    },
+    {
+      "RegionID": "69",
+      "Province": "MAGUINDANAO"
+    },
+    {
+      "RegionID": "320",
+      "Province": "MALASIQUI"
+    },
+    {
+      "RegionID": "338",
+      "Province": "MALAY"
+    },
+    {
+      "RegionID": "367",
+      "Province": "MALOLOS"
+    },
+    {
+      "RegionID": "319",
+      "Province": "MALOLOS CITY"
+    },
+    {
+      "RegionID": "303",
+      "Province": "MANAOAG"
+    },
+    {
+      "RegionID": "221",
+      "Province": "MANDAUE CITY"
+    },
+    {
+      "RegionID": "339",
+      "Province": "MANGALDAN"
+    },
+    {
+      "RegionID": "310",
+      "Province": "MARILAO"
+    },
+    {
+      "RegionID": "23",
+      "Province": "MARINDUQUE"
+    },
+    {
+      "RegionID": "24",
+      "Province": "MASBATE"
+    },
+    {
+      "RegionID": "171",
+      "Province": "MASBATE PROVINCE"
+    },
+    {
+      "RegionID": "304",
+      "Province": "MEXICO"
+    },
+    {
+      "RegionID": "354",
+      "Province": "MEYCAUYAN"
+    },
+    {
+      "RegionID": "70",
+      "Province": "MISAMIS OCCIDENTAL"
+    },
+    {
+      "RegionID": "71",
+      "Province": "MISAMIS ORIENTAL"
+    },
+    {
+      "RegionID": "343",
+      "Province": "MOLOLOS"
+    },
+    {
+      "RegionID": "365",
+      "Province": "MONUMENTO"
+    },
+    {
+      "RegionID": "25",
+      "Province": "MOUNTAIN-PROVINCE"
+    },
+    {
+      "RegionID": "358",
+      "Province": "MURCIA"
+    },
+    {
+      "RegionID": "222",
+      "Province": "N SAMAR"
+    },
+    {
+      "RegionID": "172",
+      "Province": "NAGA CITY"
+    },
+    {
+      "RegionID": "374",
+      "Province": "NARVACAN"
+    },
+    {
+      "RegionID": "50",
+      "Province": "NEGROS OCCIDENTAL"
+    },
+    {
+      "RegionID": "51",
+      "Province": "NEGROS ORIENTAL"
+    },
+    {
+      "RegionID": "52",
+      "Province": "NORTHERN SAMAR"
+    },
+    {
+      "RegionID": "173",
+      "Province": "NUEVA ECIJA"
+    },
+    {
+      "RegionID": "174",
+      "Province": "NUEVA VIZCAYA"
+    },
+    {
+      "RegionID": "26",
+      "Province": "NUEVA-ECIJA"
+    },
+    {
+      "RegionID": "27",
+      "Province": "NUEVA-VIZCAYA"
+    },
+    {
+      "RegionID": "274",
+      "Province": "OCCIDENTAL MINDORO"
+    },
+    {
+      "RegionID": "28",
+      "Province": "OCCIDENTAL-MINDORO"
+    },
+    {
+      "RegionID": "175",
+      "Province": "OLONGAPO"
+    },
+    {
+      "RegionID": "276",
+      "Province": "OLONGAPO CITY"
+    },
+    {
+      "RegionID": "277",
+      "Province": "ORIENTAL MINDORO"
+    },
+    {
+      "RegionID": "29",
+      "Province": "ORIENTAL-MINDORO"
+    },
+    {
+      "RegionID": "223",
+      "Province": "ORMOC"
+    },
+    {
+      "RegionID": "224",
+      "Province": "ORMOC CITY"
+    },
+    {
+      "RegionID": "353",
+      "Province": "OZAMIZ"
+    },
+    {
+      "RegionID": "250",
+      "Province": "OZAMIZ CITY"
+    },
+    {
+      "RegionID": "251",
+      "Province": "PAGADIAN CITY"
+    },
+    {
+      "RegionID": "370",
+      "Province": "PAGUDPOD"
+    },
+    {
+      "RegionID": "30",
+      "Province": "PALAWAN"
+    },
+    {
+      "RegionID": "31",
+      "Province": "PAMPANGA"
+    },
+    {
+      "RegionID": "176",
+      "Province": "PAMPANGA CITY"
+    },
+    {
+      "RegionID": "32",
+      "Province": "PANGASINAN"
+    },
+    {
+      "RegionID": "380",
+      "Province": "PANGIL"
+    },
+    {
+      "RegionID": "177",
+      "Province": "PLARIDEL BULACAN"
+    },
+    {
+      "RegionID": "299",
+      "Province": "PUERTO PRINCESA CITY"
+    },
+    {
+      "RegionID": "33",
+      "Province": "QUEZON"
+    },
+    {
+      "RegionID": "178",
+      "Province": "QUEZON PROVINCE"
+    },
+    {
+      "RegionID": "34",
+      "Province": "QUIRINO"
+    },
+    {
+      "RegionID": "35",
+      "Province": "RIZAL"
+    },
+    {
+      "RegionID": "179",
+      "Province": "RIZAL PROVINCE"
+    },
+    {
+      "RegionID": "36",
+      "Province": "ROMBLON"
+    },
+    {
+      "RegionID": "316",
+      "Province": "ROSALES"
+    },
+    {
+      "RegionID": "307",
+      "Province": "ROSARIO"
+    },
+    {
+      "RegionID": "376",
+      "Province": "ROXAS"
+    },
+    {
+      "RegionID": "225",
+      "Province": "ROXAS CITY"
+    },
+    {
+      "RegionID": "252",
+      "Province": "SAGAY CITY"
+    },
+    {
+      "RegionID": "226",
+      "Province": "SAMAR"
+    },
+    {
+      "RegionID": "53",
+      "Province": "SAMAR (WESTERN SAMAR)"
+    },
+    {
+      "RegionID": "364",
+      "Province": "SAN ANTONIO PASIG CITY"
+    },
+    {
+      "RegionID": "335",
+      "Province": "SAN CARLOS CITY"
+    },
+    {
+      "RegionID": "315",
+      "Province": "SAN FERNANDO"
+    },
+    {
+      "RegionID": "331",
+      "Province": "SAN FERNANDO CITY"
+    },
+    {
+      "RegionID": "363",
+      "Province": "SAN JOSE DEL MONTE"
+    },
+    {
+      "RegionID": "311",
+      "Province": "SAN MATEO"
+    },
+    {
+      "RegionID": "360",
+      "Province": "SAN MIGUEL"
+    },
+    {
+      "RegionID": "306",
+      "Province": "SAN NICOLAS"
+    },
+    {
+      "RegionID": "381",
+      "Province": "SAN PABLO"
+    },
+    {
+      "RegionID": "382",
+      "Province": "SAN PEDRO"
+    },
+    {
+      "RegionID": "327",
+      "Province": "SANTIAGO CITY"
+    },
+    {
+      "RegionID": "72",
+      "Province": "SARANGANI"
+    },
+    {
+      "RegionID": "321",
+      "Province": "SILANG"
+    },
+    {
+      "RegionID": "54",
+      "Province": "SIQUIJOR"
+    },
+    {
+      "RegionID": "37",
+      "Province": "SORSOGON"
+    },
+    {
+      "RegionID": "180",
+      "Province": "SORSOGON PROVINCE"
+    },
+    {
+      "RegionID": "73",
+      "Province": "SOUTH COTABATO"
+    },
+    {
+      "RegionID": "55",
+      "Province": "SOUTHERN LEYTE"
+    },
+    {
+      "RegionID": "330",
+      "Province": "STA MARIA"
+    },
+    {
+      "RegionID": "308",
+      "Province": "STA ROSA"
+    },
+    {
+      "RegionID": "355",
+      "Province": "STA. MARIA"
+    },
+    {
+      "RegionID": "317",
+      "Province": "STO TOMAS"
+    },
+    {
+      "RegionID": "181",
+      "Province": "SUBIC"
+    },
+    {
+      "RegionID": "361",
+      "Province": "SUCAT"
+    },
+    {
+      "RegionID": "74",
+      "Province": "SULTAN KUDARAT"
+    },
+    {
+      "RegionID": "75",
+      "Province": "SULU"
+    },
+    {
+      "RegionID": "253",
+      "Province": "SURIGAO CITY"
+    },
+    {
+      "RegionID": "76",
+      "Province": "SURIGAO DEL NORTE"
+    },
+    {
+      "RegionID": "77",
+      "Province": "SURIGAO DEL SUR"
+    },
+    {
+      "RegionID": "227",
+      "Province": "TACLOBAN CITY"
+    },
+    {
+      "RegionID": "341",
+      "Province": "TACLOBAN CITY LEYTE"
+    },
+    {
+      "RegionID": "377",
+      "Province": "TAGAYTAY"
+    },
+    {
+      "RegionID": "182",
+      "Province": "TAGAYTAY CITY"
+    },
+    {
+      "RegionID": "287",
+      "Province": "TAGBILARAN"
+    },
+    {
+      "RegionID": "228",
+      "Province": "TAGBILARAN CITY"
+    },
+    {
+      "RegionID": "346",
+      "Province": "TAGUDIN"
+    },
+    {
+      "RegionID": "254",
+      "Province": "TAGUM CITY"
+    },
+    {
+      "RegionID": "391",
+      "Province": "TANJAY"
+    },
+    {
+      "RegionID": "390",
+      "Province": "TANJAY CITY"
+    },
+    {
+      "RegionID": "38",
+      "Province": "TARLAC"
+    },
+    {
+      "RegionID": "185",
+      "Province": "TARLAC CITY"
+    },
+    {
+      "RegionID": "78",
+      "Province": "TAWI-TAWI"
+    },
+    {
+      "RegionID": "334",
+      "Province": "TAYABAS CITY"
+    },
+    {
+      "RegionID": "312",
+      "Province": "TAYTAY"
+    },
+    {
+      "RegionID": "313",
+      "Province": "TRECE MARTIRES"
+    },
+    {
+      "RegionID": "186",
+      "Province": "TUGUEGARAO"
+    },
+    {
+      "RegionID": "378",
+      "Province": "TUGUEGARAO CAGAYAN"
+    },
+    {
+      "RegionID": "187",
+      "Province": "TUGUEGARAO CITY"
+    },
+    {
+      "RegionID": "336",
+      "Province": "URDANETA CITY"
+    },
+    {
+      "RegionID": "344",
+      "Province": "VALENCIA CITY"
+    },
+    {
+      "RegionID": "332",
+      "Province": "VIGAN"
+    },
+    {
+      "RegionID": "356",
+      "Province": "VIGAN CITY"
+    },
+    {
+      "RegionID": "229",
+      "Province": "WESTERN SAMAR"
+    },
+    {
+      "RegionID": "280",
+      "Province": "XYZ1"
+    },
+    {
+      "RegionID": "39",
+      "Province": "ZAMBALES"
+    },
+    {
+      "RegionID": "395",
+      "Province": "ZAMBOANGA"
+    },
+    {
+      "RegionID": "255",
+      "Province": "ZAMBOANGA CITY"
+    },
+    {
+      "RegionID": "79",
+      "Province": "ZAMBOANGA DEL NORTE"
+    },
+    {
+      "RegionID": "80",
+      "Province": "ZAMBOANGA DEL SUR"
+    },
+    {
+      "RegionID": "81",
+      "Province": "ZAMBOANGA SIBUGAY"
+    }
+  ]
+}

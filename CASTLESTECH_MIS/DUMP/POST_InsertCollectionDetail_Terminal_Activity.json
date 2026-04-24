@@ -1,0 +1,20 @@
+Date/Time: 2026-04-23 16:20:14
+Method: POST
+StatementType: Insert
+MaintenanceType: Terminal Activity
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Terminal Activity","p_SQL":" ('56502',  '181254068707',  '0',  '[NOT SPECIFIED]',  '7',  'INSTALLED',  '18',  'UPDATE',  '2026-04-23',  '16:20:14',  'ONHAND',  'STEPHEN I. DUMILI',  '2026-04-23 16:20:14',  'STEPHEN I. DUMILI',  '2026-04-23 16:20:14',  '0',  '-') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "Terminal Activity",
+      "LastInsertID": "40431"
+    }
+  ]
+}

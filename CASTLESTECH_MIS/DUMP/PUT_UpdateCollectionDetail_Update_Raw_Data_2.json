@@ -1,0 +1,80 @@
+Date/Time: 2026-04-12 5:32:15
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update Raw Data 2
+SearchValue: 52001272|000009182454082|{
+  "Values": {
+    "Request ID": "DR20260411-000076",
+    "Vendor": "CITAS",
+    "Request Date": "1980-09-11",
+    "Requestor": "DULALIA CRIS",
+    "Request Type": "NEW INSTALLATION",
+    "Request Prioritization": "REGULAR",
+    "POS Setup": "REGULAR SETUP",
+    "POS Type": "WIFI",
+    "POS Connection Type": "WIFI",
+    "Target Installation date": "1980-09-11",
+    "Pullout date  (applicable only to exhibit POS Request type)": "-",
+    "RM Instruction / Remarks": "-",
+    "Merchant ID (MID)": "000009182454082",
+    "Terminal ID (TID)": "52001272",
+    "Merchant Location/DBA Name": "FRONTROW ENT PHILS INC",
+    "Address": "G/F PACIFIC CENTURY TOWER 1472-1476 QUEZON AVE BRGY SOUTH TRIANGLE",
+    "City": "QUEZON CITY",
+    "Area 1 (Metro Manila / Provincial)": "METRO MANILA",
+    "Area 2 (Region/Zone/Area code)": "-",
+    "Merchant Group": "-",
+    "Contact Person": "FRANZ MONTES",
+    "Contact Number": "2773448 9909951",
+    "Bancnet TID": "537969",
+    "Bancnet MID": "-",
+    "Alipay TID": "-",
+    "Alipay MID": "-",
+    "Wechat TID": "-",
+    "Wechat MID": "-",
+    "QR-Gcash (TID)": "-",
+    "QR-Gcash (mid)": "9183368190",
+    "QR-Grab (TID)": "-",
+    "QR-Grab (MID)": "-",
+    "QR-UPI (TID)": "-",
+    "QR-UPI (MID)": "-",
+    "QR-P2M (TID)": "-",
+    "QR-P2M (MID)": "9183368166",
+    "Multi-merchant 1 - Name": "-",
+    "Multi-merchant 1 - TID": "-",
+    "Multi-merchant 1 - MID": "-",
+    "Multi-merchant 2 - Name": "-",
+    "Multi-merchant 2 - TID": "-",
+    "Multi-merchant 2 - MID": "-",
+    "Multi-merchant 3 - Name": "-",
+    "Multi-merchant 3 - TID": "-",
+    "Multi-merchant 3 - MID": "-",
+    "Multi-merchant 4 - Name": "-",
+    "Multi-merchant 4 - TID": "-",
+    "Multi-merchant 4 - MID": "-",
+    "Multi-merchant 5 - Name": "-",
+    "Multi-merchant 5 - TID": "-",
+    "Multi-merchant 5 - MID": "-",
+    "DCC (Yes/No)": "NO",
+    "Installment (Yes/No)": "YES",
+    "Manual Key Entry (MKE) (Yes/No)": "NO",
+    "Preauth (Yes/No)": "NO",
+    "Offline Sale (Yes/No)": "NO",
+    "Offline Sale Limit (To be specified)": "NO",
+    "Tip Adjust (Yes/No)": "NO",
+    "Tip Adjust Limit (To be specified)": "NO",
+    "Add-on Device  (To be specified)": "NO",
+    "ECR Integration (Yes/No)": "NO",
+    "ECR Cable Type": "NO"
+  }
+}
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update Raw Data 2","p_SearchValue":"52001272|000009182454082|{\r\n  \"Values\": {\r\n    \"Request ID\": \"DR20260411-000076\",\r\n    \"Vendor\": \"CITAS\",\r\n    \"Request Date\": \"1980-09-11\",\r\n    \"Requestor\": \"DULALIA CRIS\",\r\n    \"Request Type\": \"NEW INSTALLATION\",\r\n    \"Request Prioritization\": \"REGULAR\",\r\n    \"POS Setup\": \"REGULAR SETUP\",\r\n    \"POS Type\": \"WIFI\",\r\n    \"POS Connection Type\": \"WIFI\",\r\n    \"Target Installation date\": \"1980-09-11\",\r\n    \"Pullout date  (applicable only to exhibit POS Request type)\": \"-\",\r\n    \"RM Instruction / Remarks\": \"-\",\r\n    \"Merchant ID (MID)\": \"000009182454082\",\r\n    \"Terminal ID (TID)\": \"52001272\",\r\n    \"Merchant Location/DBA Name\": \"FRONTROW ENT PHILS INC\",\r\n    \"Address\": \"G/F PACIFIC CENTURY TOWER 1472-1476 QUEZON AVE BRGY SOUTH TRIANGLE\",\r\n    \"City\": \"QUEZON CITY\",\r\n    \"Area 1 (Metro Manila / Provincial)\": \"METRO MANILA\",\r\n    \"Area 2 (Region/Zone/Area code)\": \"-\",\r\n    \"Merchant Group\": \"-\",\r\n    \"Contact Person\": \"FRANZ MONTES\",\r\n    \"Contact Number\": \"2773448 9909951\",\r\n    \"Bancnet TID\": \"537969\",\r\n    \"Bancnet MID\": \"-\",\r\n    \"Alipay TID\": \"-\",\r\n    \"Alipay MID\": \"-\",\r\n    \"Wechat TID\": \"-\",\r\n    \"Wechat MID\": \"-\",\r\n    \"QR-Gcash (TID)\": \"-\",\r\n    \"QR-Gcash (mid)\": \"9183368190\",\r\n    \"QR-Grab (TID)\": \"-\",\r\n    \"QR-Grab (MID)\": \"-\",\r\n    \"QR-UPI (TID)\": \"-\",\r\n    \"QR-UPI (MID)\": \"-\",\r\n    \"QR-P2M (TID)\": \"-\",\r\n    \"QR-P2M (MID)\": \"9183368166\",\r\n    \"Multi-merchant 1 - Name\": \"-\",\r\n    \"Multi-merchant 1 - TID\": \"-\",\r\n    \"Multi-merchant 1 - MID\": \"-\",\r\n    \"Multi-merchant 2 - Name\": \"-\",\r\n    \"Multi-merchant 2 - TID\": \"-\",\r\n    \"Multi-merchant 2 - MID\": \"-\",\r\n    \"Multi-merchant 3 - Name\": \"-\",\r\n    \"Multi-merchant 3 - TID\": \"-\",\r\n    \"Multi-merchant 3 - MID\": \"-\",\r\n    \"Multi-merchant 4 - Name\": \"-\",\r\n    \"Multi-merchant 4 - TID\": \"-\",\r\n    \"Multi-merchant 4 - MID\": \"-\",\r\n    \"Multi-merchant 5 - Name\": \"-\",\r\n    \"Multi-merchant 5 - TID\": \"-\",\r\n    \"Multi-merchant 5 - MID\": \"-\",\r\n    \"DCC (Yes/No)\": \"NO\",\r\n    \"Installment (Yes/No)\": \"YES\",\r\n    \"Manual Key Entry (MKE) (Yes/No)\": \"NO\",\r\n    \"Preauth (Yes/No)\": \"NO\",\r\n    \"Offline Sale (Yes/No)\": \"NO\",\r\n    \"Offline Sale Limit (To be specified)\": \"NO\",\r\n    \"Tip Adjust (Yes/No)\": \"NO\",\r\n    \"Tip Adjust Limit (To be specified)\": \"NO\",\r\n    \"Add-on Device  (To be specified)\": \"NO\",\r\n    \"ECR Integration (Yes/No)\": \"NO\",\r\n    \"ECR Cable Type\": \"NO\"\r\n  }\r\n}"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update Raw Data 2 Table"
+}

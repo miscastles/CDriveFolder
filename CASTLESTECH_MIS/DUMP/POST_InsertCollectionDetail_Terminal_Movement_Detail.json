@@ -1,0 +1,20 @@
+Date/Time: 2026-04-02 11:59:30
+Method: POST
+StatementType: Insert
+MaintenanceType: Terminal Movement Detail
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Terminal Movement Detail","p_SQL":" (4,  90,  3,  31,  '192253217253') ,  (4,  91,  3,  31,  '192253217254') ,  (4,  92,  3,  31,  '192253217255') ,  (4,  93,  3,  31,  '192253217256') ,  (4,  94,  3,  31,  '192253217257') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "Terminal Movement Detail",
+      "LastInsertID": "94"
+    }
+  ]
+}

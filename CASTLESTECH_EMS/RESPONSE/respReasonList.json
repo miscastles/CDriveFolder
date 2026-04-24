@@ -1,0 +1,37 @@
+{
+  "resp_code": "200",
+  "message": "List of Reason",
+  "recordcount": "5",
+  "data": [
+    {
+      "ReasonID": "32",
+      "Code": "32",
+      "Description": "INSTALLATION COMPLETE",
+      "Type": "REASON"
+    },
+    {
+      "ReasonID": "36",
+      "Code": "36",
+      "Description": "PULLOUT COMPLETE",
+      "Type": "REASON"
+    },
+    {
+      "ReasonID": "35",
+      "Code": "35",
+      "Description": "REPLACEMENT COMPLETE",
+      "Type": "REASON"
+    },
+    {
+      "ReasonID": "34",
+      "Code": "34",
+      "Description": "REPROGRAMMING COMPLETE",
+      "Type": "REASON"
+    },
+    {
+      "ReasonID": "33",
+      "Code": "33",
+      "Description": "SERVICING COMPLETE",
+      "Type": "REASON"
+    }
+  ]
+}

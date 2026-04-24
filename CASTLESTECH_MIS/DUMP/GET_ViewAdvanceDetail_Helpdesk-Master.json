@@ -1,0 +1,40 @@
+Date/Time: 2026-04-02 18:14:05
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Helpdesk-Master
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=View&p_SearchBy=Helpdesk-Master&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Helpdesk-Master",
+  "recordcount": "6",
+  "data": [
+    {
+      "ID": "6",
+      "detail_info": "{\"MID\": \"222200000000001\", \"TID\": \"22220001\", \"IRIDNo\": 2, \"Status\": \"RESOLVED\", \"AssistNo\": 6, \"ClientID\": 21, \"CreatedAt\": \"Apr 2, 2026\", \"CreatedID\": 2, \"ProblemNo\": 6, \"RequestID\": \"HD260402-000006\", \"Requestor\": \"JUAN DELA CRUZ\", \"MerchantID\": 691, \"CreatedDate\": \"Apr 2, 2026\", \"ReferenceNo\": \"RF260402-000006\", \"RequestDate\": \"-\", \"HelpdeskName\": \"JOMARI YVES MOSTAZA\", \"MerchantName\": \"ABC MERCHANT 2\", \"TeamLeadName\": \"JOMARI YVES MOSTAZA\", \"TicketStatus\": \"SUCCESS\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    },
+    {
+      "ID": "5",
+      "detail_info": "{\"MID\": \"000001000029692\", \"TID\": \"50000001\", \"IRIDNo\": 11, \"Status\": \"RESOLVED\", \"AssistNo\": 5, \"ClientID\": 21, \"CreatedAt\": \"Apr 2, 2026\", \"CreatedID\": 2, \"ProblemNo\": 5, \"RequestID\": \"HD260402-000005\", \"Requestor\": \"JDAVID\", \"MerchantID\": 1766, \"CreatedDate\": \"Apr 2, 2026\", \"ReferenceNo\": \"RF260402-000005\", \"RequestDate\": \"-\", \"HelpdeskName\": \"JOMARI YVES MOSTAZA\", \"MerchantName\": \"TEST YVES  \", \"TeamLeadName\": \"JOMARI YVES MOSTAZA\", \"TicketStatus\": \"SUCCESS\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    },
+    {
+      "ID": "4",
+      "detail_info": "{\"MID\": \"000001000029692\", \"TID\": \"50000001\", \"IRIDNo\": 11, \"Status\": \"RESOLVED\", \"AssistNo\": 4, \"ClientID\": 21, \"CreatedAt\": \"Apr 2, 2026\", \"CreatedID\": 2, \"ProblemNo\": 4, \"RequestID\": \"HD260402-000004\", \"Requestor\": \"JDAVID\", \"MerchantID\": 1766, \"CreatedDate\": \"Apr 2, 2026\", \"ReferenceNo\": \"RF260402-000004\", \"RequestDate\": \"-\", \"HelpdeskName\": \"JOMARI YVES MOSTAZA\", \"MerchantName\": \"TEST YVES  \", \"TeamLeadName\": \"JOMARI YVES MOSTAZA\", \"TicketStatus\": \"SUCCESS\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    },
+    {
+      "ID": "3",
+      "detail_info": "{\"MID\": \"555500000000001\", \"TID\": \"55550001\", \"IRIDNo\": 5, \"Status\": \"RESOLVED\", \"AssistNo\": 3, \"ClientID\": 21, \"CreatedAt\": \"Apr 2, 2026\", \"CreatedID\": 2, \"ProblemNo\": 3, \"RequestID\": \"HD260402-000003\", \"Requestor\": \"JUAN DELA CRUZ\", \"MerchantID\": 694, \"CreatedDate\": \"Apr 2, 2026\", \"ReferenceNo\": \"RF260402-000003\", \"RequestDate\": \"-\", \"HelpdeskName\": \"JOHN WALNER L RUIZ\", \"MerchantName\": \"ABC MERCHANT 5\", \"TeamLeadName\": \"JOMARI YVES MOSTAZA\", \"TicketStatus\": \"NEGATIVE\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"MID\": \"000001000029692\", \"TID\": \"50000001\", \"IRIDNo\": 11, \"Status\": \"RESOLVED\", \"AssistNo\": 2, \"ClientID\": 21, \"CreatedAt\": \"Apr 2, 2026\", \"CreatedID\": 2, \"ProblemNo\": 2, \"RequestID\": \"HD260402-000002\", \"Requestor\": \"JDAVID\", \"MerchantID\": 1766, \"CreatedDate\": \"Apr 2, 2026\", \"ReferenceNo\": \"RF260402-000002\", \"RequestDate\": \"-\", \"HelpdeskName\": \"JOMARI YVES MOSTAZA\", \"MerchantName\": \"TEST YVES  \", \"TeamLeadName\": \"MYLENE F ALONZO\", \"TicketStatus\": \"SUCCESS\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    },
+    {
+      "ID": "1",
+      "detail_info": "{\"MID\": \"111100000000001\", \"TID\": \"11110001\", \"IRIDNo\": 1, \"Status\": \"PENDING\", \"AssistNo\": 1, \"ClientID\": 21, \"CreatedAt\": \"Mar 12, 2026\", \"CreatedID\": 2, \"ProblemNo\": 1, \"RequestID\": \"HD260312-000001\", \"Requestor\": \"JUAN DELA CRUZ\", \"MerchantID\": 690, \"CreatedDate\": \"Mar 12, 2026\", \"ReferenceNo\": \"RF260312-000001\", \"RequestDate\": \"Mar 12, 2026\", \"HelpdeskName\": \"JOMARI YVES MOSTAZA\", \"MerchantName\": \"ABC MERCHANT 1\", \"TeamLeadName\": \"HEGENE MARX B. PINES\", \"TicketStatus\": \"PENDING\", \"ServiceJobTypeDescription\": \"SERVICING\"}"
+    }
+  ]
+}

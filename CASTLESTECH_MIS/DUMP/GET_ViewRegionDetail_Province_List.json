@@ -1,0 +1,40 @@
+Date/Time: 2026-04-17 14:19:08
+Method: GET
+StatementType: View
+MaintenanceType: Region Detail
+SearchBy: Province List
+SearchValue: 0|0|MUNTI|1|100
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Province List&p_SearchValue=0|0|MUNTI|1|100&action=ViewRegionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Region Detail",
+  "recordcount": "4",
+  "data": [
+    {
+      "RegionID": "776",
+      "RegionType": "4",
+      "Province": "MUNTINGLUPA",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "848",
+      "RegionType": "4",
+      "Province": "MUNTINILUPA",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "98",
+      "RegionType": "4",
+      "Province": "MUNTINLUPA",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "99",
+      "RegionType": "4",
+      "Province": "MUNTINLUPA CITY",
+      "Region": "METRO MANILA"
+    }
+  ]
+}

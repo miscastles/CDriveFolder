@@ -1,0 +1,15 @@
+Date/Time: 2026-04-15 15:56:31
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Multiple Save Service
+SearchValue: SVC REQ INSTALLATION|8192|SR260415-007499|8|DISPATCH|5|8192|1|STEPHEN I. DUMILI|5|5|0|0|5555|
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Multiple Save Service","p_SearchValue":"SVC REQ INSTALLATION|8192|SR260415-007499|8|DISPATCH|5|8192|1|STEPHEN I. DUMILI|5|5|0|0|5555|"}
+EndPoint: https://sit-uat.citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Multiple Save Service Table"
+}

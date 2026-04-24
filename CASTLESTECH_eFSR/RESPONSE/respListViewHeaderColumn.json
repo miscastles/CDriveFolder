@@ -1,0 +1,1242 @@
+{
+"resp_code": "200",
+"message": "List of Item",
+"data": [
+{
+"Field": "Line#",
+"Width": "50",
+"Title": "Line#",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ID",
+"Width": "0",
+"Title": "ID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ProductID",
+"Width": "0",
+"Title": "ProductID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "UoMID",
+"Width": "0",
+"Title": "UoMID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "CategoryID",
+"Width": "0",
+"Title": "CategoryID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "SellTypeID",
+"Width": "0",
+"Title": "SellTypeID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ParticularID",
+"Width": "0",
+"Title": "ParticularID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "SupplierID",
+"Width": "0",
+"Title": "SupplierID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ServiceNo",
+"Width": "0",
+"Title": "ServiceNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "IRIDNo",
+"Width": "0",
+"Title": "IRIDNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TAIDNo",
+"Width": "0",
+"Title": "TAIDNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FSRNo",
+"Width": "100",
+"Title": "FSRNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "RegionID",
+"Width": "0",
+"Title": "RegionID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "RegionType",
+"Width": "0",
+"Title": "RegionType",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TypeID",
+"Width": "0",
+"Title": "TypeID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ModelID",
+"Width": "0",
+"Title": "ModelID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "BrandID",
+"Width": "0",
+"Title": "BrandID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Date",
+"Width": "90",
+"Title": "Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Created Date",
+"Width": "110",
+"Title": "Created Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Released Date",
+"Width": "110",
+"Title": "Released Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Time",
+"Width": "90",
+"Title": "Time",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Description",
+"Width": "580",
+"Title": "Description",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Code",
+"Width": "0",
+"Title": "Code",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "UoM",
+"Width": "90",
+"Title": "UoM",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Barcode",
+"Width": "90",
+"Title": "Barcode",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "QRCode",
+"Width": "90",
+"Title": "QRCode",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Qty",
+"Width": "90",
+"Title": "Qty",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Unit Qty",
+"Width": "90",
+"Title": "Unit Qty",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "ReOrderLevel",
+"Width": "90",
+"Title": "ReOrderLevel",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Price",
+"Width": "90",
+"Title": "Price",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Unit Price",
+"Width": "90",
+"Title": "Unit Price",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Cost",
+"Width": "90",
+"Title": "Cost",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Unit Cost",
+"Width": "90",
+"Title": "Unit Cost",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Amount",
+"Width": "90",
+"Title": "Amount",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "SubTotal",
+"Width": "90",
+"Title": "SubTotal",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Gross Amt",
+"Width": "90",
+"Title": "Gross Amt",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Disc(%)",
+"Width": "90",
+"Title": "Disc(%)",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Disc(Amt)",
+"Width": "90",
+"Title": "Disc(Amt)",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Net Amt",
+"Width": "90",
+"Title": "Net Amt",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "Category",
+"Width": "110",
+"Title": "Category",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Supplier",
+"Width": "150",
+"Title": "Supplier",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Name",
+"Width": "200",
+"Title": "Name",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Address",
+"Width": "150",
+"Title": "Address",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Mobile No.",
+"Width": "90",
+"Title": "Mobile No.",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Tel No.",
+"Width": "0",
+"Title": "Tel No.",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Sell Type",
+"Width": "110",
+"Title": "Sell Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Active?",
+"Width": "110",
+"Title": "Active?",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Job Type",
+"Width": "170",
+"Title": "Job Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Request ID",
+"Width": "130",
+"Title": "Request ID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "IR No.",
+"Width": "130",
+"Title": "Request ID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Reference No.",
+"Width": "130",
+"Title": "Reference No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Stage",
+"Width": "0",
+"Title": "Stage",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "SVC Status",
+"Width": "0",
+"Title": "SVC Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Status",
+"Width": "100",
+"Title": "Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Department",
+"Width": "110",
+"Title": "Department",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Position",
+"Width": "110",
+"Title": "Position",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Employment",
+"Width": "110",
+"Title": "Employment",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Serial No.",
+"Width": "170",
+"Title": "Serial No.",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Carrier",
+"Width": "110",
+"Title": "Carrier",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "StatusID",
+"Width": "0",
+"Title": "StatusID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Type",
+"Width": "70",
+"Title": "Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Type Description",
+"Width": "130",
+"Title": "Type Description",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Model",
+"Width": "70",
+"Title": "Model",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Model Description",
+"Width": "130",
+"Title": "Model Description",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Brand",
+"Width": "0",
+"Title": "Brand",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Brand Description",
+"Width": "130",
+"Title": "Brand Description",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FSR Date",
+"Width": "90",
+"Title": "FSR Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FSR Time",
+"Width": "90",
+"Title": "FSR Time",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Remarks",
+"Width": "150",
+"Title": "Remarks",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Request ID",
+"Width": "150",
+"Title": "Request ID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "City",
+"Width": "110",
+"Title": "City",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Region",
+"Width": "110",
+"Title": "Region",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Terminal Status",
+"Width": "110",
+"Title": "Terminal Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "SIM Status",
+"Width": "110",
+"Title": "SIM Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Merchant",
+"Width": "210",
+"Title": "Merchant",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TID",
+"Width": "90",
+"Title": "TID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "MID",
+"Width": "130",
+"Title": "MID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ClientID",
+"Width": "0",
+"Title": "ClientID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "MerchantID",
+"Width": "0",
+"Title": "MerchantID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FEID",
+"Width": "0",
+"Title": "FEID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Client",
+"Width": "100",
+"Title": "Client",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Start Date",
+"Width": "90",
+"Title": "Start Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "End Date",
+"Width": "90",
+"Title": "End Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "WorkTypeID",
+"Width": "0",
+"Title": "WorkTypeID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Work Type",
+"Width": "150",
+"Title": "Work Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Duration",
+"Width": "90",
+"Title": "Duration",
+"Align": "Right",
+"Visible": "True",
+
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Date Type",
+"Width": "90",
+"Title": "Date Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ReasonID",
+"Width": "0",
+"Title": "ReasonID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Reason",
+"Width": "150",
+"Title": "Reason",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "LeaveTypeID",
+"Width": "0",
+"Title": "LeaveTypeID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Service Result",
+"Width": "130",
+"Title": "Service Result",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Terminal ID",
+"Width": "110",
+"Title": "Terminal ID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Terminal Name",
+"Width": "150",
+"Title": "Terminal Name",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "CountryID",
+"Width": "0",
+"Title": "CountryID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Country",
+"Width": "110",
+"Title": "Country",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Contact Person",
+"Width": "0",
+"Title": "Contact Person",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Email",
+"Width": "0",
+"Title": "Email",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Location",
+"Width": "110",
+"Title": "Location",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Allocation",
+"Width": "110",
+"Title": "Allocation",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Asset Type",
+"Width": "110",
+"Title": "Asset Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Client Name",
+"Width": "90",
+"Title": "Client Name",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FE Name",
+"Width": "90",
+"Title": "FE Name",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "IR Date",
+"Width": "90",
+"Title": "IR Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Service Date",
+"Width": "90",
+"Title": "Service Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Request Date",
+"Width": "100",
+"Title": "Request Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Process By",
+"Width": "100",
+"Title": "Process By",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Process Date",
+"Width": "170",
+"Title": "Process Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Modify By",
+"Width": "100",
+"Title": "Modify By",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Modify Date",
+"Width": "150",
+"Title": "Modify Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Service Type",
+"Width": "110",
+"Title": "Service Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Request No.",
+"Width": "130",
+"Title": "Request No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Batch No.",
+"Width": "80",
+"Title": "Batch No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FromLocationID",
+"Width": "0",
+"Title": "FromLocationID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ToLocationID",
+"Width": "0",
+"Title": "ToLocationID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Location From",
+"Width": "110",
+"Title": "Location From",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Location To",
+"Width": "110",
+"Title": "Location To",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Processed By",
+"Width": "150",
+"Title": "Processed By",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Processed Date",
+"Width": "110",
+"Title": "Processed Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Service No.",
+"Width": "130",
+"Title": "Service No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TransNo",
+"Width": "0",
+"Title": "TransNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "InvoiceID",
+"Width": "0",
+"Title": "InvoiceID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "InvoiceNo",
+"Width": "130",
+"Title": "Invoice No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "AccountNo",
+"Width": "130",
+"Title": "Account No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "CustomerNo",
+"Width": "130",
+"Title": "Customer No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ReferenceNo",
+"Width": "130",
+"Title": "Reference No",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "InvoiceDate",
+"Width": "110",
+"Title": "Invoice Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "DateCovered",
+"Width": "190",
+"Title": "Date Covered",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "DateCoveredFrom",
+"Width": "130",
+"Title": "Date Covered From",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "DateCoveredTo",
+"Width": "130",
+"Title": "Date Covered To",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "DateDue",
+"Width": "90",
+"Title": "Date Due",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "AmtDue",
+"Width": "90",
+"Title": "Amt Due",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TAmtPaid",
+"Width": "90",
+"Title": "Amt Paid",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TAmtDue",
+"Width": "90",
+"Title": "Amt Due",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ModeOfPayment",
+"Width": "0",
+"Title": "ModeOfPayment",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "NoteToCustomer",
+"Width": "130",
+"Title": "Note to customer",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "NoteToSelf",
+"Width": "130",
+"Title": "Note to self",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Dummy",
+"Width": "0",
+"Title": "-",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+}
+
+
+]
+}

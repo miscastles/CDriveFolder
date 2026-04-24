@@ -1,0 +1,61 @@
+Date/Time: 2026-04-23 18:37:47
+Method: GET
+StatementType: View
+MaintenanceType: Terminal Status
+SearchBy: Status List
+SearchValue: 0|1|
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Status List&p_SearchValue=0|1|&action=ViewTerminalStatus
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal Status",
+  "recordcount": "9",
+  "data": [
+    {
+      "TerminalStatusID": "7",
+      "Description": "INSTALLED",
+      "TerminalStatusType": "7"
+    },
+    {
+      "TerminalStatusID": "1",
+      "Description": "AVAILABLE",
+      "TerminalStatusType": "1"
+    },
+    {
+      "TerminalStatusID": "8",
+      "Description": "DISPATCH",
+      "TerminalStatusType": "8"
+    },
+    {
+      "TerminalStatusID": "2",
+      "Description": "ALLOCATED",
+      "TerminalStatusType": "2"
+    },
+    {
+      "TerminalStatusID": "4",
+      "Description": "DEFECTIVE",
+      "TerminalStatusType": "4"
+    },
+    {
+      "TerminalStatusID": "5",
+      "Description": "LOST",
+      "TerminalStatusType": "5"
+    },
+    {
+      "TerminalStatusID": "6",
+      "Description": "LOAN/BORROW",
+      "TerminalStatusType": "6"
+    },
+    {
+      "TerminalStatusID": "3",
+      "Description": "FOR REPAIR",
+      "TerminalStatusType": "3"
+    },
+    {
+      "TerminalStatusID": "15",
+      "Description": "LEASING",
+      "TerminalStatusType": "15"
+    }
+  ]
+}

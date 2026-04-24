@@ -1,0 +1,19 @@
+Date/Time: 2026-03-13 10:49:38
+Method: GET
+StatementType: Search
+MaintenanceType: Get Count
+SearchBy: ERM Temp Detail Total Trxn Count By Type
+SearchValue: (CUP)^
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=ERM Temp Detail Total Trxn Count By Type&p_SearchValue=(CUP)^&action=ViewCount
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "232",
+  "data": [
+    {
+      "TerminalCount": "232"
+    }
+  ]
+}

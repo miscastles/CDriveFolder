@@ -1,0 +1,11 @@
+{
+  "resp_code": "200",
+  "message": "List of Terminal Brand",
+  "recordcount": "1",
+  "data": [
+    {
+      "TerminalBrandID": "3",
+      "Description": "CASTLES"
+    }
+  ]
+}

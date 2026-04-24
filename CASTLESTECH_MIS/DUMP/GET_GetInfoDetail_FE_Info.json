@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:00
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: FE Info
+SearchValue: 567
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=FE Info&p_SearchValue=567&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "567|REYREN DE GUZMAN|ORTIGAS PASIG|PROVINCE|REGION|-|-|-|09663458040|citas_ops@castech.asia"
+    }
+  ]
+}

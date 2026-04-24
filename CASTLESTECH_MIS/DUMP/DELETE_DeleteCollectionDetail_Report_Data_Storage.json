@@ -1,0 +1,15 @@
+Date/Time: 2026-03-05 9:02:23
+Method: DELETE
+StatementType: Delete
+MaintenanceType: Report Data Storage
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Delete","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"Report Data Storage"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=DeleteCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Delete record successfully",
+  "recordcount": "0",
+  "data": "'Report Data Storage' Table"
+}

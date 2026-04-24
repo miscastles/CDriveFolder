@@ -1,0 +1,19 @@
+Date/Time: 2026-04-21 14:48:16
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Helpdesk-Details
+SearchValue: 3631
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=Search&p_SearchBy=Helpdesk-Details&p_SearchValue=3631&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"ID\": 3631, \"FSRNo\": 57563, \"SIMID\": \"21275\", \"SIMSN\": \"-\", \"AppCrc\": \"C339BBB36\", \"IRIDNo\": 37156, \"Reason\": \"SIGNAL PROBLEM BOTH TELCO\\r\\n\", \"Source\": \"EMAIL (VINCE)\", \"Status\": \"NEGATIVE\", \"JobType\": \"6\", \"TimeEnd\": \"2026-04-20 18:14:14\", \"AssistNo\": 3540, \"Category\": \"MAINTENANCE\", \"ClientID\": 21, \"DockerSN\": \"-\", \"ReasonID\": 7, \"SourceID\": 106, \"isActive\": 1, \"ContactNo\": \"9228350415\", \"CreatedAt\": \"Apr 20, 2026\", \"CreatedBy\": \"JENIE L. AMARO\", \"CreatedID\": 493463, \"ProblemID\": \"202\", \"ProblemNo\": 3631, \"RequestID\": \"MR260420-055204\", \"ServiceNo\": 62544, \"TimeStart\": \"2026-04-20 18:12:05\", \"UpdatedAt\": \"Apr 20, 2026\", \"UpdatedBy\": \"JENIE L. AMARO\", \"AppVersion\": \"17.0 ANDROID\", \"CategoryID\": 53, \"Dependency\": \"[NOT SPECIFIED]\", \"HelpdeskID\": 493463, \"MerchantID\": 532318, \"TeamLeadID\": 22, \"TerminalID\": \"44987\", \"TerminalSN\": \"-\", \"CreatedDate\": \"2026-04-20 18:14:14\", \"ReferenceNo\": \"RF260420-003540\", \"RequestDate\": \"2026-04-20\", \"RequestedBy\": \"CAHIPOIT\", \"SubCategory\": \"TECHNICAL ASSISTANCE\", \"ContactEmail\": \"-\", \"DependencyID\": \"0\", \"HelpdeskName\": \"JENIE L. AMARO\", \"StatusReason\": \"[NOT SPECIFIED]\", \"TeamLeadName\": \"APOLINARIO SAMALCA JR.\", \"TimeAssisted\": \"2026-04-20 18:12:05\", \"ActualProblem\": \"-\", \"ContactPerson\": \"IRENE ABASADIN\", \"SubCategoryID\": 115, \"RemarksService\": \"FOR VISIT \", \"Representative\": \"XXX\", \"StatusReasonID\": \"0\", \"ContactPosition\": \"XXX\", \"ProblemReported\": \"NO SIGNAL 0\", \"RemarksHelpDesk\": \"-\"}"
+    }
+  ]
+}

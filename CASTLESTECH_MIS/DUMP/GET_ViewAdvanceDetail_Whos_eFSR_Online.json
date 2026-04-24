@@ -1,0 +1,32 @@
+Date/Time: 2026-04-23 18:37:56
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Whos eFSR Online
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Whos eFSR Online&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Whos eFSR Online",
+  "recordcount": "4",
+  "data": [
+    {
+      "ID": "2710",
+      "detail_info": "{\"FEID\": 3145, \"FSRNo\": 2710, \"FSRTime\": \"17:37:33\", \"FullName\": \"EDWIN L. AVIS\", \"MobileID\": 52, \"MobileVersion\": \"2.0.0:6\", \"MobileTerminalID\": \"-\", \"MobileTerminalName\": \"EFSR0043\"}"
+    },
+    {
+      "ID": "2686",
+      "detail_info": "{\"FEID\": 680, \"FSRNo\": 2686, \"FSRTime\": \"13:39:43\", \"FullName\": \"ROLLIE IMPERIAL\", \"MobileID\": 34, \"MobileVersion\": \"2.0.0:6\", \"MobileTerminalID\": \"-\", \"MobileTerminalName\": \"EFSR0025\"}"
+    },
+    {
+      "ID": "2680",
+      "detail_info": "{\"FEID\": 661, \"FSRNo\": 2680, \"FSRTime\": \"13:08:37\", \"FullName\": \"JUNELLE P. CELENDRO\", \"MobileID\": 27, \"MobileVersion\": \"2.0.0:6\", \"MobileTerminalID\": \"-\", \"MobileTerminalName\": \"EFSR0018\"}"
+    },
+    {
+      "ID": "2677",
+      "detail_info": "{\"FEID\": 588, \"FSRNo\": 2677, \"FSRTime\": \"10:27:29\", \"FullName\": \"MIKE ANGELO OMEGA\", \"MobileID\": 13, \"MobileVersion\": \"2.0.0:6\", \"MobileTerminalID\": \"-\", \"MobileTerminalName\": \"EFSR0004\"}"
+    }
+  ]
+}

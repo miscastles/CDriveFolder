@@ -1,0 +1,120 @@
+Date/Time: 2026-04-22 15:37:27
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Mobile Terminal List
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Mobile Terminal List&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Mobile Terminal List",
+  "recordcount": "26",
+  "data": [
+    {
+      "ID": "1",
+      "detail_info": "{\"MobileID\": 1, \"Password\": \"12345\", \"MobileTerminalID\": \"XXXXXXXX\", \"MobileTerminalName\": \"XXXXXXXX\"}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"MobileID\": 2, \"Password\": \"12345\", \"MobileTerminalID\": \"10000001\", \"MobileTerminalName\": \"ROOM 629\"}"
+    },
+    {
+      "ID": "3",
+      "detail_info": "{\"MobileID\": 3, \"Password\": \"12345\", \"MobileTerminalID\": \"10000002\", \"MobileTerminalName\": \"ROOM 616\"}"
+    },
+    {
+      "ID": "4",
+      "detail_info": "{\"MobileID\": 4, \"Password\": \"12345\", \"MobileTerminalID\": \"10000003\", \"MobileTerminalName\": \"ADB OFFICE\"}"
+    },
+    {
+      "ID": "5",
+      "detail_info": "{\"MobileID\": 5, \"Password\": \"12345\", \"MobileTerminalID\": \"10000004\", \"MobileTerminalName\": \"ROOM 628\"}"
+    },
+    {
+      "ID": "28",
+      "detail_info": "{\"MobileID\": 28, \"Password\": \"12345\", \"MobileTerminalID\": \"09110019\", \"MobileTerminalName\": \"EFSR0019\"}"
+    },
+    {
+      "ID": "41",
+      "detail_info": "{\"MobileID\": 41, \"Password\": \"12345\", \"MobileTerminalID\": \"09110032\", \"MobileTerminalName\": \"EFSR0032\"}"
+    },
+    {
+      "ID": "42",
+      "detail_info": "{\"MobileID\": 42, \"Password\": \"12345\", \"MobileTerminalID\": \"09110033\", \"MobileTerminalName\": \"EFSR0033\"}"
+    },
+    {
+      "ID": "43",
+      "detail_info": "{\"MobileID\": 43, \"Password\": \"12345\", \"MobileTerminalID\": \"09110034\", \"MobileTerminalName\": \"EFSR0034\"}"
+    },
+    {
+      "ID": "44",
+      "detail_info": "{\"MobileID\": 44, \"Password\": \"12345\", \"MobileTerminalID\": \"09110035\", \"MobileTerminalName\": \"EFSR0035\"}"
+    },
+    {
+      "ID": "46",
+      "detail_info": "{\"MobileID\": 46, \"Password\": \"12345\", \"MobileTerminalID\": \"09110037\", \"MobileTerminalName\": \"EFSR0037\"}"
+    },
+    {
+      "ID": "47",
+      "detail_info": "{\"MobileID\": 47, \"Password\": \"12345\", \"MobileTerminalID\": \"09110038\", \"MobileTerminalName\": \"EFSR0038\"}"
+    },
+    {
+      "ID": "48",
+      "detail_info": "{\"MobileID\": 48, \"Password\": \"12345\", \"MobileTerminalID\": \"09110039\", \"MobileTerminalName\": \"EFSR0039\"}"
+    },
+    {
+      "ID": "49",
+      "detail_info": "{\"MobileID\": 49, \"Password\": \"12345\", \"MobileTerminalID\": \"09110040\", \"MobileTerminalName\": \"EFSR0040\"}"
+    },
+    {
+      "ID": "51",
+      "detail_info": "{\"MobileID\": 51, \"Password\": \"12345\", \"MobileTerminalID\": \"09110042\", \"MobileTerminalName\": \"EFSR0042\"}"
+    },
+    {
+      "ID": "53",
+      "detail_info": "{\"MobileID\": 53, \"Password\": \"12345\", \"MobileTerminalID\": \"09110044\", \"MobileTerminalName\": \"EFSR0044\"}"
+    },
+    {
+      "ID": "57",
+      "detail_info": "{\"MobileID\": 57, \"Password\": \"12345\", \"MobileTerminalID\": \"09110048\", \"MobileTerminalName\": \"EFSR0048\"}"
+    },
+    {
+      "ID": "61",
+      "detail_info": "{\"MobileID\": 61, \"Password\": \"12345\", \"MobileTerminalID\": \"09110052\", \"MobileTerminalName\": \"EFSR0052\"}"
+    },
+    {
+      "ID": "62",
+      "detail_info": "{\"MobileID\": 62, \"Password\": \"12345\", \"MobileTerminalID\": \"09110053\", \"MobileTerminalName\": \"EFSR0053\"}"
+    },
+    {
+      "ID": "63",
+      "detail_info": "{\"MobileID\": 63, \"Password\": \"12345\", \"MobileTerminalID\": \"09110054\", \"MobileTerminalName\": \"EFSR0054\"}"
+    },
+    {
+      "ID": "64",
+      "detail_info": "{\"MobileID\": 64, \"Password\": \"12345\", \"MobileTerminalID\": \"09110055\", \"MobileTerminalName\": \"EFSR0055\"}"
+    },
+    {
+      "ID": "65",
+      "detail_info": "{\"MobileID\": 65, \"Password\": \"12345\", \"MobileTerminalID\": \"09110056\", \"MobileTerminalName\": \"EFSR0056\"}"
+    },
+    {
+      "ID": "66",
+      "detail_info": "{\"MobileID\": 66, \"Password\": \"12345\", \"MobileTerminalID\": \"09110057\", \"MobileTerminalName\": \"EFSR0057\"}"
+    },
+    {
+      "ID": "67",
+      "detail_info": "{\"MobileID\": 67, \"Password\": \"12345\", \"MobileTerminalID\": \"09110058\", \"MobileTerminalName\": \"EFSR0058\"}"
+    },
+    {
+      "ID": "68",
+      "detail_info": "{\"MobileID\": 68, \"Password\": \"12345\", \"MobileTerminalID\": \"09110059\", \"MobileTerminalName\": \"EFSR0059\"}"
+    },
+    {
+      "ID": "69",
+      "detail_info": "{\"MobileID\": 69, \"Password\": \"12345\", \"MobileTerminalID\": \"09110060\", \"MobileTerminalName\": \"EFSR0060\"}"
+    }
+  ]
+}

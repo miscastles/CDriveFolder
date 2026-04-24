@@ -1,0 +1,19 @@
+Date/Time: 2026-04-08 19:21:48
+Method: GET
+StatementType: Search
+MaintenanceType: Get Total
+SearchBy: ERM Temp Detail Total Amt Count
+SearchValue: 0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&p_StatementType=Search&p_SearchBy=ERM Temp Detail Total Amt Count&p_SearchValue=0&action=ViewTotal
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "230443747.94",
+  "data": [
+    {
+      "TerminalCount": "230443747.94"
+    }
+  ]
+}

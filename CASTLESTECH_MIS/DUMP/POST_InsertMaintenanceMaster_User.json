@@ -1,0 +1,20 @@
+Date/Time: 2026-04-14 9:10:24
+Method: POST
+StatementType: Insert
+MaintenanceType: User
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"User","p_SQL":" ('DIANNE',  'N829GB6rAeyQFnhrmhFXZg==',  '8A87F357A187CE4A62B020030E6309A6',  'DIANNE CECILLE CORPUZ',  'ADMIN',  '1766',  '0',  '2',  'LOGOUT') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=InsertMaintenanceMaster
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "User",
+      "LastInsertID": "313"
+    }
+  ]
+}

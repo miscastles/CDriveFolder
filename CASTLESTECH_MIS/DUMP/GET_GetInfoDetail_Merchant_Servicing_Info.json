@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:00
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Merchant Servicing Info
+SearchValue: 50|119
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Merchant Servicing Info&p_SearchValue=50|119&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"MID\": \"000006080016398\", \"TID\": \"60508866\", \"FEID\": 567, \"IRNo\": \"BPII-250918-000104\", \"Email\": \"citas_ops@castech.asia\", \"FSRNo\": 0, \"SIMID\": 30, \"SIMSN\": \"89320284390424902050\", \"AppCRC\": \"21F06AD24\", \"FEName\": \"REYREN DE GUZMAN\", \"IRIDNo\": 119, \"Reason\": \"-\", \"Region\": \"PROVINCIAL\", \"Source\": \"[NOT SPECIFIED]\", \"Address\": \"NUSTAR RESPORT KAWIT ISLAND MABALING SOUTH ROAD PROERTIES 600 CEBU CITY CAPITAL CEBU CEBU CITY 6000 PHILIPPINES\", \"FSRDate\": \"-\", \"FSRTime\": \"-\", \"JobType\": 1, \"Remarks\": \"-\", \"TimeEnd\": \"-\", \"Category\": \"[NOT SPECIFIED]\", \"ClientID\": 21, \"IRNo_fsr\": \"-\", \"MobileID\": 0, \"Position\": \"-\", \"Province\": \"CEBU CITY\", \"ReasonID\": 0, \"RegionID\": 213, \"SourceID\": 0, \"RequestNo\": \"SR250926-000050\", \"ServiceNo\": 50, \"TimeStart\": \"-\", \"ActionMade\": \"-\", \"AppVersion\": \"1.0 ANDROID\", \"CategoryID\": 0, \"ClientName\": \"BPI\", \"Dependency\": \"-\", \"DispatchBy\": \"REYREN DE GUZMAN\", \"DispatchID\": 567, \"Dispatcher\": \"REYREN DE GUZMAN\", \"MerchantID\": 799, \"ModifiedBy\": \"JOMARI YVES MOSTAZA\", \"RegionType\": 5, \"SIMCarrier\": \"TNS SIM\", \"TerminalID\": 103, \"TerminalSN\": \"181251702851\", \"isBillable\": 1, \"BillingType\": \"[NOT SPECIFIED]\", \"ClientEmail\": \"miscastles@gmail.com\", \"CreatedDate\": \"2025-09-24\", \"ProcessedBy\": \"JOHN WALNER L RUIZ\", \"ReferenceNo\": \"BPII-250918-000104\", \"RequestDate\": \"2025-09-24\", \"SubCategory\": \"[NOT SPECIFIED]\", \"TimeArrived\": \"-\", \"CustomerName\": \"ROBERT T. SALAS\", \"DispatchDate\": \"-\", \"MerchantName\": \"MOVIEWORLD - NUSTAR\", \"ReplaceSIMID\": 0, \"ReplaceSIMSN\": \"-\", \"ScheduleDate\": \"2025-09-24\", \"StatusReason\": \"-\", \"TerminalType\": \"ANDROID\", \"isDiagnostic\": 0, \"BillingTypeID\": \"0\", \"CustomerEmail\": \"-\", \"MobileVersion\": \"-\", \"ServiceStatus\": 9, \"SubCategoryID\": 0, \"TerminalModel\": \"S1F2-A\", \"ServiceReqDate\": \"2025-12-31\", \"DispatcherEmail\": \"citas_ops@castech.asia\", \"CustomerPosition\": \"-\", \"MobileTerminalID\": \"-\", \"CustomerContactNo\": \"9171604961\", \"ReplaceSIMCarrier\": \"-\", \"ReplaceTerminalID\": 0, \"ReplaceTerminalSN\": \"-\", \"ServiceCreatedDate\": \"2025-12-31\", \"ServiceCreatedTime\": \"09:25:18\", \"ReplaceTerminalType\": \"-\", \"ReplaceTerminalModel\": \"-\", \"MerchantRepresentative\": \"-\", \"JobTypeStatusDescription\": \"PENDING\", \"ServiceStatusDescription\": \"HOLD SERVICE\", \"ServiceJobTypeDescription\": \"INSTALLATION\", \"MerchantRepresentativeEmail\": \"-\", \"MerchantRepresentativePosition\": \"-\"}"
+    }
+  ]
+}

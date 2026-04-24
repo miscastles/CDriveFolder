@@ -1,0 +1,15 @@
+Date/Time: 2026-04-23 16:20:13
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Terminal Detail
+SearchValue: 56502|0|181254068707|ANDROID|S1F2-A|CASTLES|2025-11-17|2025-11-28|3|19|3|10526028|PO-0107|CT202601-003R|ONHAND|METROBANK|21|7|INSTALLED|PRODUCTION|[NOT SPECIFIED]|CITAS|0|18|1|21|1980-09-11|6266|2026-04-23 16:20:12
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Terminal Detail","p_SearchValue":"56502|0|181254068707|ANDROID|S1F2-A|CASTLES|2025-11-17|2025-11-28|3|19|3|10526028|PO-0107|CT202601-003R|ONHAND|METROBANK|21|7|INSTALLED|PRODUCTION|[NOT SPECIFIED]|CITAS|0|18|1|21|1980-09-11|6266|2026-04-23 16:20:12"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Terminal Detail Table"
+}

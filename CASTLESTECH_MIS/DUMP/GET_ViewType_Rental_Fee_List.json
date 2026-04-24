@@ -1,0 +1,64 @@
+Date/Time: 2026-04-23 18:37:50
+Method: GET
+StatementType: View
+MaintenanceType: Type
+SearchBy: Rental Fee List
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Rental Fee List&p_SearchValue=&action=ViewType
+==============================
+{
+  "resp_code": "200",
+  "message": "Rental Fee List list",
+  "recordcount": "6",
+  "data": [
+    {
+      "TypeID": "2",
+      "Code": "-",
+      "Description": "DIAL-UP",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "1500.00"
+    },
+    {
+      "TypeID": "6",
+      "Code": "-",
+      "Description": "GPRS WIRELESS/ANDROID",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "2000.00"
+    },
+    {
+      "TypeID": "9",
+      "Code": "-",
+      "Description": "GPRS WIRELESS/ANDROID)",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "0.00"
+    },
+    {
+      "TypeID": "1",
+      "Code": "-",
+      "Description": "GPRS WIRELESS/V3",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "2000.00"
+    },
+    {
+      "TypeID": "7",
+      "Code": "-",
+      "Description": "MERCHANT SET-UP FEE(MPGS)",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "10000.25"
+    },
+    {
+      "TypeID": "8",
+      "Code": "-",
+      "Description": "WIRED DIALUP/LAN",
+      "Remarks": "-",
+      "QueryString": "-",
+      "TypeValue": "1300.50"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+Date/Time: 2026-04-23 18:37:19
+Method: GET
+StatementType: Search
+MaintenanceType: User
+SearchBy: UserName
+SearchValue: ADMIN
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=UserName&p_SearchValue=ADMIN&action=ViewUser
+==============================
+{
+  "resp_code": "200",
+  "message": "List of User",
+  "recordcount": "1",
+  "data": [
+    {
+      "UserID": "11",
+      "ParticularID": "1",
+      "UserName": "ADMIN",
+      "FullName": "STEPHEN I. DUMILI",
+      "Password": "hCz8ila4V8wyr3WB7hdfoA==",
+      "MD5Password": "73ACD9A5972130B75066C82595A1FAE3",
+      "UserType": "ADMIN",
+      "isActive": "1",
+      "isAppVersion": "0",
+      "MobileID": "29",
+      "MobileTerminalID": "09110020",
+      "MobileTerminalName": "EFSR0020"
+    }
+  ]
+}

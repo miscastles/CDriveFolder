@@ -1,0 +1,19 @@
+Date/Time: 2026-04-22 17:00:46
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Service Type Info
+SearchValue: INSTALLATION
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Service Type Info&p_SearchValue=INSTALLATION&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "12|FOR INSTALLATION|5555|1|INSTALLED|1|SVC REQ INSTALLATION|INSTALLATION"
+    }
+  ]
+}

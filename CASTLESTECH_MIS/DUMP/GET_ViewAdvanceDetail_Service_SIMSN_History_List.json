@@ -1,0 +1,20 @@
+Date/Time: 2026-04-08 14:09:03
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Service SIMSN History List
+SearchValue: 581
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Service SIMSN History List&p_SearchValue=581&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Service SIMSN History List",
+  "recordcount": "1",
+  "data": [
+    {
+      "ServiceNo": "830",
+      "detail_info": "{\"MID\": \"000001000010094\", \"TID\": \"30015556\", \"IRNo\": \"DR181119-106263\", \"FSRNo\": 830, \"SIMSN\": \"89320260541209795080\", \"FSRDate\": \"2018-11-20\", \"FSRTime\": \"09:00:00\", \"ServiceNo\": 830, \"ActionMade\": \"SUCCESS\", \"TerminalSN\": \"117200605500\", \"MerchantName\": \"SUY SING BEEHIVE\", \"ReplaceSIMSN\": \"-\", \"ServiceReqDate\": \"2024-01-09\", \"ReplaceTerminalSN\": \"-\", \"ReqInstallationDate\": \"2018-11-20\", \"JobTypeStatusDescription\": \"COMPLETED\", \"ServiceJobTypeDescription\": \"INSTALLATION\"}"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Date/Time: 2026-04-22 16:56:31
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Get Info By Field
+SearchValue: tblirdetail|rawdata_info|IRIDNo|50115
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=Search&p_SearchBy=Get Info By Field&p_SearchValue=tblirdetail|rawdata_info|IRIDNo|50115&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"outValue\": \"{\\\"Values\\\": {\\\"City\\\": \\\"PASIG\\\", \\\"Vendor\\\": \\\"CITAS\\\", \\\"Address\\\": \\\"TEST DIANNE 1234\\\", \\\"POS Type\\\": \\\"GPRS WIRELESS/ANDROID\\\", \\\"POS Setup\\\": \\\"REGULAR SETUP\\\", \\\"Requestor\\\": \\\"JDAVID\\\", \\\"Alipay MID\\\": \\\"-\\\", \\\"Alipay TID\\\": \\\"-\\\", \\\"Request ID\\\": \\\"DR11111-111111\\\", \\\"Wechat MID\\\": \\\"-\\\", \\\"Wechat TID\\\": \\\"-\\\", \\\"Bancnet MID\\\": \\\"1000029692\\\", \\\"Bancnet TID\\\": \\\"50012219\\\", \\\"DCC (Yes/No)\\\": \\\"YES\\\", \\\"QR-P2M (MID)\\\": \\\"-\\\", \\\"QR-P2M (TID)\\\": \\\"-\\\", \\\"QR-UPI (MID)\\\": \\\"-\\\", \\\"QR-UPI (TID)\\\": \\\"-\\\", \\\"Request Date\\\": \\\"2026-03-25\\\", \\\"Request Type\\\": \\\"NEW INSTALLATION\\\", \\\"QR-Grab (MID)\\\": \\\"-\\\", \\\"QR-Grab (TID)\\\": \\\"-\\\", \\\"Contact Number\\\": \\\"9457693863\\\", \\\"Contact Person\\\": \\\"NESRIEN KAMBAL PANTARAN\\\", \\\"ECR Cable Type\\\": \\\"NO\\\", \\\"Merchant Group\\\": \\\"-\\\", \\\"QR-Gcash (TID)\\\": \\\"-\\\", \\\"QR-Gcash (mid)\\\": \\\"-\\\", \\\"Preauth (Yes/No)\\\": \\\"NO\\\", \\\"Merchant ID (MID)\\\": \\\"000001000029692\\\", \\\"Terminal ID (TID)\\\": \\\"50000001\\\", \\\"POS Connection Type\\\": \\\"WIFI AND SIM BASED\\\", \\\"Tip Adjust (Yes/No)\\\": \\\"NO\\\", \\\"Installment (Yes/No)\\\": \\\"NO\\\", \\\"Offline Sale (Yes/No)\\\": \\\"NO\\\", \\\"Multi-merchant 1 - MID\\\": \\\"-\\\", \\\"Multi-merchant 1 - TID\\\": \\\"-\\\", \\\"Multi-merchant 2 - MID\\\": \\\"-\\\", \\\"Multi-merchant 2 - TID\\\": \\\"-\\\", \\\"Multi-merchant 3 - MID\\\": \\\"-\\\", \\\"Multi-merchant 3 - TID\\\": \\\"-\\\", \\\"Multi-merchant 4 - MID\\\": \\\"-\\\", \\\"Multi-merchant 4 - TID\\\": \\\"-\\\", \\\"Multi-merchant 5 - MID\\\": \\\"-\\\", \\\"Multi-merchant 5 - TID\\\": \\\"-\\\", \\\"Request Prioritization\\\": \\\"REGULAR\\\", \\\"Multi-merchant 1 - Name\\\": \\\"-\\\", \\\"Multi-merchant 2 - Name\\\": \\\"-\\\", \\\"Multi-merchant 3 - Name\\\": \\\"-\\\", \\\"Multi-merchant 4 - Name\\\": \\\"-\\\", \\\"Multi-merchant 5 - Name\\\": \\\"-\\\", \\\"ECR Integration (Yes/No)\\\": \\\"NO\\\", \\\"RM Instruction / Remarks\\\": \\\"REQ:IRENEO O CORTEZ JR\\\", \\\"Target Installation date\\\": \\\"2026-03-30\\\", \\\"Merchant Location/DBA Name\\\": \\\"TEST DIANNE\\\", \\\"Area 2 (Region/Zone/Area code)\\\": \\\"8000\\\", \\\"Manual Key Entry (MKE) (Yes/No)\\\": \\\"NO\\\", \\\"Add-on Device  (To be specified)\\\": \\\"NO\\\", \\\"Area 1 (Metro Manila / Provincial)\\\": \\\"METRO MANILA\\\", \\\"Tip Adjust Limit (To be specified)\\\": \\\"NO\\\", \\\"Offline Sale Limit (To be specified)\\\": \\\"NO\\\", \\\"Pullout date  (applicable only to exhibit POS Request type)\\\": \\\"-\\\"}}\", \"FieldName\": \"rawdata_info\", \"TableName\": \"tblirdetail\", \"FieldSearchKey\": \"IRIDNo\", \"FieldSearchValue\": \"50115\"}"
+    }
+  ]
+}

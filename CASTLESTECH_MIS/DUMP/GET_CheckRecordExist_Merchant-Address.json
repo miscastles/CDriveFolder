@@ -1,0 +1,19 @@
+Date/Time: 2026-04-12 19:50:48
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: Merchant-Address
+SearchValue: MARK FOOD CORPORATION|LOWER GRD FLR SM MEGAMALL B EDSA|METRO MANILA|MANDALUYONG CITY
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=Merchant-Address&p_SearchValue=MARK FOOD CORPORATION|LOWER GRD FLR SM MEGAMALL B EDSA|METRO MANILA|MANDALUYONG CITY&action=CheckRecordExist
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "Count": "1"
+    }
+  ]
+}

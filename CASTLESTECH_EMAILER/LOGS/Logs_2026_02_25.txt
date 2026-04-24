@@ -1,0 +1,68 @@
+﻿[INFO] Logs backed up to C:\CASTLESTECH_EMAILER\LOGS\Logs_2026_02_25.txt and cleared successfully. ─ 02-25-2026 10:55:00
+
+[INFO] Email Checked ─ 02-25-2026 10:56:00
+
+[INFO] Bounce Checked ─ 02-25-2026 10:56:00
+
+[INFO] Bounce Checked ─ 02-25-2026 10:57:00
+
+[INFO] Bounce Checked ─ 02-25-2026 10:58:00
+
+[INFO] Email Checked ─ 02-25-2026 10:59:00
+
+[INFO] Bounce Checked ─ 02-25-2026 10:59:00
+
+[INFO] Application Started ─ 02-25-2026 11:18:20
+
+[INFO] Initial Sending Checked ─ 02-25-2026 11:18:20
+
+[INFO] Application Start Schedule: 11:20 AM ─ 02-25-2026 11:18:20
+
+[INFO] Application Stop Schedule: 11:19 AM ─ 02-25-2026 11:18:20
+
+[INFO] Sending emails Schedule: 3m ─ 02-25-2026 11:18:20
+
+[INFO] Bounce emails checking every: 1m ─ 02-25-2026 11:18:20
+
+[INFO] Clear Logs schedule started  ─ 02-25-2026 11:18:20
+
+[INFO] Clear Logs schedule: 11:21 AM ─ 02-25-2026 11:18:20
+
+[INFO] Failed email scheduler started. ─ 02-25-2026 11:18:20
+
+[INFO] Failed email report schedule: 11:25 AM ─ 02-25-2026 11:18:20
+
+[INFO] Daily schedule reset ─ 02-25-2026 11:18:20
+
+[INFO] Application Stopped ─ 02-25-2026 11:19:00
+
+[INFO] Clear Logs Schedule stopped ─ 02-25-2026 11:19:01
+
+[INFO] Failed email scheduler stopped. ─ 02-25-2026 11:19:01
+
+[INFO] Auto-stopped at scheduled time ─ 02-25-2026 11:19:01
+
+[INFO] Application Started ─ 02-25-2026 11:20:00
+
+[INFO] Initial Sending Checked ─ 02-25-2026 11:20:00
+
+[INFO] Application Start Schedule: 11:20 AM ─ 02-25-2026 11:20:00
+
+[INFO] Application Stop Schedule: 11:19 AM ─ 02-25-2026 11:20:00
+
+[INFO] Sending emails Schedule: 3m ─ 02-25-2026 11:20:00
+
+[INFO] Bounce emails checking every: 1m ─ 02-25-2026 11:20:01
+
+[INFO] Clear Logs schedule started  ─ 02-25-2026 11:20:01
+
+[INFO] Clear Logs schedule: 11:21 AM ─ 02-25-2026 11:20:01
+
+[INFO] Failed email scheduler started. ─ 02-25-2026 11:20:01
+
+[INFO] Failed email report schedule: 11:25 AM ─ 02-25-2026 11:20:01
+
+[INFO] Auto-started at scheduled time ─ 02-25-2026 11:20:01
+
+[INFO] Start Clearing Logs ─ 02-25-2026 11:21:00
+

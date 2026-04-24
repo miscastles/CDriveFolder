@@ -1,0 +1,111 @@
+{
+  "resp_code": "200",
+  "message": "Location",
+  "recordcount": "26",
+  "data": [
+    {
+      "ID": "1",
+      "Description": "STOCK ROOM"
+    },
+    {
+      "ID": "2",
+      "Description": "CITAS F.E"
+    },
+    {
+      "ID": "3",
+      "Description": "SQA"
+    },
+    {
+      "ID": "4",
+      "Description": "DAVAO"
+    },
+    {
+      "ID": "5",
+      "Description": "CEBU"
+    },
+    {
+      "ID": "6",
+      "Description": "ILOILO"
+    },
+    {
+      "ID": "7",
+      "Description": "DEV"
+    },
+    {
+      "ID": "8",
+      "Description": "ECS"
+    },
+    {
+      "ID": "9",
+      "Description": "NCR MT"
+    },
+    {
+      "ID": "10",
+      "Description": "THIRD PARTY"
+    },
+    {
+      "ID": "11",
+      "Description": "R-BANK"
+    },
+    {
+      "ID": "12",
+      "Description": "WEEPAY"
+    },
+    {
+      "ID": "13",
+      "Description": "SECURITY BANK"
+    },
+    {
+      "ID": "14",
+      "Description": "BDO"
+    },
+    {
+      "ID": "15",
+      "Description": "PREPARATOR"
+    },
+    {
+      "ID": "16",
+      "Description": "OTHERS"
+    },
+    {
+      "ID": "17",
+      "Description": "GPAP"
+    },
+    {
+      "ID": "18",
+      "Description": "PRODUCTION"
+    },
+    {
+      "ID": "19",
+      "Description": "METROBANK"
+    },
+    {
+      "ID": "20",
+      "Description": "NORTH LUZON MT"
+    },
+    {
+      "ID": "21",
+      "Description": "LEYTE"
+    },
+    {
+      "ID": "22",
+      "Description": "SOUTH LUZON MT"
+    },
+    {
+      "ID": "23",
+      "Description": "VISAYAS MT"
+    },
+    {
+      "ID": "24",
+      "Description": "MINDANAO MT"
+    },
+    {
+      "ID": "25",
+      "Description": "CDO"
+    },
+    {
+      "ID": "26",
+      "Description": "BPI"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+Date/Time: 2026-04-22 17:00:42
+Method: GET
+StatementType: View
+MaintenanceType: Type
+SearchBy: Type
+SearchValue: 12
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Type&p_SearchValue=12&action=ViewType
+==============================
+{
+  "resp_code": "200",
+  "message": "Type list",
+  "recordcount": "17",
+  "data": [
+    {
+      "TypeID": "58",
+      "Code": "-",
+      "Description": "AUTO SETTLE EVERY 1ST TRANSACTION",
+      "Remarks": "AUTO SETTLE EVERY 1ST TRANSACTION",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "59",
+      "Code": "-",
+      "Description": "AUTO SHUTDOWN / HUNG",
+      "Remarks": "AUTO SHUTDOWN / HUNG",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "60",
+      "Code": "-",
+      "Description": "BLANK SCREEN / NO DISPLAY",
+      "Remarks": "BLANK SCREEN / NO DISPLAY",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "61",
+      "Code": "-",
+      "Description": "COMS ERROR / FAILED / TIMEOUT / MTI (GRPS)",
+      "Remarks": "COMS ERROR / FAILED / TIMEOUT / MTI (GRPS)",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "62",
+      "Code": "-",
+      "Description": "CORRUPTED APP",
+      "Remarks": "CORRUPTED APP",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "133",
+      "Code": "-",
+      "Description": "DEBIT / BANCNET ISSUE\r\n",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "109",
+      "Code": "-",
+      "Description": "NO POWER",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "118",
+      "Code": "-",
+      "Description": "OTHERS",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "117",
+      "Code": "-",
+      "Description": "POS CASH NOW NOT WORKING DUE TO ITS DEFECTIVE BATTERY. ",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "110",
+      "Code": "-",
+      "Description": "POS PARTS / ACCESSORIES ISSUE",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "111",
+      "Code": "-",
+      "Description": "POS SWAP",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "112",
+      "Code": "-",
+      "Description": "PRINTER",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "134",
+      "Code": "-",
+      "Description": "PULLOUT",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "113",
+      "Code": "-",
+      "Description": "SETTLEMENT PROBLEM",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "114",
+      "Code": "-",
+      "Description": "TAMPERED",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "115",
+      "Code": "-",
+      "Description": "TECHNICAL ASSISTANCE",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "116",
+      "Code": "-",
+      "Description": "WRONG DATE / CMOS BATTERY",
+      "Remarks": "0",
+      "QueryString": null,
+      "TypeValue": "0"
+    }
+  ]
+}

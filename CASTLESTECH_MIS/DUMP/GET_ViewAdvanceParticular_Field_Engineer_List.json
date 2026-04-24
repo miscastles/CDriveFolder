@@ -1,0 +1,704 @@
+Date/Time: 2026-04-07 18:43:33
+Method: GET
+StatementType: View
+MaintenanceType: Particular
+SearchBy: Field Engineer List
+SearchValue: 3|0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&p_StatementType=View&p_SearchBy=Field Engineer List&p_SearchValue=3|0&action=ViewAdvanceParticular
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Particular",
+  "recordcount": "172",
+  "data": [
+    {
+      "ParticularID": "660",
+      "Name": "AARON C. ALLFINDA"
+    },
+    {
+      "ParticularID": "2548",
+      "Name": "AARON PAUL GONZALES"
+    },
+    {
+      "ParticularID": "589",
+      "Name": "ADRIAN PAUL ALBIS"
+    },
+    {
+      "ParticularID": "671",
+      "Name": "AIMEE GRACE ALONZO"
+    },
+    {
+      "ParticularID": "634",
+      "Name": "AL DIZON/MT"
+    },
+    {
+      "ParticularID": "651",
+      "Name": "AL ZEDRICK A LAMATAO"
+    },
+    {
+      "ParticularID": "564",
+      "Name": "ALBERT YAP-DIANGCO"
+    },
+    {
+      "ParticularID": "608",
+      "Name": "ALDRIN BALTAZAR/MT"
+    },
+    {
+      "ParticularID": "622",
+      "Name": "ALJOHN CARBONELL/MT"
+    },
+    {
+      "ParticularID": "584",
+      "Name": "ALLAN KENNETH MATIRA"
+    },
+    {
+      "ParticularID": "558",
+      "Name": "ANDY MAINIT"
+    },
+    {
+      "ParticularID": "546",
+      "Name": "APOLINARIO SAMALCA JR."
+    },
+    {
+      "ParticularID": "535",
+      "Name": "APRIPUBA PACAPAT"
+    },
+    {
+      "ParticularID": "642",
+      "Name": "ARGIE C. GATDULA"
+    },
+    {
+      "ParticularID": "668",
+      "Name": "ASUNCION BERCO"
+    },
+    {
+      "ParticularID": "581",
+      "Name": "AZRAEL DIOMARC M. TABING"
+    },
+    {
+      "ParticularID": "561",
+      "Name": "BENJIE QUIRANTE"
+    },
+    {
+      "ParticularID": "637",
+      "Name": "BERNIE BAQUILID/MT"
+    },
+    {
+      "ParticularID": "569",
+      "Name": "BRYAN CABIGAYAN"
+    },
+    {
+      "ParticularID": "3017",
+      "Name": "CARLOS DOMINIC L. CRUZ"
+    },
+    {
+      "ParticularID": "2549",
+      "Name": "CHARLES DANIEL FABUL"
+    },
+    {
+      "ParticularID": "611",
+      "Name": "CHESTER DOMINIC ALMANON/MT"
+    },
+    {
+      "ParticularID": "612",
+      "Name": "CHRISTIAN RONNETH COLLO/MT"
+    },
+    {
+      "ParticularID": "647",
+      "Name": "DALE JANSEN BAUTISTA"
+    },
+    {
+      "ParticularID": "626",
+      "Name": "DANIEL TIAGA/MT"
+    },
+    {
+      "ParticularID": "2547",
+      "Name": "DARIEL BARONA"
+    },
+    {
+      "ParticularID": "607",
+      "Name": "DARWIN BLANCA/MT"
+    },
+    {
+      "ParticularID": "679",
+      "Name": "DEAN MARK P. MIRAVALLES"
+    },
+    {
+      "ParticularID": "599",
+      "Name": "DENNIS C MAGALLON"
+    },
+    {
+      "ParticularID": "2304",
+      "Name": "DIANNE CORPUZ"
+    },
+    {
+      "ParticularID": "1767",
+      "Name": "DIOSDADO B. ABTINA JR."
+    },
+    {
+      "ParticularID": "618",
+      "Name": "DOMINIC AZUPARDO/MT"
+    },
+    {
+      "ParticularID": "536",
+      "Name": "DONATO CRUZ JR."
+    },
+    {
+      "ParticularID": "537",
+      "Name": "DWIGHT JEOFFREY CORPUZ"
+    },
+    {
+      "ParticularID": "658",
+      "Name": "EDELINO SEPULVEDA"
+    },
+    {
+      "ParticularID": "2632",
+      "Name": "EDWIN L. AVIS"
+    },
+    {
+      "ParticularID": "669",
+      "Name": "ELLIJANE MARIANO "
+    },
+    {
+      "ParticularID": "648",
+      "Name": "ELLONAH JANE L NOGOY"
+    },
+    {
+      "ParticularID": "600",
+      "Name": "ERWIN P SALAS"
+    },
+    {
+      "ParticularID": "628",
+      "Name": "ESPORA JAMES/MT"
+    },
+    {
+      "ParticularID": "538",
+      "Name": "FRANCIS ESPINELI II"
+    },
+    {
+      "ParticularID": "621",
+      "Name": "FRITZ ONDEVILLA/MT"
+    },
+    {
+      "ParticularID": "2191",
+      "Name": "FROILAN SIAROT"
+    },
+    {
+      "ParticularID": "675",
+      "Name": "GAIL M CREDO"
+    },
+    {
+      "ParticularID": "539",
+      "Name": "GARRY BOODESA"
+    },
+    {
+      "ParticularID": "568",
+      "Name": "GERALD PAPAYA"
+    },
+    {
+      "ParticularID": "575",
+      "Name": "GLADY CITRA"
+    },
+    {
+      "ParticularID": "580",
+      "Name": "HEGENE MARX B. PINES"
+    },
+    {
+      "ParticularID": "560",
+      "Name": "HELJEN TICZON"
+    },
+    {
+      "ParticularID": "627",
+      "Name": "HERRERA VICTOR/MT"
+    },
+    {
+      "ParticularID": "1768",
+      "Name": "JACOB D. RODOLFO"
+    },
+    {
+      "ParticularID": "540",
+      "Name": "JAMES LLANO"
+    },
+    {
+      "ParticularID": "654",
+      "Name": "JANINE C. BEATO"
+    },
+    {
+      "ParticularID": "644",
+      "Name": "JARVIS AUSTRIA NIEVA/MT"
+    },
+    {
+      "ParticularID": "593",
+      "Name": "JAY L GUINARES"
+    },
+    {
+      "ParticularID": "609",
+      "Name": "JAYBEE TALADRO/MT"
+    },
+    {
+      "ParticularID": "649",
+      "Name": "JAYFER TABARANZA/MT"
+    },
+    {
+      "ParticularID": "573",
+      "Name": "JAYSON GUINITARAN"
+    },
+    {
+      "ParticularID": "559",
+      "Name": "JAYSON TEMPEROSA"
+    },
+    {
+      "ParticularID": "556",
+      "Name": "JECRENZ DE CASTRO"
+    },
+    {
+      "ParticularID": "2584",
+      "Name": "JEMSON VIRAY - OJT"
+    },
+    {
+      "ParticularID": "596",
+      "Name": "JENIE L. AMARO"
+    },
+    {
+      "ParticularID": "635",
+      "Name": "JERECHO STRIKER/MT"
+    },
+    {
+      "ParticularID": "641",
+      "Name": "JEREMY PAOLO REYES/MT"
+    },
+    {
+      "ParticularID": "665",
+      "Name": "JERICHO GUBATON"
+    },
+    {
+      "ParticularID": "590",
+      "Name": "JERVIN GABRIEL Z GAHOY"
+    },
+    {
+      "ParticularID": "566",
+      "Name": "JOEL DE GUZMAN"
+    },
+    {
+      "ParticularID": "676",
+      "Name": "JOEY F. BUNCAG"
+    },
+    {
+      "ParticularID": "602",
+      "Name": "JOHN BENEDICT A. MACARUBBO"
+    },
+    {
+      "ParticularID": "541",
+      "Name": "JOHN JEUGER BITAYO"
+    },
+    {
+      "ParticularID": "579",
+      "Name": "JOHN JOSEPH MINDOL"
+    },
+    {
+      "ParticularID": "645",
+      "Name": "JOHN LORD G.BRITON"
+    },
+    {
+      "ParticularID": "3",
+      "Name": "JOHN WALNER L RUIZ"
+    },
+    {
+      "ParticularID": "631",
+      "Name": "JOHN WALTER REGIS/MT"
+    },
+    {
+      "ParticularID": "2",
+      "Name": "JOMARI YVES MOSTAZA"
+    },
+    {
+      "ParticularID": "565",
+      "Name": "JONH ARNEL TUATIS"
+    },
+    {
+      "ParticularID": "571",
+      "Name": "JOSE LACHICA"
+    },
+    {
+      "ParticularID": "632",
+      "Name": "JOSELITO SIMEON/MT"
+    },
+    {
+      "ParticularID": "2583",
+      "Name": "JOSH DEUS - OJT"
+    },
+    {
+      "ParticularID": "646",
+      "Name": "JOVENCIO C. PUNZALAN JR"
+    },
+    {
+      "ParticularID": "585",
+      "Name": "JOY E. CRUZ"
+    },
+    {
+      "ParticularID": "629",
+      "Name": "JUAN GABRIEL IGNACIO/MT"
+    },
+    {
+      "ParticularID": "2631",
+      "Name": "JULIUS ALLAN"
+    },
+    {
+      "ParticularID": "639",
+      "Name": "JULIUS HOMECILLO/MT"
+    },
+    {
+      "ParticularID": "636",
+      "Name": "JULIUS TIU/MT"
+    },
+    {
+      "ParticularID": "661",
+      "Name": "JUNELLE P. CELENDRO"
+    },
+    {
+      "ParticularID": "2306",
+      "Name": "KATRINA REIGNE M. DELA CRUZ"
+    },
+    {
+      "ParticularID": "633",
+      "Name": "KAYVIN JOSHUA NOBLEZA/MT"
+    },
+    {
+      "ParticularID": "542",
+      "Name": "KELVIN JAY PALUYO"
+    },
+    {
+      "ParticularID": "677",
+      "Name": "KEMBERLY PALEC"
+    },
+    {
+      "ParticularID": "2761",
+      "Name": "KENNETH RORIGUEZ"
+    },
+    {
+      "ParticularID": "681",
+      "Name": "KRISHNA FAITH E. SAGUIL "
+    },
+    {
+      "ParticularID": "570",
+      "Name": "LARNAND HERNANDEZ"
+    },
+    {
+      "ParticularID": "562",
+      "Name": "LEA JEAN RODRIGUEZ-ONG"
+    },
+    {
+      "ParticularID": "597",
+      "Name": "LEEHOON"
+    },
+    {
+      "ParticularID": "638",
+      "Name": "LITO SAGUIDAN/MT"
+    },
+    {
+      "ParticularID": "543",
+      "Name": "LOUIE MARAMOT"
+    },
+    {
+      "ParticularID": "617",
+      "Name": "LUCKY OGAVAR/MT"
+    },
+    {
+      "ParticularID": "662",
+      "Name": "MA. ELIZA E. FLORES"
+    },
+    {
+      "ParticularID": "678",
+      "Name": "MARCO MACADAEG/MT"
+    },
+    {
+      "ParticularID": "613",
+      "Name": "MARJORIE DE VEGA/MT"
+    },
+    {
+      "ParticularID": "544",
+      "Name": "MARK ALVAREZ"
+    },
+    {
+      "ParticularID": "659",
+      "Name": "MARK ANTHONY M. ONG"
+    },
+    {
+      "ParticularID": "587",
+      "Name": "MARK BALINES"
+    },
+    {
+      "ParticularID": "616",
+      "Name": "MARK JOHN TENORIO/MT"
+    },
+    {
+      "ParticularID": "577",
+      "Name": "MARK KENNETH DEPOSITARIO"
+    },
+    {
+      "ParticularID": "610",
+      "Name": "MARK LINO CAJIGAS/MT"
+    },
+    {
+      "ParticularID": "557",
+      "Name": "MARLON CABLING"
+    },
+    {
+      "ParticularID": "673",
+      "Name": "MARVIN BULAN/MCC"
+    },
+    {
+      "ParticularID": "655",
+      "Name": "MARY ANN SAMPOTON"
+    },
+    {
+      "ParticularID": "653",
+      "Name": "MARY GRACE B.CAHINDE"
+    },
+    {
+      "ParticularID": "545",
+      "Name": "MAYNARD CAJIGAL"
+    },
+    {
+      "ParticularID": "682",
+      "Name": "MELY S. SANTIAGO"
+    },
+    {
+      "ParticularID": "623",
+      "Name": "MENARD PASCUA/MT"
+    },
+    {
+      "ParticularID": "625",
+      "Name": "MICHAEL MOROTA/MT"
+    },
+    {
+      "ParticularID": "588",
+      "Name": "MIKE ANGELO OMEGA"
+    },
+    {
+      "ParticularID": "594",
+      "Name": "MODERN TECH FE"
+    },
+    {
+      "ParticularID": "656",
+      "Name": "MYLENE F ALONZO"
+    },
+    {
+      "ParticularID": "598",
+      "Name": "NANCY"
+    },
+    {
+      "ParticularID": "592",
+      "Name": "NIKKA G GENERAL"
+    },
+    {
+      "ParticularID": "620",
+      "Name": "NOEL CEDRIC MACASINAG/MT"
+    },
+    {
+      "ParticularID": "652",
+      "Name": "PATRICK CHOON/REGION"
+    },
+    {
+      "ParticularID": "547",
+      "Name": "PEPITO SANTINO"
+    },
+    {
+      "ParticularID": "619",
+      "Name": "PERRY MILLANES/MT"
+    },
+    {
+      "ParticularID": "601",
+      "Name": "PHILIP SEUD S. KRANZEL"
+    },
+    {
+      "ParticularID": "1312",
+      "Name": "PRINCESS NICOLE ABILONG"
+    },
+    {
+      "ParticularID": "3016",
+      "Name": "RAIDEN K. FERNANDO"
+    },
+    {
+      "ParticularID": "1347",
+      "Name": "RANCE EMIEL DIANGSON DIAZ"
+    },
+    {
+      "ParticularID": "548",
+      "Name": "RAUL LORPO"
+    },
+    {
+      "ParticularID": "586",
+      "Name": "RAYMOND LAO"
+    },
+    {
+      "ParticularID": "549",
+      "Name": "REDEN AVELLANO"
+    },
+    {
+      "ParticularID": "605",
+      "Name": "REDENTOR ALCAZAR/MT"
+    },
+    {
+      "ParticularID": "650",
+      "Name": "REGGIE D. CALDITO"
+    },
+    {
+      "ParticularID": "591",
+      "Name": "REINER B. OLIVAREZ"
+    },
+    {
+      "ParticularID": "624",
+      "Name": "REMUEL TUNGALA/MT"
+    },
+    {
+      "ParticularID": "550",
+      "Name": "RENAN PATRICKO ABABA"
+    },
+    {
+      "ParticularID": "551",
+      "Name": "RENAN XORPO"
+    },
+    {
+      "ParticularID": "606",
+      "Name": "RENANTE DADOR/MT"
+    },
+    {
+      "ParticularID": "578",
+      "Name": "RENE ESTIMADA ALCOMENDRAS"
+    },
+    {
+      "ParticularID": "567",
+      "Name": "REYREN DE GUZMAN"
+    },
+    {
+      "ParticularID": "667",
+      "Name": "RHENCEE GAIL CAGUIMBAL"
+    },
+    {
+      "ParticularID": "614",
+      "Name": "ROBERTO BALONZO/MT"
+    },
+    {
+      "ParticularID": "603",
+      "Name": "ROBIN ROYCE D. GANA"
+    },
+    {
+      "ParticularID": "582",
+      "Name": "ROCKY JOHN M BANTOLO"
+    },
+    {
+      "ParticularID": "680",
+      "Name": "ROLLIE IMPERIAL"
+    },
+    {
+      "ParticularID": "1766",
+      "Name": "ROMAN DEL PRADO"
+    },
+    {
+      "ParticularID": "574",
+      "Name": "ROMEO LUMABI JR."
+    },
+    {
+      "ParticularID": "666",
+      "Name": "RON JACOB BARELA"
+    },
+    {
+      "ParticularID": "643",
+      "Name": "RONALD ESTEBAN REMIGIO/MT"
+    },
+    {
+      "ParticularID": "1311",
+      "Name": "RONEL MARIN DACAL"
+    },
+    {
+      "ParticularID": "552",
+      "Name": "RONICO VILLAMEA"
+    },
+    {
+      "ParticularID": "2046",
+      "Name": "ROOHL CECILIO TACULAO JR"
+    },
+    {
+      "ParticularID": "572",
+      "Name": "ROSALIE TAMAYO"
+    },
+    {
+      "ParticularID": "583",
+      "Name": "ROY JOHN CARLOS CRUZ"
+    },
+    {
+      "ParticularID": "553",
+      "Name": "RYAN JAY ESTEFANI"
+    },
+    {
+      "ParticularID": "554",
+      "Name": "SANTINO PEPITO"
+    },
+    {
+      "ParticularID": "576",
+      "Name": "SG ADMIN"
+    },
+    {
+      "ParticularID": "1769",
+      "Name": "SHEILLA MAE HUAB"
+    },
+    {
+      "ParticularID": "663",
+      "Name": "SIMON O RUIZ"
+    },
+    {
+      "ParticularID": "1",
+      "Name": "STEPHEN I. DUMILI"
+    },
+    {
+      "ParticularID": "555",
+      "Name": "STEPHEN LOUIE MARAMAG"
+    },
+    {
+      "ParticularID": "657",
+      "Name": "SUARNI I DE LOS SANTOS"
+    },
+    {
+      "ParticularID": "595",
+      "Name": "THIRD PARTY FE"
+    },
+    {
+      "ParticularID": "604",
+      "Name": "VAN LESTHER SARTE/MT"
+    },
+    {
+      "ParticularID": "674",
+      "Name": "VINCENT GALLARDO/MCC"
+    },
+    {
+      "ParticularID": "563",
+      "Name": "VINCENT JAIRO MONCADA"
+    },
+    {
+      "ParticularID": "615",
+      "Name": "VON CHRISTIAN REBELLON/MT"
+    },
+    {
+      "ParticularID": "664",
+      "Name": "WALDO ALLISON B. RIVERA"
+    },
+    {
+      "ParticularID": "630",
+      "Name": "WILFREDO PANES/MT"
+    },
+    {
+      "ParticularID": "640",
+      "Name": "WILMAR AHON/MT"
+    },
+    {
+      "ParticularID": "672",
+      "Name": "YESHA FRANCEI BEO"
+    },
+    {
+      "ParticularID": "670",
+      "Name": "Z-GENERAL DISPATCHER"
+    }
+  ]
+}

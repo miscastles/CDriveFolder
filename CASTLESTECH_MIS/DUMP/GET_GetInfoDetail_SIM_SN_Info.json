@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:03
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: SIM SN Info
+SearchValue: 30
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=SIM SN Info&p_SearchValue=30&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "30|7|INSTALLED|89320284390424902050|TNS SIM|2025-06-07|2025-06-07|PRODUCTION|[NOT SPECIFIED]|ONHAND|704|740|2025-06-07|2025-06-07|1980-09-11|0|0|7|INSTALLED|21|BPI|2025-12-18 12:02:57|JAY L GUINARES|18|PRODUCTION"
+    }
+  ]
+}

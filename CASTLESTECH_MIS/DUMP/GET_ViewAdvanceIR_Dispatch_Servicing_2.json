@@ -1,0 +1,48 @@
+Date/Time: 2026-04-23 17:54:42
+Method: GET
+StatementType: View
+MaintenanceType: IR
+SearchBy: Dispatch Servicing 2
+SearchValue: 0|0|COMPLETED|0|BPII-250918-000019|0|100
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Dispatch Servicing 2&p_SearchValue=0|0|COMPLETED|0|BPII-250918-000019|0|100&action=ViewAdvanceIR
+==============================
+{
+  "resp_code": "200",
+  "message": "List of IR",
+  "recordcount": "1",
+  "data": [
+    {
+      "ServiceNo": "3545",
+      "RequestNo": "SR260423-003545",
+      "IRIDNo": "35",
+      "IRNo": "BPII-250918-000019",
+      "ServiceDate": "09-24-2025",
+      "ServiceReqDate": "12-31-2025",
+      "IRDate": "09-24-2025",
+      "InstallationDate": "12-31-2025",
+      "FSRDate": "-",
+      "FEID": "546",
+      "FEName": "APOLINARIO SAMALCA JR.",
+      "ClientID": "21",
+      "ClientName": "BPI",
+      "MerchantID": "714",
+      "MerchantName": "MOVIEWORLD-DUMAGUETE",
+      "TID": "60508770",
+      "MID": "000006080002553",
+      "JobType": "1",
+      "JobTypeDescription": "SVC REQ INSTALLATION",
+      "ServiceJobTypeDescription": "INSTALLATION",
+      "ActionMade": "-",
+      "ReferenceNo": "BPII-250918-000019",
+      "ServiceStatus": "9",
+      "ServiceStatusDescription": "HOLD SERVICE",
+      "JobTypeStatusDescription": "PENDING",
+      "FSRNo": "0",
+      "TerminalSN": "-",
+      "SIMSerialNo": "-",
+      "ReplaceTerminalSN": "-",
+      "ReplaceSIMSN": "-"
+    }
+  ]
+}

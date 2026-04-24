@@ -1,0 +1,6 @@
+﻿[INFO] Logs backed up to C:\CASTLESTECH_EMAILER\LOGS\Logs_20260126_093200.txt and cleared successfully. ─ 01-26-2026 09:32:00
+
+[INFO] Clear Logs Schedule: 09:35:00 ─ 01-26-2026 09:33:33
+
+[INFO] Start Clearing Logs ─ 01-26-2026 09:35:00
+

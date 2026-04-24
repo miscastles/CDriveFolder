@@ -1,0 +1,15 @@
+Date/Time: 2026-04-02 12:14:01
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Type Info
+SearchValue: 102|BANK-MERCHANT DEPENDENCY|0|0|0|0
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Type Info","p_SearchValue":"102|BANK-MERCHANT DEPENDENCY|0|0|0|0"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=tbg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Type Info Table"
+}

@@ -1,0 +1,19 @@
+Date/Time: 2026-04-12 20:11:36
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: GetID Info
+SearchValue: Particular|18  BAR AND RESTAURANT
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=Search&p_SearchBy=GetID Info&p_SearchValue=Particular|18  BAR AND RESTAURANT&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "{\"ID\": 0}"
+    }
+  ]
+}

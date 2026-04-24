@@ -1,0 +1,15 @@
+Date/Time: 2026-04-15 16:56:12
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Duplicate SN Merchant List
+SearchValue: 5|5|SIM
+ContentBody: 
+EndPoint: https://sit-uat.citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=View&p_SearchBy=Duplicate SN Merchant List&p_SearchValue=5|5|SIM&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

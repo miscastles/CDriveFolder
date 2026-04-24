@@ -1,0 +1,32 @@
+Date/Time: 2026-03-27 14:26:17
+Method: GET
+StatementType: View
+MaintenanceType: Terminal Base
+SearchBy: Terminal Base
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Terminal Base&p_SearchValue=&action=ViewTerminalType
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal Type",
+  "recordcount": "4",
+  "data": [
+    {
+      "TerminalTypeID": "20",
+      "Description": "ANDROID BASE"
+    },
+    {
+      "TerminalTypeID": "23",
+      "Description": "MAGIC BOX"
+    },
+    {
+      "TerminalTypeID": "22",
+      "Description": "POWER PACK"
+    },
+    {
+      "TerminalTypeID": "21",
+      "Description": "V3000 BASE"
+    }
+  ]
+}

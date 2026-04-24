@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 19:42:00
+Method: POST
+StatementType: Import
+MaintenanceType: Province Import Detail
+SearchBy: CSV
+SearchValue: im_clg_prov_20260412_000011.csv
+ContentBody: {"p_StatementType":"Import","p_SearchBy":"CSV","p_SearchValue":"im_clg_prov_20260412_000011.csv","p_MaintenanceType":"Province Import Detail"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=ImportProvinceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Success import file",
+  "recordcount": "0",
+  "data": "Province CSV File"
+}

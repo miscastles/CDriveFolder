@@ -1,0 +1,19 @@
+{
+  "resp_code": "200",
+  "message": "Country",
+  "recordcount": "3",
+  "data": [
+    {
+      "ID": "1",
+      "Country": "PHILIPPINES"
+    },
+    {
+      "ID": "2",
+      "Country": "SINGAPORE"
+    },
+    {
+      "ID": "3",
+      "Country": "TAIWAN"
+    }
+  ]
+}

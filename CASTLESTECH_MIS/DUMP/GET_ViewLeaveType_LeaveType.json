@@ -1,0 +1,37 @@
+Date/Time: 2026-04-23 18:37:48
+Method: GET
+StatementType: View
+MaintenanceType: LeaveType
+SearchBy: LeaveType
+SearchValue: 1|
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=LeaveType&p_SearchValue=1|&action=ViewLeaveType
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Leave Type",
+  "recordcount": "3",
+  "data": [
+    {
+      "LeaveTypeID": "4",
+      "Code": "PL",
+      "Description": "PATERNITY LEAVE",
+      "CreditLimit": "7",
+      "isActive": "1"
+    },
+    {
+      "LeaveTypeID": "1",
+      "Code": "SL",
+      "Description": "SICK LEAVE",
+      "CreditLimit": "15",
+      "isActive": "1"
+    },
+    {
+      "LeaveTypeID": "2",
+      "Code": "VL",
+      "Description": "VACATION LEAVE",
+      "CreditLimit": "15",
+      "isActive": "1"
+    }
+  ]
+}

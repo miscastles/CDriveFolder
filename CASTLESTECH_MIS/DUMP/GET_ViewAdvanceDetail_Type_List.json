@@ -1,0 +1,24 @@
+Date/Time: 2026-04-23 17:53:50
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Type List
+SearchValue: 0|25
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Type List&p_SearchValue=0|25&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Type List",
+  "recordcount": "2",
+  "data": [
+    {
+      "ID": "102",
+      "detail_info": "{\"Type\": 25, \"Price\": 0, \"TypeID\": 102, \"Remarks\": \"0\", \"RentFee\": 0, \"TypeValue\": 0, \"Description\": \"MERCHANT DEPENDENCY\", \"QueryString\": \"-\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "103",
+      "detail_info": "{\"Type\": 25, \"Price\": 0, \"TypeID\": 103, \"Remarks\": \"0\", \"RentFee\": 0, \"TypeValue\": 0, \"Description\": \"VENDOR DEPENDENCY\", \"QueryString\": \"-\", \"SequenceDisplay\": 0}"
+    }
+  ]
+}

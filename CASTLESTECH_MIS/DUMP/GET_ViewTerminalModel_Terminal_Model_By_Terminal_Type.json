@@ -1,0 +1,52 @@
+Date/Time: 2026-04-23 16:22:40
+Method: GET
+StatementType: View
+MaintenanceType: Terminal Model
+SearchBy: Terminal Model By Terminal Type
+SearchValue: 3
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&p_StatementType=View&p_SearchBy=Terminal Model By Terminal Type&p_SearchValue=3&action=ViewTerminalModel
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Terminal Model",
+  "recordcount": "6",
+  "data": [
+    {
+      "TerminalModelID": "15",
+      "Description": "S1E MINI",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "31",
+      "Description": "S1E MINI2",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "7",
+      "Description": "S1F1",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "8",
+      "Description": "S1F2",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "19",
+      "Description": "S1F2-A",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    },
+    {
+      "TerminalModelID": "16",
+      "Description": "S1F3",
+      "TerminalTypeID": "3",
+      "TerminalTypeDescription": "ANDROID"
+    }
+  ]
+}

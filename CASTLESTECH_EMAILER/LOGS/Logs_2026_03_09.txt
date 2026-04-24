@@ -1,0 +1,3302 @@
+﻿[INFO] Logs backed up to C:\CASTLESTECH_EMAILER\LOGS\Logs_2026_02_25.txt and cleared successfully. ─ 02-25-2026 11:21:00
+
+[INFO] Bounce Checked ─ 02-25-2026 11:21:00
+
+[INFO] Bounce Checked ─ 02-25-2026 11:22:00
+
+[INFO] Email Checked ─ 02-25-2026 11:23:00
+
+[INFO] Bounce Checked ─ 02-25-2026 11:23:00
+
+[INFO] Bounce Checked ─ 02-25-2026 11:24:00
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 02-25-2026 11:25:00
+
+[INFO] Scheduled Failed Report sending run completed. ─ 02-25-2026 11:25:00
+
+[INFO] Bounce Checked ─ 02-25-2026 11:25:00
+
+[INFO] Application Stopped ─ 02-25-2026 11:25:48
+
+[INFO] Clear Logs Schedule stopped ─ 02-25-2026 11:25:48
+
+[INFO] Failed email scheduler stopped. ─ 02-25-2026 11:25:48
+
+[INFO] Schedule runtime stopped ─ 02-25-2026 11:25:48
+
+[INFO] Application Started ─ 02-26-2026 14:48:52
+
+[INFO] Daily schedule reset ─ 02-26-2026 14:48:53
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:48:57
+
+[INFO] Attachment - TID: 30054330 | File's: 0 ─ 02-26-2026 14:48:57
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:00
+
+[INFO] Attachment - TID: 30054329 | File's: 0 ─ 02-26-2026 14:49:00
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:03
+
+[INFO] Attachment - TID: 30054263 | File's: 0 ─ 02-26-2026 14:49:03
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:06
+
+[INFO] Attachment - TID: 30054464 | File's: 0 ─ 02-26-2026 14:49:06
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:09
+
+[INFO] Attachment - TID: 30054421 | File's: 0 ─ 02-26-2026 14:49:09
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:12
+
+[INFO] Attachment - TID: 30054443 | File's: 0 ─ 02-26-2026 14:49:12
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:15
+
+[INFO] Attachment - TID: 30054445 | File's: 0 ─ 02-26-2026 14:49:15
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:18
+
+[INFO] Attachment - TID: 30053919 | File's: 0 ─ 02-26-2026 14:49:18
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:22
+
+[INFO] Attachment - TID: 30054145 | File's: 0 ─ 02-26-2026 14:49:22
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:24
+
+[INFO] Attachment - TID: 30054422 | File's: 0 ─ 02-26-2026 14:49:24
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:27
+
+[INFO] Attachment - TID: 30054617 | File's: 0 ─ 02-26-2026 14:49:27
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:30
+
+[INFO] Attachment - TID: 30054401 | File's: 0 ─ 02-26-2026 14:49:30
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:33
+
+[INFO] Attachment - TID: 30054563 | File's: 0 ─ 02-26-2026 14:49:33
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:36
+
+[INFO] Attachment - TID: 30054594 | File's: 0 ─ 02-26-2026 14:49:36
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:39
+
+[INFO] Attachment - TID: 30054605 | File's: 0 ─ 02-26-2026 14:49:39
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:42
+
+[INFO] Attachment - TID: 30054722 | File's: 0 ─ 02-26-2026 14:49:42
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:45
+
+[INFO] Attachment - TID: 30054275 | File's: 0 ─ 02-26-2026 14:49:46
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:48
+
+[INFO] Attachment - TID: 30054402 | File's: 0 ─ 02-26-2026 14:49:48
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:52
+
+[INFO] Attachment - TID: 30054444 | File's: 0 ─ 02-26-2026 14:49:52
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:55
+
+[INFO] Attachment - TID: 30054706 | File's: 0 ─ 02-26-2026 14:49:55
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:49:57
+
+[INFO] Attachment - TID: 30054791 | File's: 0 ─ 02-26-2026 14:49:58
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 14:50:01
+
+[INFO] Attachment - TID: 30054794 | File's: 0 ─ 02-26-2026 14:50:01
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 14:50:04
+
+[INFO] Attachment - TID: 30054929 | File's: 0 ─ 02-26-2026 14:50:04
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 14:50:07
+
+[INFO] Attachment - TID: 30054821 | File's: 0 ─ 02-26-2026 14:50:07
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 14:50:10
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 02-26-2026 14:50:10
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 14:50:13
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 02-26-2026 14:50:13
+
+[INFO] Application Start Schedule: 04:50 PM ─ 02-26-2026 14:50:13
+
+[INFO] Application Stop Schedule: 04:49 PM ─ 02-26-2026 14:50:13
+
+[INFO] Sending emails Schedule: 3m ─ 02-26-2026 14:50:14
+
+[INFO] Bounce emails checking every: 1m ─ 02-26-2026 14:50:14
+
+[INFO] Clear Logs schedule started  ─ 02-26-2026 14:50:14
+
+[INFO] Clear Logs schedule: 04:52 AM ─ 02-26-2026 14:50:14
+
+[INFO] Failed email scheduler started. ─ 02-26-2026 14:50:14
+
+[INFO] Failed email report schedule: 02:53 PM ─ 02-26-2026 14:50:14
+
+[INFO] Failed email check started at 14:51:13 ─ 02-26-2026 14:51:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:51:18
+
+[INFO] Failed email check started at 14:52:18 ─ 02-26-2026 14:52:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:52:23
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 02-26-2026 14:53:00
+
+[ERROR] No records found. ─ 02-26-2026 14:53:00
+
+[INFO] Scheduled Failed Report sending run completed. ─ 02-26-2026 14:53:00
+
+[INFO] Failed email check started at 14:53:23 ─ 02-26-2026 14:53:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:53:27
+
+[INFO] Failed email check started at 14:54:27 ─ 02-26-2026 14:54:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:54:32
+
+[INFO] Failed email check started at 14:55:32 ─ 02-26-2026 14:55:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:55:36
+
+[INFO] Failed email check started at 14:56:36 ─ 02-26-2026 14:56:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:56:40
+
+[INFO] Failed email check started at 14:57:40 ─ 02-26-2026 14:57:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 14:57:43
+
+[INFO] Logs cleared ─ 02-26-2026 15:09:32
+
+[INFO] Application Started ─ 02-26-2026 17:00:58
+
+[INFO] Daily schedule reset ─ 02-26-2026 17:00:59
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:05
+
+[INFO] Attachment - TID: 30054330 | File's: 2 ─ 02-26-2026 17:01:05
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:10
+
+[INFO] Attachment - TID: 30054329 | File's: 2 ─ 02-26-2026 17:01:10
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:15
+
+[INFO] Attachment - TID: 30054263 | File's: 2 ─ 02-26-2026 17:01:15
+
+[INFO] Application Stopped ─ 02-26-2026 17:01:20
+
+[INFO] Clear Logs Schedule stopped ─ 02-26-2026 17:01:20
+
+[INFO] Failed email scheduler stopped. ─ 02-26-2026 17:01:20
+
+[INFO] Schedule runtime stopped ─ 02-26-2026 17:01:20
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:21
+
+[INFO] Attachment - TID: 30054464 | File's: 2 ─ 02-26-2026 17:01:21
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:26
+
+[INFO] Attachment - TID: 30054421 | File's: 2 ─ 02-26-2026 17:01:26
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:31
+
+[INFO] Attachment - TID: 30054443 | File's: 2 ─ 02-26-2026 17:01:31
+
+[INFO] Application Started ─ 02-26-2026 17:01:34
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:36
+
+[INFO] Attachment - TID: 30054445 | File's: 2 ─ 02-26-2026 17:01:36
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:39
+
+[INFO] Attachment - TID: 30054445 | File's: 2 ─ 02-26-2026 17:01:40
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:41
+
+[INFO] Attachment - TID: 30053919 | File's: 2 ─ 02-26-2026 17:01:41
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:45
+
+[INFO] Attachment - TID: 30053919 | File's: 2 ─ 02-26-2026 17:01:45
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:47
+
+[INFO] Attachment - TID: 30054145 | File's: 2 ─ 02-26-2026 17:01:47
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:51
+
+[INFO] Attachment - TID: 30054145 | File's: 2 ─ 02-26-2026 17:01:51
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:53
+
+[INFO] Attachment - TID: 30054422 | File's: 2 ─ 02-26-2026 17:01:53
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:56
+
+[INFO] Attachment - TID: 30054422 | File's: 2 ─ 02-26-2026 17:01:56
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:01:58
+
+[INFO] Attachment - TID: 30054617 | File's: 2 ─ 02-26-2026 17:01:58
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:02
+
+[INFO] Attachment - TID: 30054617 | File's: 2 ─ 02-26-2026 17:02:02
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:03
+
+[INFO] Attachment - TID: 30054401 | File's: 2 ─ 02-26-2026 17:02:03
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:07
+
+[INFO] Attachment - TID: 30054401 | File's: 2 ─ 02-26-2026 17:02:07
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:08
+
+[INFO] Attachment - TID: 30054563 | File's: 2 ─ 02-26-2026 17:02:08
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:12
+
+[INFO] Attachment - TID: 30054563 | File's: 2 ─ 02-26-2026 17:02:12
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:14
+
+[INFO] Attachment - TID: 30054594 | File's: 2 ─ 02-26-2026 17:02:14
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:17
+
+[INFO] Attachment - TID: 30054594 | File's: 2 ─ 02-26-2026 17:02:17
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:19
+
+[INFO] Attachment - TID: 30054605 | File's: 2 ─ 02-26-2026 17:02:19
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:21
+
+[INFO] Attachment - TID: 30054605 | File's: 2 ─ 02-26-2026 17:02:21
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:24
+
+[INFO] Attachment - TID: 30054722 | File's: 2 ─ 02-26-2026 17:02:24
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:27
+
+[INFO] Attachment - TID: 30054722 | File's: 2 ─ 02-26-2026 17:02:27
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:30
+
+[INFO] Attachment - TID: 30054275 | File's: 2 ─ 02-26-2026 17:02:30
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:32
+
+[INFO] Attachment - TID: 30054275 | File's: 2 ─ 02-26-2026 17:02:32
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:35
+
+[INFO] Attachment - TID: 30054402 | File's: 2 ─ 02-26-2026 17:02:35
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:37
+
+[INFO] Attachment - TID: 30054402 | File's: 2 ─ 02-26-2026 17:02:37
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:40
+
+[INFO] Attachment - TID: 30054444 | File's: 2 ─ 02-26-2026 17:02:40
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:42
+
+[INFO] Attachment - TID: 30054444 | File's: 2 ─ 02-26-2026 17:02:42
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:46
+
+[INFO] Attachment - TID: 30054706 | File's: 2 ─ 02-26-2026 17:02:46
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:48
+
+[INFO] Attachment - TID: 30054706 | File's: 2 ─ 02-26-2026 17:02:48
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:51
+
+[INFO] Attachment - TID: 30054791 | File's: 2 ─ 02-26-2026 17:02:51
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:54
+
+[INFO] Attachment - TID: 30054791 | File's: 2 ─ 02-26-2026 17:02:54
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:56
+
+[INFO] Attachment - TID: 30054794 | File's: 2 ─ 02-26-2026 17:02:56
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-26-2026 17:02:59
+
+[INFO] Attachment - TID: 30054794 | File's: 2 ─ 02-26-2026 17:02:59
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:00
+
+[INFO] Attachment - TID: 30054929 | File's: 0 ─ 02-26-2026 17:03:00
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:01
+
+[INFO] Attachment - TID: 30054929 | File's: 0 ─ 02-26-2026 17:03:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:03
+
+[INFO] Attachment - TID: 30054821 | File's: 0 ─ 02-26-2026 17:03:03
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:04
+
+[INFO] Attachment - TID: 30054821 | File's: 0 ─ 02-26-2026 17:03:04
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:06
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 02-26-2026 17:03:06
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:07
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 02-26-2026 17:03:07
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:10
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 02-26-2026 17:03:10
+
+[INFO] Application Start Schedule: 06:00 PM ─ 02-26-2026 17:03:10
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 02-26-2026 17:03:10
+
+[INFO] Sending emails Schedule: 3m ─ 02-26-2026 17:03:10
+
+[INFO] Bounce emails checking every: 1m ─ 02-26-2026 17:03:10
+
+[INFO] Clear Logs schedule started  ─ 02-26-2026 17:03:10
+
+[INFO] Clear Logs schedule: 06:00 PM ─ 02-26-2026 17:03:10
+
+[INFO] Failed email scheduler started. ─ 02-26-2026 17:03:10
+
+[INFO] Failed email report schedule: 05:03 PM ─ 02-26-2026 17:03:10
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-26-2026 17:03:10
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 02-26-2026 17:03:10
+
+[INFO] Application Start Schedule: 06:00 PM ─ 02-26-2026 17:03:10
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 02-26-2026 17:03:10
+
+[INFO] Sending emails Schedule: 3m ─ 02-26-2026 17:03:10
+
+[INFO] Bounce emails checking every: 1m ─ 02-26-2026 17:03:10
+
+[INFO] Failed email check started at 17:04:10 ─ 02-26-2026 17:04:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 17:04:15
+
+[INFO] Failed email check started at 17:05:15 ─ 02-26-2026 17:05:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 17:05:18
+
+[INFO] Failed email check started at 17:06:18 ─ 02-26-2026 17:06:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-26-2026 17:06:22
+
+[INFO] Application Stopped ─ 02-26-2026 17:07:08
+
+[INFO] Clear Logs Schedule stopped ─ 02-26-2026 17:07:08
+
+[INFO] Failed email scheduler stopped. ─ 02-26-2026 17:07:08
+
+[INFO] Schedule runtime stopped ─ 02-26-2026 17:07:08
+
+[INFO] Application Started ─ 02-26-2026 17:11:12
+
+[INFO] Application Start Schedule: 06:00 PM ─ 02-26-2026 17:11:12
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 02-26-2026 17:11:12
+
+[INFO] Sending emails Schedule: 3m ─ 02-26-2026 17:11:12
+
+[INFO] Bounce emails checking every: 1m ─ 02-26-2026 17:11:12
+
+[INFO] Clear Logs schedule: 06:00 PM ─ 02-26-2026 17:11:12
+
+[INFO] Sending email report schedule: 05:12 PM ─ 02-26-2026 17:11:12
+
+[INFO] Failed email scheduler started. ─ 02-26-2026 17:11:12
+
+[INFO] Daily schedule reset ─ 02-26-2026 17:11:12
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 02-26-2026 17:12:00
+
+[INFO] Report has been created ─ 02-26-2026 17:12:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Report ─ 02-26-2026 17:12:05
+
+[INFO] Scheduled Failed Report sending run completed. ─ 02-26-2026 17:12:05
+
+[INFO] Application Stopped ─ 02-26-2026 17:12:27
+
+[INFO] Clear Logs Schedule stopped ─ 02-26-2026 17:12:27
+
+[INFO] Failed email scheduler stopped. ─ 02-26-2026 17:12:27
+
+[INFO] Schedule runtime stopped ─ 02-26-2026 17:12:27
+
+[INFO] Application Started ─ 02-27-2026 13:51:47
+
+[INFO] Initial Sending Started ─ 02-27-2026 13:51:47
+
+[INFO] Daily schedule reset ─ 02-27-2026 13:51:48
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 13:51:53
+
+[INFO] Attachment - TID: 30054330 | File's: 1 ─ 02-27-2026 13:51:53
+
+[INFO] Initial Sending Completed ─ 02-27-2026 13:51:53
+
+[INFO] Application Start Schedule: 06:00 PM ─ 02-27-2026 13:51:53
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 02-27-2026 13:51:53
+
+[INFO] Sending email every: 3m ─ 02-27-2026 13:51:53
+
+[INFO] Sending email reports schedule: 01:55 PM ─ 02-27-2026 13:51:53
+
+[INFO] Bounce emails checking every: 1m ─ 02-27-2026 13:51:53
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 02-27-2026 13:51:53
+
+[INFO] Clear Logs schedule started  ─ 02-27-2026 13:51:53
+
+[INFO] Failed email scheduler started. ─ 02-27-2026 13:51:53
+
+[INFO] Failed email check started at 13:52:53 ─ 02-27-2026 13:52:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-27-2026 13:52:58
+
+[INFO] Failed email check started at 13:53:58 ─ 02-27-2026 13:53:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-27-2026 13:54:03
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 02-27-2026 13:55:00
+
+[INFO] Email report created successfully. ─ 02-27-2026 13:55:01
+
+[INFO] Failed email check started at 13:55:03 ─ 02-27-2026 13:55:03
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Email Delivery Report ─ 02-27-2026 13:55:05
+
+[INFO] Scheduled email report processing completed successfully. ─ 02-27-2026 13:55:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-27-2026 13:55:07
+
+[INFO] Application Stopped ─ 02-27-2026 13:55:40
+
+[INFO] Clear Logs Schedule stopped ─ 02-27-2026 13:55:40
+
+[INFO] Failed email scheduler stopped. ─ 02-27-2026 13:55:40
+
+[INFO] Schedule runtime stopped ─ 02-27-2026 13:55:40
+
+[INFO] Application Started ─ 02-27-2026 14:19:21
+
+[INFO] Initial Sending Started ─ 02-27-2026 14:19:21
+
+[INFO] Daily schedule reset ─ 02-27-2026 14:19:22
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:26
+
+[INFO] Attachment - TID: 30054330 | File's: 1 ─ 02-27-2026 14:19:26
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:29
+
+[INFO] Attachment - TID: 30054329 | File's: 1 ─ 02-27-2026 14:19:29
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:34
+
+[INFO] Attachment - TID: 30054263 | File's: 1 ─ 02-27-2026 14:19:34
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:39
+
+[INFO] Attachment - TID: 30054464 | File's: 1 ─ 02-27-2026 14:19:39
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:43
+
+[INFO] Attachment - TID: 30054421 | File's: 1 ─ 02-27-2026 14:19:43
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:47
+
+[INFO] Attachment - TID: 30054443 | File's: 1 ─ 02-27-2026 14:19:47
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:50
+
+[INFO] Attachment - TID: 30054445 | File's: 1 ─ 02-27-2026 14:19:50
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:19:54
+
+[INFO] Attachment - TID: 30053919 | File's: 1 ─ 02-27-2026 14:19:54
+
+[INFO] [Emailer] Sending attempt 1 failed: Operation timed out after 30000 milliseconds ─ 02-27-2026 14:20:24
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:29
+
+[INFO] Attachment - TID: 30054145 | File's: 1 ─ 02-27-2026 14:20:29
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:33
+
+[INFO] Attachment - TID: 30054422 | File's: 1 ─ 02-27-2026 14:20:33
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:38
+
+[INFO] Attachment - TID: 30054617 | File's: 1 ─ 02-27-2026 14:20:38
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:42
+
+[INFO] Attachment - TID: 30054401 | File's: 1 ─ 02-27-2026 14:20:42
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:47
+
+[INFO] Attachment - TID: 30054563 | File's: 1 ─ 02-27-2026 14:20:47
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:51
+
+[INFO] Attachment - TID: 30054594 | File's: 1 ─ 02-27-2026 14:20:51
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:20:56
+
+[INFO] Attachment - TID: 30054605 | File's: 1 ─ 02-27-2026 14:20:56
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:01
+
+[INFO] Attachment - TID: 30054722 | File's: 1 ─ 02-27-2026 14:21:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:05
+
+[INFO] Attachment - TID: 30054275 | File's: 1 ─ 02-27-2026 14:21:05
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:09
+
+[INFO] Attachment - TID: 30054402 | File's: 1 ─ 02-27-2026 14:21:09
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:14
+
+[INFO] Attachment - TID: 30054444 | File's: 1 ─ 02-27-2026 14:21:14
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:19
+
+[INFO] Attachment - TID: 30054706 | File's: 1 ─ 02-27-2026 14:21:19
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:23
+
+[INFO] Attachment - TID: 30054791 | File's: 1 ─ 02-27-2026 14:21:23
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 02-27-2026 14:21:28
+
+[INFO] Attachment - TID: 30054794 | File's: 1 ─ 02-27-2026 14:21:28
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:30
+
+[INFO] Attachment - TID: 30054929 | File's: 0 ─ 02-27-2026 14:21:30
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:33
+
+[INFO] Attachment - TID: 30054821 | File's: 0 ─ 02-27-2026 14:21:33
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:35
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 02-27-2026 14:21:35
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:38
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 02-27-2026 14:21:38
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:40
+
+[INFO] Attachment - TID: 30054880 | File's: 0 ─ 02-27-2026 14:21:41
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:43
+
+[INFO] Attachment - TID: 30054932 | File's: 0 ─ 02-27-2026 14:21:43
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:46
+
+[INFO] Attachment - TID: 30054931 | File's: 0 ─ 02-27-2026 14:21:46
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:49
+
+[INFO] Attachment - TID: 30054899 | File's: 0 ─ 02-27-2026 14:21:49
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 02-27-2026 14:21:51
+
+[INFO] Attachment - TID: 30054898 | File's: 0 ─ 02-27-2026 14:21:51
+
+[INFO] Initial Sending Completed ─ 02-27-2026 14:21:51
+
+[INFO] Application Start Schedule: 06:00 PM ─ 02-27-2026 14:21:51
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 02-27-2026 14:21:51
+
+[INFO] Sending email every: 3m ─ 02-27-2026 14:21:51
+
+[INFO] Sending email reports schedule: 02:21 PM ─ 02-27-2026 14:21:51
+
+[INFO] Bounce emails checking every: 1m ─ 02-27-2026 14:21:51
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 02-27-2026 14:21:51
+
+[INFO] Clear Logs schedule started  ─ 02-27-2026 14:21:51
+
+[INFO] Failed email scheduler started. ─ 02-27-2026 14:21:51
+
+[INFO] Failed email check started at 14:22:51 ─ 02-27-2026 14:22:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 02-27-2026 14:22:55
+
+[INFO] Application Stopped ─ 02-27-2026 14:23:41
+
+[INFO] Clear Logs Schedule stopped ─ 02-27-2026 14:23:41
+
+[INFO] Failed email scheduler stopped. ─ 02-27-2026 14:23:41
+
+[INFO] Schedule runtime stopped ─ 02-27-2026 14:23:41
+
+[INFO] Application Started ─ 03-02-2026 14:36:45
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-02-2026 14:36:45
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-02-2026 14:36:45
+
+[INFO] Sending email every: 3m ─ 03-02-2026 14:36:45
+
+[INFO] Sending email reports schedule: 02:39 PM ─ 03-02-2026 14:36:45
+
+[INFO] Bounce emails checking every: 1m ─ 03-02-2026 14:36:45
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-02-2026 14:36:45
+
+[INFO] Clear Logs schedule started  ─ 03-02-2026 14:36:45
+
+[INFO] Failed email scheduler started. ─ 03-02-2026 14:36:45
+
+[INFO] Daily schedule reset ─ 03-02-2026 14:36:45
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-02-2026 14:39:00
+
+[INFO] Email report created successfully. ─ 03-02-2026 14:39:01
+
+[INFO] Email report created successfully. ─ 03-02-2026 14:39:01
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Email Delivery Report ─ 03-02-2026 14:39:06
+
+[INFO] Scheduled email report processing completed successfully. ─ 03-02-2026 14:39:06
+
+[INFO] Application Stopped ─ 03-02-2026 14:39:06
+
+[INFO] Clear Logs Schedule stopped ─ 03-02-2026 14:39:06
+
+[INFO] Failed email scheduler stopped. ─ 03-02-2026 14:39:06
+
+[INFO] Schedule runtime stopped ─ 03-02-2026 14:39:06
+
+[INFO] Application Started ─ 03-04-2026 14:13:06
+
+[INFO] Initial Sending Emails Started ─ 03-04-2026 14:13:06
+
+[INFO] Daily schedule reset ─ 03-04-2026 14:13:07
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:12
+
+[INFO] Attachment - TID: 30054330 | File's: 1 ─ 03-04-2026 14:13:12
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:16
+
+[INFO] Attachment - TID: 30054329 | File's: 1 ─ 03-04-2026 14:13:16
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:22
+
+[INFO] Attachment - TID: 30054263 | File's: 1 ─ 03-04-2026 14:13:22
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:27
+
+[INFO] Attachment - TID: 30054464 | File's: 1 ─ 03-04-2026 14:13:27
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:31
+
+[INFO] Attachment - TID: 30054421 | File's: 1 ─ 03-04-2026 14:13:31
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:35
+
+[INFO] Attachment - TID: 30054443 | File's: 1 ─ 03-04-2026 14:13:35
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:39
+
+[INFO] Attachment - TID: 30054445 | File's: 1 ─ 03-04-2026 14:13:39
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:44
+
+[INFO] Attachment - TID: 30053919 | File's: 1 ─ 03-04-2026 14:13:44
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:48
+
+[INFO] Attachment - TID: 30054145 | File's: 1 ─ 03-04-2026 14:13:49
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:53
+
+[INFO] Attachment - TID: 30054422 | File's: 1 ─ 03-04-2026 14:13:53
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:13:58
+
+[INFO] Attachment - TID: 30054617 | File's: 1 ─ 03-04-2026 14:13:58
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:03
+
+[INFO] Attachment - TID: 30054401 | File's: 1 ─ 03-04-2026 14:14:03
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:07
+
+[INFO] Attachment - TID: 30054563 | File's: 1 ─ 03-04-2026 14:14:07
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:12
+
+[INFO] Attachment - TID: 30054594 | File's: 1 ─ 03-04-2026 14:14:12
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:17
+
+[INFO] Attachment - TID: 30054605 | File's: 1 ─ 03-04-2026 14:14:17
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:22
+
+[INFO] Attachment - TID: 30054722 | File's: 1 ─ 03-04-2026 14:14:22
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:27
+
+[INFO] Attachment - TID: 30054275 | File's: 1 ─ 03-04-2026 14:14:27
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:32
+
+[INFO] Attachment - TID: 30054402 | File's: 1 ─ 03-04-2026 14:14:32
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:36
+
+[INFO] Attachment - TID: 30054444 | File's: 1 ─ 03-04-2026 14:14:36
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:45
+
+[INFO] Attachment - TID: 30054706 | File's: 1 ─ 03-04-2026 14:14:45
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:50
+
+[INFO] Attachment - TID: 30054791 | File's: 1 ─ 03-04-2026 14:14:50
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:55
+
+[INFO] Attachment - TID: 30054794 | File's: 1 ─ 03-04-2026 14:14:55
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:14:59
+
+[INFO] Attachment - TID: 30054771 | File's: 1 ─ 03-04-2026 14:14:59
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-04-2026 14:15:05
+
+[INFO] Attachment - TID: 30054693 | File's: 1 ─ 03-04-2026 14:15:05
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:08
+
+[INFO] Attachment - TID: 30054929 | File's: 0 ─ 03-04-2026 14:15:08
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:11
+
+[INFO] Attachment - TID: 30054821 | File's: 0 ─ 03-04-2026 14:15:11
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:14
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 03-04-2026 14:15:14
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:18
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 03-04-2026 14:15:18
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:24
+
+[INFO] Attachment - TID: 30054932 | File's: 0 ─ 03-04-2026 14:15:24
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:28
+
+[INFO] Attachment - TID: 30054931 | File's: 0 ─ 03-04-2026 14:15:28
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:31
+
+[INFO] Attachment - TID: 30054898 | File's: 0 ─ 03-04-2026 14:15:31
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:34
+
+[INFO] Attachment - TID: 30054880 | File's: 0 ─ 03-04-2026 14:15:34
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:36
+
+[INFO] Attachment - TID: 30054899 | File's: 0 ─ 03-04-2026 14:15:37
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:39
+
+[INFO] Attachment - TID: 30054823 | File's: 0 ─ 03-04-2026 14:15:39
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:43
+
+[INFO] Attachment - TID: 30054724 | File's: 0 ─ 03-04-2026 14:15:43
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:46
+
+[INFO] Attachment - TID: 30054993 | File's: 0 ─ 03-04-2026 14:15:46
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:50
+
+[INFO] Attachment - TID: 30055025 | File's: 0 ─ 03-04-2026 14:15:50
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:15:59
+
+[INFO] Attachment - TID: 30054971 | File's: 0 ─ 03-04-2026 14:15:59
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:02
+
+[INFO] Attachment - TID: 30054854 | File's: 0 ─ 03-04-2026 14:16:02
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:05
+
+[INFO] Attachment - TID: 30054944 | File's: 0 ─ 03-04-2026 14:16:05
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:09
+
+[INFO] Attachment - TID: 30054822 | File's: 0 ─ 03-04-2026 14:16:09
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:12
+
+[INFO] Attachment - TID: 30054976 | File's: 0 ─ 03-04-2026 14:16:12
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:16
+
+[INFO] Attachment - TID: 30054967 | File's: 0 ─ 03-04-2026 14:16:16
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:18
+
+[INFO] Attachment - TID: 30054945 | File's: 0 ─ 03-04-2026 14:16:18
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:21
+
+[INFO] Attachment - TID: 30054819 | File's: 0 ─ 03-04-2026 14:16:21
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:25
+
+[INFO] Attachment - TID: 30054770 | File's: 0 ─ 03-04-2026 14:16:25
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:28
+
+[INFO] Attachment - TID: 30054793 | File's: 0 ─ 03-04-2026 14:16:28
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:30
+
+[INFO] Attachment - TID: 30054919 | File's: 0 ─ 03-04-2026 14:16:31
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:33
+
+[INFO] Attachment - TID: 30055037 | File's: 0 ─ 03-04-2026 14:16:33
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:36
+
+[INFO] Attachment - TID: 30054996 | File's: 0 ─ 03-04-2026 14:16:36
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:39
+
+[INFO] Attachment - TID: 30054972 | File's: 0 ─ 03-04-2026 14:16:39
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:42
+
+[INFO] Attachment - TID: 30054792 | File's: 0 ─ 03-04-2026 14:16:42
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:46
+
+[INFO] Attachment - TID: 30055104 | File's: 0 ─ 03-04-2026 14:16:46
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Reminder: POS Terminal Rental Due in 2 Months ─ 03-04-2026 14:16:49
+
+[INFO] Attachment - TID: 30055198 | File's: 0 ─ 03-04-2026 14:16:49
+
+[INFO] Initial Sending Emails Completed ─ 03-04-2026 14:16:49
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 14:16:49
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 14:16:49
+
+[INFO] Sending email every: 3m ─ 03-04-2026 14:16:49
+
+[INFO] Sending email reports schedule: 02:15 PM ─ 03-04-2026 14:16:49
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 14:16:49
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 14:16:49
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 14:16:49
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 14:16:49
+
+[INFO] Application Stopped ─ 03-04-2026 14:17:11
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 14:17:11
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 14:17:11
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 14:17:11
+
+[INFO] Application Started ─ 03-04-2026 14:18:13
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 14:18:13
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 14:18:13
+
+[INFO] Sending email every: 3m ─ 03-04-2026 14:18:13
+
+[INFO] Sending email reports schedule: 02:19 PM ─ 03-04-2026 14:18:13
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 14:18:13
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 14:18:13
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 14:18:13
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 14:18:13
+
+[INFO] Daily schedule reset ─ 03-04-2026 14:18:13
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-04-2026 14:19:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 14:19:01
+
+[INFO] Email report created successfully. ─ 03-04-2026 14:19:01
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Email Delivery Report ─ 03-04-2026 14:19:05
+
+[INFO] Scheduled email report processing completed successfully. ─ 03-04-2026 14:19:05
+
+[INFO] Application Started ─ 03-04-2026 14:20:06
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 14:20:06
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 14:20:06
+
+[INFO] Sending email every: 3m ─ 03-04-2026 14:20:06
+
+[INFO] Sending email reports schedule: 02:21 PM ─ 03-04-2026 14:20:06
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 14:20:06
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 14:20:06
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 14:20:06
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 14:20:06
+
+[INFO] Daily schedule reset ─ 03-04-2026 14:20:06
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-04-2026 14:21:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 14:21:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 14:21:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Report ─ 03-04-2026 14:21:04
+
+[INFO] Scheduled email report processing completed successfully. ─ 03-04-2026 14:21:04
+
+[INFO] Application Stopped ─ 03-04-2026 14:21:29
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 14:21:29
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 14:21:29
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 14:21:29
+
+[INFO] Application Started ─ 03-04-2026 16:36:36
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 16:36:36
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 16:36:36
+
+[INFO] Sending email every: 3m ─ 03-04-2026 16:36:36
+
+[INFO] Sending email reports schedule: 04:37 PM ─ 03-04-2026 16:36:36
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 16:36:36
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 16:36:36
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 16:36:36
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 16:36:36
+
+[INFO] Daily schedule reset ─ 03-04-2026 16:36:37
+
+[INFO] Application Stopped ─ 03-04-2026 16:36:38
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 16:36:38
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 16:36:38
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 16:36:38
+
+[INFO] Application Started ─ 03-04-2026 16:36:54
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 16:36:54
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 16:36:54
+
+[INFO] Sending email every: 3m ─ 03-04-2026 16:36:54
+
+[INFO] Sending email reports schedule: 04:37 PM ─ 03-04-2026 16:36:54
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 16:36:54
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 16:36:54
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 16:36:54
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 16:36:54
+
+[INFO] Daily schedule reset ─ 03-04-2026 16:36:55
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-04-2026 16:37:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 16:37:02
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Notification ─ 03-04-2026 16:37:08
+
+[INFO] Email report sent successfully. ─ 03-04-2026 16:37:08
+
+[INFO] Application Stopped ─ 03-04-2026 16:37:15
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 16:37:15
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 16:37:15
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 16:37:15
+
+[INFO] Application Started ─ 03-04-2026 16:59:01
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 16:59:01
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 16:59:01
+
+[INFO] Sending email every: 3m ─ 03-04-2026 16:59:01
+
+[INFO] Sending email reports schedule: 05:00 PM ─ 03-04-2026 16:59:01
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 16:59:01
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 16:59:01
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 16:59:01
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 16:59:01
+
+[INFO] Daily schedule reset ─ 03-04-2026 16:59:01
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-04-2026 17:00:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 17:00:01
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Email Delivery Notification ─ 03-04-2026 17:00:06
+
+[INFO] Email report sent successfully. ─ 03-04-2026 17:00:06
+
+[INFO] Application Stopped ─ 03-04-2026 17:02:01
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 17:02:01
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 17:02:01
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 17:02:01
+
+[INFO] Application Started ─ 03-04-2026 17:08:24
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 17:08:24
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 17:08:24
+
+[INFO] Sending email every: 3m ─ 03-04-2026 17:08:24
+
+[INFO] Sending email reports schedule: 05:10 PM ─ 03-04-2026 17:08:24
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 17:08:24
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 17:08:24
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 17:08:24
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 17:08:24
+
+[INFO] Daily schedule reset ─ 03-04-2026 17:08:24
+
+[INFO] Scheduled Failed Report sending run starting ... ─ 03-04-2026 17:10:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 17:10:00
+
+[INFO] [Emailer] Email sent: rockz.bantolo@gmail.com | Email Delivery Notification ─ 03-04-2026 17:10:05
+
+[INFO] Email report sent successfully. ─ 03-04-2026 17:10:05
+
+[INFO] Application Stopped ─ 03-04-2026 17:10:13
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 17:10:13
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 17:10:13
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 17:10:13
+
+[INFO] Application Started ─ 03-04-2026 17:16:45
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-04-2026 17:16:45
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-04-2026 17:16:45
+
+[INFO] Sending email every: 3m ─ 03-04-2026 17:16:45
+
+[INFO] Sending email reports schedule: 05:17 PM ─ 03-04-2026 17:16:45
+
+[INFO] Bounce emails checking every: 1m ─ 03-04-2026 17:16:45
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-04-2026 17:16:45
+
+[INFO] Clear Logs schedule started  ─ 03-04-2026 17:16:45
+
+[INFO] Failed email scheduler started. ─ 03-04-2026 17:16:45
+
+[INFO] Daily schedule reset ─ 03-04-2026 17:16:46
+
+[INFO] Scheduled Report sending started ... ─ 03-04-2026 17:17:00
+
+[INFO] Email report created successfully. ─ 03-04-2026 17:17:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Notification ─ 03-04-2026 17:17:06
+
+[INFO] Email report sent successfully. ─ 03-04-2026 17:17:06
+
+[INFO] Application Stopped ─ 03-04-2026 17:17:16
+
+[INFO] Clear Logs Schedule stopped ─ 03-04-2026 17:17:16
+
+[INFO] Failed email scheduler stopped. ─ 03-04-2026 17:17:17
+
+[INFO] Schedule runtime stopped ─ 03-04-2026 17:17:17
+
+[INFO] Application Started ─ 03-05-2026 14:56:00
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-05-2026 14:56:00
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-05-2026 14:56:00
+
+[INFO] Sending email every: 3m ─ 03-05-2026 14:56:00
+
+[INFO] Sending email reports schedule: 05:17 PM ─ 03-05-2026 14:56:00
+
+[INFO] Bounce emails checking every: 1m ─ 03-05-2026 14:56:00
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-05-2026 14:56:00
+
+[INFO] Initial Sending Emails Started ─ 03-05-2026 14:56:00
+
+[INFO] Daily schedule reset ─ 03-05-2026 14:56:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Statement of Account (SOA) – Due in 45 Days ─ 03-05-2026 14:56:06
+
+[INFO] Attachment - TID: 30054401 | File's: 1 ─ 03-05-2026 14:56:07
+
+[INFO] Initial Sending Emails Completed ─ 03-05-2026 14:56:07
+
+[INFO] Clear Logs schedule started  ─ 03-05-2026 14:56:07
+
+[INFO] Failed email scheduler started. ─ 03-05-2026 14:56:07
+
+[INFO] Application Stopped ─ 03-05-2026 14:56:12
+
+[INFO] Clear Logs Schedule stopped ─ 03-05-2026 14:56:12
+
+[INFO] Failed email scheduler stopped. ─ 03-05-2026 14:56:12
+
+[INFO] Schedule runtime stopped ─ 03-05-2026 14:56:12
+
+[INFO] Application Started ─ 03-05-2026 16:04:59
+
+[INFO] Application Start Schedule: 06:00 PM ─ 03-05-2026 16:04:59
+
+[INFO] Application Stop Schedule: 06:00 PM ─ 03-05-2026 16:04:59
+
+[INFO] Sending email every: 3m ─ 03-05-2026 16:04:59
+
+[INFO] Sending email reports schedule: 04:06 PM ─ 03-05-2026 16:04:59
+
+[INFO] Bounce emails checking every: 1m ─ 03-05-2026 16:04:59
+
+[INFO] Clearing Logs schedule: 06:00 PM ─ 03-05-2026 16:04:59
+
+[INFO] Clear Logs schedule started  ─ 03-05-2026 16:04:59
+
+[INFO] Failed email scheduler started. ─ 03-05-2026 16:04:59
+
+[INFO] Daily schedule reset ─ 03-05-2026 16:04:59
+
+[INFO] Scheduled Report sending started ... ─ 03-05-2026 16:06:00
+
+[INFO] Email report created successfully. ─ 03-05-2026 16:06:02
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Notification ─ 03-05-2026 16:06:07
+
+[INFO] Email report sent successfully. ─ 03-05-2026 16:06:07
+
+[INFO] Application Stopped ─ 03-05-2026 16:07:38
+
+[INFO] Clear Logs Schedule stopped ─ 03-05-2026 16:07:38
+
+[INFO] Failed email scheduler stopped. ─ 03-05-2026 16:07:38
+
+[INFO] Schedule runtime stopped ─ 03-05-2026 16:07:38
+
+[INFO] Application Started ─ 03-09-2026 15:51:42
+
+[INFO] Application Start Schedule: 05:00 AM ─ 03-09-2026 15:51:42
+
+[INFO] Application Stop Schedule: 12:00 AM ─ 03-09-2026 15:51:42
+
+[INFO] Sending email every: 3m ─ 03-09-2026 15:51:42
+
+[INFO] Sending email reports schedule: 09:00 PM ─ 03-09-2026 15:51:42
+
+[INFO] Bounce emails checking every: 1m ─ 03-09-2026 15:51:42
+
+[INFO] Clearing Logs schedule: 11:50 PM ─ 03-09-2026 15:51:42
+
+[INFO] Clear Logs schedule started  ─ 03-09-2026 15:51:42
+
+[INFO] Failed email scheduler started. ─ 03-09-2026 15:51:42
+
+[INFO] Initial Sending Emails Started ─ 03-09-2026 15:51:42
+
+[ERROR] (GetScheduledEmails): Load data error: Authentication to host 'localhost' for user 'root' using method 'caching_sha2_password' failed with message: Access denied for user 'root'@'localhost' (using password: YES) ─ 03-09-2026 15:51:42
+
+[INFO] Initial Sending Emails Completed ─ 03-09-2026 15:51:42
+
+[INFO] Daily schedule reset ─ 03-09-2026 15:51:42
+
+[INFO] Application Stopped ─ 03-09-2026 15:51:46
+
+[INFO] Clear Logs Schedule stopped ─ 03-09-2026 15:51:46
+
+[INFO] Failed email scheduler stopped. ─ 03-09-2026 15:51:46
+
+[INFO] Schedule runtime stopped ─ 03-09-2026 15:51:46
+
+[INFO] Application Started ─ 03-09-2026 16:04:03
+
+[INFO] Application Start Schedule: 05:00 AM ─ 03-09-2026 16:04:03
+
+[INFO] Application Stop Schedule: 12:00 AM ─ 03-09-2026 16:04:03
+
+[INFO] Sending email every: 3m ─ 03-09-2026 16:04:03
+
+[INFO] Sending email reports schedule: 06:00 PM ─ 03-09-2026 16:04:03
+
+[INFO] Bounce emails checking every: 1m ─ 03-09-2026 16:04:03
+
+[INFO] Clearing Logs schedule: 11:50 PM ─ 03-09-2026 16:04:03
+
+[INFO] Clear Logs schedule started  ─ 03-09-2026 16:04:03
+
+[INFO] Failed email scheduler started. ─ 03-09-2026 16:04:03
+
+[INFO] Initial Sending Emails Started ─ 03-09-2026 16:04:03
+
+[INFO] Daily schedule reset ─ 03-09-2026 16:04:04
+
+[INFO] [Emailer] Email sent: toph@matchanese.com | Statement of Account (SOA) – Due in 45 Days ─ 03-09-2026 16:04:08
+
+[INFO] Attachment - TID: 30054929 | File's: 1 ─ 03-09-2026 16:04:08
+
+[INFO] [Emailer] Email sent: lesleyanneferriols@gmail.com | Statement of Account (SOA) – Due in 45 Days ─ 03-09-2026 16:04:12
+
+[INFO] Attachment - TID: 30054821 | File's: 1 ─ 03-09-2026 16:04:12
+
+[INFO] [Emailer] Email sent: impulse101kitchen@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:15
+
+[INFO] Attachment - TID: 30054939 | File's: 0 ─ 03-09-2026 16:04:15
+
+[INFO] [Emailer] Email sent: theapothecary23@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:18
+
+[INFO] Attachment - TID: 30054881 | File's: 0 ─ 03-09-2026 16:04:18
+
+[INFO] [Emailer] Email sent: janetpou22@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:20
+
+[INFO] Attachment - TID: 30054931 | File's: 0 ─ 03-09-2026 16:04:20
+
+[INFO] [Emailer] Email sent: catiillelet286@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:23
+
+[INFO] Attachment - TID: 30054880 | File's: 0 ─ 03-09-2026 16:04:24
+
+[INFO] [Emailer] Email sent: janetpou22@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:26
+
+[INFO] Attachment - TID: 30054932 | File's: 0 ─ 03-09-2026 16:04:26
+
+[INFO] [Emailer] Email sent: bob_kctan@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:29
+
+[INFO] Attachment - TID: 30054899 | File's: 0 ─ 03-09-2026 16:04:29
+
+[INFO] [Emailer] Email sent: bob_kctan@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:32
+
+[INFO] Attachment - TID: 30054898 | File's: 0 ─ 03-09-2026 16:04:32
+
+[INFO] [Emailer] Email sent: rebo.marketing@queensway.com.ph | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:35
+
+[INFO] Attachment - TID: 30054823 | File's: 0 ─ 03-09-2026 16:04:35
+
+[INFO] [Emailer] Email sent: travel.syke@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:38
+
+[INFO] Attachment - TID: 30054724 | File's: 0 ─ 03-09-2026 16:04:38
+
+[INFO] [Emailer] Email sent: beyondlegacyincorporated@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:41
+
+[INFO] Attachment - TID: 30054993 | File's: 0 ─ 03-09-2026 16:04:41
+
+[INFO] [Emailer] Email sent: frostiairconditionservice@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:44
+
+[INFO] Attachment - TID: 30055025 | File's: 0 ─ 03-09-2026 16:04:44
+
+[INFO] [Emailer] Email sent: angeliqueparico21@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:47
+
+[INFO] Attachment - TID: 30054971 | File's: 0 ─ 03-09-2026 16:04:47
+
+[INFO] [Emailer] Email sent: rebo.marketing@queensway.com.ph | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:50
+
+[INFO] Attachment - TID: 30054822 | File's: 0 ─ 03-09-2026 16:04:50
+
+[INFO] [Emailer] Email sent: kataliwalas03@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:53
+
+[INFO] Attachment - TID: 30054854 | File's: 0 ─ 03-09-2026 16:04:53
+
+[INFO] [Emailer] Email sent: jptesoro_0869@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:56
+
+[INFO] Attachment - TID: 30054944 | File's: 0 ─ 03-09-2026 16:04:56
+
+[INFO] [Emailer] Email sent: mnaula883@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:04:59
+
+[INFO] Attachment - TID: 30054976 | File's: 0 ─ 03-09-2026 16:04:59
+
+[INFO] [Emailer] Email sent: eabdulgani@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:01
+
+[INFO] Attachment - TID: 30054967 | File's: 0 ─ 03-09-2026 16:05:01
+
+[INFO] [Emailer] Email sent: lovelyreyessantos08@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:04
+
+[INFO] Attachment - TID: 30054770 | File's: 0 ─ 03-09-2026 16:05:04
+
+[INFO] [Emailer] Email sent: sheenabmagallanes@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:07
+
+[INFO] Attachment - TID: 30054793 | File's: 0 ─ 03-09-2026 16:05:07
+
+[INFO] [Emailer] Email sent: mygoldenbox14k@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:09
+
+[INFO] Attachment - TID: 30054945 | File's: 0 ─ 03-09-2026 16:05:09
+
+[INFO] [Emailer] Email sent: qrspowercool@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:12
+
+[INFO] Attachment - TID: 30054919 | File's: 0 ─ 03-09-2026 16:05:12
+
+[INFO] [Emailer] Email sent: natnatanauan@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:15
+
+[INFO] Attachment - TID: 30054819 | File's: 0 ─ 03-09-2026 16:05:15
+
+[INFO] [Emailer] Email sent: angeliqueparico21@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:18
+
+[INFO] Attachment - TID: 30054972 | File's: 0 ─ 03-09-2026 16:05:18
+
+[INFO] [Emailer] Email sent: malaine_comon@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:20
+
+[INFO] Attachment - TID: 30055037 | File's: 0 ─ 03-09-2026 16:05:20
+
+[INFO] [Emailer] Email sent: arman.espejon@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:23
+
+[INFO] Attachment - TID: 30054996 | File's: 0 ─ 03-09-2026 16:05:23
+
+[INFO] [Emailer] Email sent: recafcoffeeshop@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:25
+
+[INFO] Attachment - TID: 30054792 | File's: 0 ─ 03-09-2026 16:05:25
+
+[INFO] [Emailer] Email sent: misawa2000@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:28
+
+[INFO] Attachment - TID: 30055198 | File's: 0 ─ 03-09-2026 16:05:28
+
+[INFO] [Emailer] Email sent: admin.ph@beingjuice.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:30
+
+[INFO] Attachment - TID: 30055104 | File's: 0 ─ 03-09-2026 16:05:30
+
+[INFO] [Emailer] Email sent: quantumempirecorporation@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:32
+
+[INFO] Attachment - TID: 30055013 | File's: 0 ─ 03-09-2026 16:05:32
+
+[INFO] [Emailer] Email sent: a.reyes@orthofreyph.org | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:35
+
+[INFO] Attachment - TID: 30055041 | File's: 0 ─ 03-09-2026 16:05:35
+
+[INFO] [Emailer] Email sent: lorejaschristelfaith@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:37
+
+[INFO] Attachment - TID: 30055011 | File's: 0 ─ 03-09-2026 16:05:37
+
+[INFO] [Emailer] Email sent: autospf2023@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:40
+
+[INFO] Attachment - TID: 30054968 | File's: 0 ─ 03-09-2026 16:05:40
+
+[INFO] [Emailer] Email sent: andrean.candeloza@dcscrubsph.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:42
+
+[INFO] Attachment - TID: 30054928 | File's: 0 ─ 03-09-2026 16:05:42
+
+[INFO] [Emailer] Email sent: carlosdlim@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:45
+
+[INFO] Attachment - TID: 30054940 | File's: 0 ─ 03-09-2026 16:05:45
+
+[INFO] [Emailer] Email sent: primevalleybawc@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:47
+
+[INFO] Attachment - TID: 30055012 | File's: 0 ─ 03-09-2026 16:05:47
+
+[INFO] [Emailer] Email sent: richardko426@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:49
+
+[INFO] Attachment - TID: 30054849 | File's: 0 ─ 03-09-2026 16:05:49
+
+[INFO] [Emailer] Email sent: strongholdfasteners@yahoo.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:52
+
+[INFO] Attachment - TID: 30055134 | File's: 0 ─ 03-09-2026 16:05:52
+
+[INFO] [Emailer] Email sent: a.reyes@orthofreyph.org | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:54
+
+[INFO] Attachment - TID: 30055042 | File's: 0 ─ 03-09-2026 16:05:54
+
+[INFO] [Emailer] Email sent: a.reyes@orthofreyph.org | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:05:57
+
+[INFO] Attachment - TID: 30055040 | File's: 0 ─ 03-09-2026 16:05:57
+
+[INFO] [Emailer] Email sent: natnatanauan@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:00
+
+[INFO] Attachment - TID: 30054850 | File's: 0 ─ 03-09-2026 16:06:00
+
+[INFO] [Emailer] Email sent: coffeechronicles2020@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:03
+
+[INFO] Attachment - TID: 30054975 | File's: 0 ─ 03-09-2026 16:06:03
+
+[INFO] [Emailer] Email sent: pamelapayuran8@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:05
+
+[INFO] Attachment - TID: 30055024 | File's: 0 ─ 03-09-2026 16:06:05
+
+[INFO] [Emailer] Email sent: sb143441@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:08
+
+[INFO] Attachment - TID: 30055065 | File's: 0 ─ 03-09-2026 16:06:08
+
+[INFO] [Emailer] Email sent: premierpetsph@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:11
+
+[INFO] Attachment - TID: 30055026 | File's: 0 ─ 03-09-2026 16:06:11
+
+[INFO] [Emailer] Email sent: kmsiasoyco@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:14
+
+[INFO] Attachment - TID: 30055131 | File's: 0 ─ 03-09-2026 16:06:14
+
+[INFO] [Emailer] Email sent: 3693autodetailing@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:17
+
+[INFO] Attachment - TID: 30055027 | File's: 0 ─ 03-09-2026 16:06:17
+
+[INFO] [Emailer] Email sent: Nemiaokabe04@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:19
+
+[INFO] Attachment - TID: 30055132 | File's: 0 ─ 03-09-2026 16:06:19
+
+[INFO] [Emailer] Email sent: anneyab3@gmail.com | Reminder: POS Terminal Rental Due in 2 Months ─ 03-09-2026 16:06:22
+
+[INFO] Attachment - TID: 30055166 | File's: 0 ─ 03-09-2026 16:06:22
+
+[INFO] Initial Sending Emails Completed ─ 03-09-2026 16:06:22
+
+[INFO] Failed email check started at 16:07:22 ─ 03-09-2026 16:07:22
+
+[INFO] [Emailer] Bounce check: [5] bounce(s) detected. ─ 03-09-2026 16:07:30
+
+[ERROR] Failed sent → ID: 31 / TID: 30054932 | Attempt 1/3 | Reason: Invalid Email ─ 03-09-2026 16:07:30
+
+[ERROR] Failed sent → ID: 40 / TID: 30055025 | Attempt 1/3 | Reason: Invalid Email ─ 03-09-2026 16:07:31
+
+[ERROR] Failed sent → ID: 1024 / TID: 30054997 | Attempt 1/3 | Reason: Mailbox Full ─ 03-09-2026 16:07:31
+
+[ERROR] Failed sent → ID: 92 / TID: 30055198 | Attempt 1/3 | Reason: Mailbox Full ─ 03-09-2026 16:07:31
+
+[ERROR] Failed sent → ID: 77 / TID: 30054975 | Attempt 1/3 | Reason: Invalid Email ─ 03-09-2026 16:07:31
+
+[INFO] Bounce email checking completed. ─ 03-09-2026 16:07:31
+
+[INFO] Failed email check started at 16:08:31 ─ 03-09-2026 16:08:31
+
+[INFO] [Emailer] Bounce check: [1] bounce(s) detected. ─ 03-09-2026 16:08:34
+
+[ERROR] Failed sent → ID: 31 / TID: 30054932 | Attempt 2/3 | Reason: Invalid Email ─ 03-09-2026 16:08:34
+
+[INFO] Bounce email checking completed. ─ 03-09-2026 16:08:34
+
+[INFO] Failed email check started at 16:09:34 ─ 03-09-2026 16:09:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:09:38
+
+[INFO] Failed email check started at 16:10:38 ─ 03-09-2026 16:10:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:10:41
+
+[INFO] Failed email check started at 16:11:41 ─ 03-09-2026 16:11:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:11:44
+
+[INFO] Failed email check started at 16:12:45 ─ 03-09-2026 16:12:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:12:48
+
+[INFO] Failed email check started at 16:13:48 ─ 03-09-2026 16:13:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:13:51
+
+[INFO] Failed email check started at 16:14:51 ─ 03-09-2026 16:14:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:14:54
+
+[INFO] Failed email check started at 16:15:54 ─ 03-09-2026 16:15:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:15:58
+
+[INFO] Failed email check started at 16:16:58 ─ 03-09-2026 16:16:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:17:02
+
+[INFO] Failed email check started at 16:18:02 ─ 03-09-2026 16:18:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:18:06
+
+[INFO] Failed email check started at 16:19:06 ─ 03-09-2026 16:19:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:19:09
+
+[INFO] Failed email check started at 16:20:09 ─ 03-09-2026 16:20:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:20:13
+
+[INFO] Failed email check started at 16:21:13 ─ 03-09-2026 16:21:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:21:16
+
+[INFO] Failed email check started at 16:22:16 ─ 03-09-2026 16:22:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:22:20
+
+[INFO] Failed email check started at 16:23:20 ─ 03-09-2026 16:23:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:23:23
+
+[INFO] Failed email check started at 16:24:23 ─ 03-09-2026 16:24:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:24:27
+
+[INFO] Failed email check started at 16:25:27 ─ 03-09-2026 16:25:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:25:30
+
+[INFO] Failed email check started at 16:26:30 ─ 03-09-2026 16:26:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:26:33
+
+[INFO] Failed email check started at 16:27:33 ─ 03-09-2026 16:27:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:27:37
+
+[INFO] Failed email check started at 16:28:37 ─ 03-09-2026 16:28:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:28:40
+
+[INFO] Failed email check started at 16:29:40 ─ 03-09-2026 16:29:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:29:44
+
+[INFO] Failed email check started at 16:30:44 ─ 03-09-2026 16:30:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:30:48
+
+[INFO] Failed email check started at 16:31:48 ─ 03-09-2026 16:31:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:31:52
+
+[INFO] Failed email check started at 16:32:52 ─ 03-09-2026 16:32:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:32:56
+
+[INFO] Failed email check started at 16:33:56 ─ 03-09-2026 16:33:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:33:59
+
+[INFO] Failed email check started at 16:34:59 ─ 03-09-2026 16:34:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:35:03
+
+[INFO] Failed email check started at 16:36:04 ─ 03-09-2026 16:36:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:36:07
+
+[INFO] Failed email check started at 16:37:07 ─ 03-09-2026 16:37:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:37:10
+
+[INFO] Failed email check started at 16:38:10 ─ 03-09-2026 16:38:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:38:13
+
+[INFO] Failed email check started at 16:39:13 ─ 03-09-2026 16:39:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:39:16
+
+[INFO] Failed email check started at 16:40:16 ─ 03-09-2026 16:40:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:40:19
+
+[INFO] Failed email check started at 16:41:19 ─ 03-09-2026 16:41:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:41:22
+
+[INFO] Failed email check started at 16:42:22 ─ 03-09-2026 16:42:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:42:26
+
+[INFO] Failed email check started at 16:43:26 ─ 03-09-2026 16:43:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:43:29
+
+[INFO] Failed email check started at 16:44:29 ─ 03-09-2026 16:44:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:44:32
+
+[INFO] Failed email check started at 16:45:32 ─ 03-09-2026 16:45:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:45:36
+
+[INFO] Failed email check started at 16:46:36 ─ 03-09-2026 16:46:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:46:39
+
+[INFO] Failed email check started at 16:47:39 ─ 03-09-2026 16:47:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:47:42
+
+[INFO] Failed email check started at 16:48:42 ─ 03-09-2026 16:48:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:48:46
+
+[INFO] Failed email check started at 16:49:46 ─ 03-09-2026 16:49:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:49:50
+
+[INFO] Failed email check started at 16:50:50 ─ 03-09-2026 16:50:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:50:56
+
+[INFO] Failed email check started at 16:51:56 ─ 03-09-2026 16:51:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:52:00
+
+[INFO] Failed email check started at 16:53:00 ─ 03-09-2026 16:53:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:53:04
+
+[INFO] Failed email check started at 16:54:04 ─ 03-09-2026 16:54:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:54:07
+
+[INFO] Failed email check started at 16:55:07 ─ 03-09-2026 16:55:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:55:11
+
+[INFO] Failed email check started at 16:56:11 ─ 03-09-2026 16:56:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:56:14
+
+[INFO] Failed email check started at 16:57:14 ─ 03-09-2026 16:57:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:57:17
+
+[INFO] Failed email check started at 16:58:17 ─ 03-09-2026 16:58:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:58:20
+
+[INFO] Failed email check started at 16:59:20 ─ 03-09-2026 16:59:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 16:59:23
+
+[INFO] Failed email check started at 17:00:23 ─ 03-09-2026 17:00:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:00:27
+
+[INFO] Failed email check started at 17:01:27 ─ 03-09-2026 17:01:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:01:30
+
+[INFO] Failed email check started at 17:02:30 ─ 03-09-2026 17:02:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:02:35
+
+[INFO] Failed email check started at 17:03:35 ─ 03-09-2026 17:03:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:03:39
+
+[INFO] Failed email check started at 17:04:39 ─ 03-09-2026 17:04:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:04:43
+
+[INFO] Failed email check started at 17:05:43 ─ 03-09-2026 17:05:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:05:47
+
+[INFO] Failed email check started at 17:06:47 ─ 03-09-2026 17:06:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:06:50
+
+[INFO] Failed email check started at 17:07:50 ─ 03-09-2026 17:07:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:07:53
+
+[INFO] Failed email check started at 17:08:53 ─ 03-09-2026 17:08:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:08:56
+
+[INFO] Failed email check started at 17:09:56 ─ 03-09-2026 17:09:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:10:00
+
+[INFO] Failed email check started at 17:11:00 ─ 03-09-2026 17:11:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:11:04
+
+[INFO] Failed email check started at 17:12:04 ─ 03-09-2026 17:12:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:12:08
+
+[INFO] Failed email check started at 17:13:08 ─ 03-09-2026 17:13:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:13:11
+
+[INFO] Failed email check started at 17:14:11 ─ 03-09-2026 17:14:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:14:14
+
+[INFO] Failed email check started at 17:15:14 ─ 03-09-2026 17:15:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:15:18
+
+[INFO] Failed email check started at 17:16:18 ─ 03-09-2026 17:16:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:16:21
+
+[INFO] Failed email check started at 17:17:21 ─ 03-09-2026 17:17:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:17:25
+
+[INFO] Failed email check started at 17:18:25 ─ 03-09-2026 17:18:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:18:30
+
+[INFO] Failed email check started at 17:19:30 ─ 03-09-2026 17:19:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:19:34
+
+[INFO] Failed email check started at 17:20:34 ─ 03-09-2026 17:20:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:20:38
+
+[INFO] Failed email check started at 17:21:38 ─ 03-09-2026 17:21:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:21:41
+
+[INFO] Failed email check started at 17:22:41 ─ 03-09-2026 17:22:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:22:44
+
+[INFO] Failed email check started at 17:23:44 ─ 03-09-2026 17:23:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:23:47
+
+[INFO] Failed email check started at 17:24:47 ─ 03-09-2026 17:24:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:24:51
+
+[INFO] Failed email check started at 17:25:51 ─ 03-09-2026 17:25:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:25:54
+
+[INFO] Failed email check started at 17:26:54 ─ 03-09-2026 17:26:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:27:01
+
+[INFO] Failed email check started at 17:28:01 ─ 03-09-2026 17:28:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:28:05
+
+[INFO] Failed email check started at 17:29:05 ─ 03-09-2026 17:29:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:29:09
+
+[INFO] Failed email check started at 17:30:09 ─ 03-09-2026 17:30:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:30:12
+
+[INFO] Failed email check started at 17:31:12 ─ 03-09-2026 17:31:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:31:15
+
+[INFO] Failed email check started at 17:32:16 ─ 03-09-2026 17:32:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:32:19
+
+[INFO] Failed email check started at 17:33:19 ─ 03-09-2026 17:33:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:33:22
+
+[INFO] Failed email check started at 17:34:22 ─ 03-09-2026 17:34:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:34:26
+
+[INFO] Failed email check started at 17:35:26 ─ 03-09-2026 17:35:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:35:29
+
+[INFO] Failed email check started at 17:36:29 ─ 03-09-2026 17:36:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:36:32
+
+[INFO] Failed email check started at 17:37:32 ─ 03-09-2026 17:37:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:37:36
+
+[INFO] Failed email check started at 17:38:36 ─ 03-09-2026 17:38:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:38:39
+
+[INFO] Failed email check started at 17:39:39 ─ 03-09-2026 17:39:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:39:42
+
+[INFO] Failed email check started at 17:40:42 ─ 03-09-2026 17:40:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:40:45
+
+[INFO] Failed email check started at 17:41:45 ─ 03-09-2026 17:41:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:41:48
+
+[INFO] Failed email check started at 17:42:48 ─ 03-09-2026 17:42:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:42:51
+
+[INFO] Failed email check started at 17:43:51 ─ 03-09-2026 17:43:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:43:55
+
+[INFO] Failed email check started at 17:44:55 ─ 03-09-2026 17:44:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:44:59
+
+[INFO] Failed email check started at 17:45:59 ─ 03-09-2026 17:45:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:46:02
+
+[INFO] Failed email check started at 17:47:03 ─ 03-09-2026 17:47:03
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:47:07
+
+[INFO] Failed email check started at 17:48:07 ─ 03-09-2026 17:48:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:48:10
+
+[INFO] Failed email check started at 17:49:10 ─ 03-09-2026 17:49:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:49:15
+
+[INFO] Failed email check started at 17:50:15 ─ 03-09-2026 17:50:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:50:19
+
+[INFO] Failed email check started at 17:51:19 ─ 03-09-2026 17:51:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:51:22
+
+[INFO] Failed email check started at 17:52:22 ─ 03-09-2026 17:52:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:52:25
+
+[INFO] Failed email check started at 17:53:25 ─ 03-09-2026 17:53:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:53:28
+
+[INFO] Failed email check started at 17:54:28 ─ 03-09-2026 17:54:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:54:31
+
+[INFO] Failed email check started at 17:55:31 ─ 03-09-2026 17:55:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:55:35
+
+[INFO] Failed email check started at 17:56:35 ─ 03-09-2026 17:56:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:56:38
+
+[INFO] Failed email check started at 17:57:38 ─ 03-09-2026 17:57:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:57:42
+
+[INFO] Failed email check started at 17:58:42 ─ 03-09-2026 17:58:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:58:46
+
+[INFO] Failed email check started at 17:59:46 ─ 03-09-2026 17:59:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 17:59:50
+
+[INFO] Scheduled Report sending started ... ─ 03-09-2026 18:00:00
+
+[INFO] Email report created successfully. ─ 03-09-2026 18:00:01
+
+[INFO] [Emailer] Email sent: GailMCredo@castech.asia | Email Delivery Notification ─ 03-09-2026 18:00:05
+
+[INFO] Email report sent successfully. ─ 03-09-2026 18:00:05
+
+[INFO] Failed email check started at 18:00:50 ─ 03-09-2026 18:00:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:00:53
+
+[INFO] Failed email check started at 18:01:53 ─ 03-09-2026 18:01:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:01:57
+
+[INFO] Failed email check started at 18:02:57 ─ 03-09-2026 18:02:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:03:01
+
+[INFO] Failed email check started at 18:04:01 ─ 03-09-2026 18:04:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:04:04
+
+[INFO] Failed email check started at 18:05:04 ─ 03-09-2026 18:05:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:05:07
+
+[INFO] Failed email check started at 18:06:07 ─ 03-09-2026 18:06:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:06:17
+
+[INFO] Failed email check started at 18:07:17 ─ 03-09-2026 18:07:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:07:20
+
+[INFO] Failed email check started at 18:08:20 ─ 03-09-2026 18:08:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:08:25
+
+[INFO] Failed email check started at 18:09:25 ─ 03-09-2026 18:09:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:09:28
+
+[INFO] Failed email check started at 18:10:28 ─ 03-09-2026 18:10:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:10:31
+
+[INFO] Failed email check started at 18:11:31 ─ 03-09-2026 18:11:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:11:34
+
+[INFO] Failed email check started at 18:12:34 ─ 03-09-2026 18:12:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:12:37
+
+[INFO] Failed email check started at 18:13:37 ─ 03-09-2026 18:13:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:13:41
+
+[INFO] Failed email check started at 18:14:41 ─ 03-09-2026 18:14:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:14:45
+
+[INFO] Failed email check started at 18:15:45 ─ 03-09-2026 18:15:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:15:48
+
+[INFO] Failed email check started at 18:16:48 ─ 03-09-2026 18:16:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:16:51
+
+[INFO] Failed email check started at 18:17:51 ─ 03-09-2026 18:17:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:17:54
+
+[INFO] Failed email check started at 18:18:54 ─ 03-09-2026 18:18:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:18:57
+
+[INFO] Failed email check started at 18:19:57 ─ 03-09-2026 18:19:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:20:00
+
+[INFO] Failed email check started at 18:21:00 ─ 03-09-2026 18:21:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:21:04
+
+[INFO] Failed email check started at 18:22:04 ─ 03-09-2026 18:22:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:22:07
+
+[INFO] Failed email check started at 18:23:07 ─ 03-09-2026 18:23:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:23:10
+
+[INFO] Failed email check started at 18:24:10 ─ 03-09-2026 18:24:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:24:14
+
+[INFO] Failed email check started at 18:25:14 ─ 03-09-2026 18:25:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:25:17
+
+[INFO] Failed email check started at 18:26:17 ─ 03-09-2026 18:26:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:26:20
+
+[INFO] Failed email check started at 18:27:20 ─ 03-09-2026 18:27:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:27:25
+
+[INFO] Failed email check started at 18:28:25 ─ 03-09-2026 18:28:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:28:28
+
+[INFO] Failed email check started at 18:29:28 ─ 03-09-2026 18:29:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:29:40
+
+[INFO] Failed email check started at 18:30:40 ─ 03-09-2026 18:30:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:30:43
+
+[INFO] Failed email check started at 18:31:43 ─ 03-09-2026 18:31:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:31:46
+
+[INFO] Failed email check started at 18:32:46 ─ 03-09-2026 18:32:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:32:49
+
+[INFO] Failed email check started at 18:33:49 ─ 03-09-2026 18:33:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:33:53
+
+[INFO] Failed email check started at 18:34:53 ─ 03-09-2026 18:34:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:34:56
+
+[INFO] Failed email check started at 18:35:56 ─ 03-09-2026 18:35:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:36:00
+
+[INFO] Failed email check started at 18:37:00 ─ 03-09-2026 18:37:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:37:03
+
+[INFO] Failed email check started at 18:38:03 ─ 03-09-2026 18:38:03
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:38:08
+
+[INFO] Failed email check started at 18:39:08 ─ 03-09-2026 18:39:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:39:12
+
+[INFO] Failed email check started at 18:40:12 ─ 03-09-2026 18:40:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:40:19
+
+[INFO] Failed email check started at 18:41:19 ─ 03-09-2026 18:41:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:41:22
+
+[INFO] Failed email check started at 18:42:22 ─ 03-09-2026 18:42:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:42:26
+
+[INFO] Failed email check started at 18:43:26 ─ 03-09-2026 18:43:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:43:29
+
+[INFO] Failed email check started at 18:44:29 ─ 03-09-2026 18:44:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:44:32
+
+[INFO] Failed email check started at 18:45:32 ─ 03-09-2026 18:45:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:45:37
+
+[INFO] Failed email check started at 18:46:37 ─ 03-09-2026 18:46:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:46:40
+
+[INFO] Failed email check started at 18:47:40 ─ 03-09-2026 18:47:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:47:44
+
+[INFO] Failed email check started at 18:48:44 ─ 03-09-2026 18:48:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:48:48
+
+[INFO] Failed email check started at 18:49:48 ─ 03-09-2026 18:49:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:49:51
+
+[INFO] Failed email check started at 18:50:51 ─ 03-09-2026 18:50:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:50:54
+
+[INFO] Failed email check started at 18:51:54 ─ 03-09-2026 18:51:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:52:01
+
+[INFO] Failed email check started at 18:53:01 ─ 03-09-2026 18:53:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:53:05
+
+[INFO] Failed email check started at 18:54:05 ─ 03-09-2026 18:54:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:54:08
+
+[INFO] Failed email check started at 18:55:08 ─ 03-09-2026 18:55:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:55:13
+
+[INFO] Failed email check started at 18:56:13 ─ 03-09-2026 18:56:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:56:16
+
+[INFO] Failed email check started at 18:57:16 ─ 03-09-2026 18:57:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:57:20
+
+[INFO] Failed email check started at 18:58:20 ─ 03-09-2026 18:58:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:58:23
+
+[INFO] Failed email check started at 18:59:23 ─ 03-09-2026 18:59:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 18:59:27
+
+[INFO] Failed email check started at 19:00:27 ─ 03-09-2026 19:00:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:00:30
+
+[INFO] Failed email check started at 19:01:30 ─ 03-09-2026 19:01:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:01:34
+
+[INFO] Failed email check started at 19:02:34 ─ 03-09-2026 19:02:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:02:39
+
+[INFO] Failed email check started at 19:03:39 ─ 03-09-2026 19:03:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:03:42
+
+[INFO] Failed email check started at 19:04:42 ─ 03-09-2026 19:04:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:04:46
+
+[INFO] Failed email check started at 19:05:46 ─ 03-09-2026 19:05:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:05:49
+
+[INFO] Failed email check started at 19:06:49 ─ 03-09-2026 19:06:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:06:54
+
+[INFO] Failed email check started at 19:07:54 ─ 03-09-2026 19:07:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:08:04
+
+[INFO] Failed email check started at 19:09:04 ─ 03-09-2026 19:09:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:09:08
+
+[INFO] Failed email check started at 19:10:08 ─ 03-09-2026 19:10:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:10:11
+
+[INFO] Failed email check started at 19:11:11 ─ 03-09-2026 19:11:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:11:14
+
+[INFO] Failed email check started at 19:12:14 ─ 03-09-2026 19:12:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:12:19
+
+[INFO] Failed email check started at 19:13:19 ─ 03-09-2026 19:13:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:13:23
+
+[INFO] Failed email check started at 19:14:23 ─ 03-09-2026 19:14:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:14:26
+
+[INFO] Failed email check started at 19:15:26 ─ 03-09-2026 19:15:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:15:29
+
+[INFO] Failed email check started at 19:16:29 ─ 03-09-2026 19:16:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:16:32
+
+[INFO] Failed email check started at 19:17:32 ─ 03-09-2026 19:17:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:17:35
+
+[INFO] Failed email check started at 19:18:35 ─ 03-09-2026 19:18:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:18:38
+
+[INFO] Failed email check started at 19:19:38 ─ 03-09-2026 19:19:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:19:42
+
+[INFO] Failed email check started at 19:20:42 ─ 03-09-2026 19:20:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:20:46
+
+[INFO] Failed email check started at 19:21:46 ─ 03-09-2026 19:21:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:21:50
+
+[INFO] Failed email check started at 19:22:50 ─ 03-09-2026 19:22:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:22:53
+
+[INFO] Failed email check started at 19:23:53 ─ 03-09-2026 19:23:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:23:57
+
+[INFO] Failed email check started at 19:24:57 ─ 03-09-2026 19:24:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:25:00
+
+[INFO] Failed email check started at 19:26:00 ─ 03-09-2026 19:26:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:26:04
+
+[INFO] Failed email check started at 19:27:04 ─ 03-09-2026 19:27:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:27:07
+
+[INFO] Failed email check started at 19:28:07 ─ 03-09-2026 19:28:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:28:10
+
+[INFO] Failed email check started at 19:29:10 ─ 03-09-2026 19:29:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:29:13
+
+[INFO] Failed email check started at 19:30:13 ─ 03-09-2026 19:30:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:30:17
+
+[INFO] Failed email check started at 19:31:17 ─ 03-09-2026 19:31:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:31:30
+
+[INFO] Failed email check started at 19:32:30 ─ 03-09-2026 19:32:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:32:33
+
+[INFO] Failed email check started at 19:33:33 ─ 03-09-2026 19:33:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:33:43
+
+[INFO] Failed email check started at 19:34:44 ─ 03-09-2026 19:34:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:34:47
+
+[INFO] Failed email check started at 19:35:47 ─ 03-09-2026 19:35:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:35:50
+
+[INFO] Failed email check started at 19:36:50 ─ 03-09-2026 19:36:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:36:53
+
+[INFO] Failed email check started at 19:37:53 ─ 03-09-2026 19:37:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:37:57
+
+[INFO] Failed email check started at 19:38:57 ─ 03-09-2026 19:38:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:39:00
+
+[INFO] Failed email check started at 19:40:00 ─ 03-09-2026 19:40:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:40:04
+
+[INFO] Failed email check started at 19:41:04 ─ 03-09-2026 19:41:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:41:07
+
+[INFO] Failed email check started at 19:42:07 ─ 03-09-2026 19:42:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:42:10
+
+[INFO] Failed email check started at 19:43:10 ─ 03-09-2026 19:43:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:43:13
+
+[INFO] Failed email check started at 19:44:13 ─ 03-09-2026 19:44:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:44:16
+
+[INFO] Failed email check started at 19:45:16 ─ 03-09-2026 19:45:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:45:24
+
+[INFO] Failed email check started at 19:46:24 ─ 03-09-2026 19:46:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:46:27
+
+[INFO] Failed email check started at 19:47:27 ─ 03-09-2026 19:47:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:47:30
+
+[INFO] Failed email check started at 19:48:30 ─ 03-09-2026 19:48:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:48:34
+
+[INFO] Failed email check started at 19:49:34 ─ 03-09-2026 19:49:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:49:38
+
+[INFO] Failed email check started at 19:50:38 ─ 03-09-2026 19:50:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:50:41
+
+[INFO] Failed email check started at 19:51:41 ─ 03-09-2026 19:51:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:51:44
+
+[INFO] Failed email check started at 19:52:44 ─ 03-09-2026 19:52:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:52:48
+
+[INFO] Failed email check started at 19:53:48 ─ 03-09-2026 19:53:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:53:53
+
+[INFO] Failed email check started at 19:54:53 ─ 03-09-2026 19:54:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:54:58
+
+[INFO] Failed email check started at 19:55:58 ─ 03-09-2026 19:55:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:56:01
+
+[INFO] Failed email check started at 19:57:01 ─ 03-09-2026 19:57:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:57:04
+
+[INFO] Failed email check started at 19:58:04 ─ 03-09-2026 19:58:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:58:07
+
+[INFO] Failed email check started at 19:59:07 ─ 03-09-2026 19:59:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 19:59:10
+
+[INFO] Failed email check started at 20:00:10 ─ 03-09-2026 20:00:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:00:14
+
+[INFO] Failed email check started at 20:01:14 ─ 03-09-2026 20:01:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:01:17
+
+[INFO] Failed email check started at 20:02:17 ─ 03-09-2026 20:02:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:02:21
+
+[INFO] Failed email check started at 20:03:21 ─ 03-09-2026 20:03:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:03:24
+
+[INFO] Failed email check started at 20:04:24 ─ 03-09-2026 20:04:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:04:27
+
+[INFO] Failed email check started at 20:05:27 ─ 03-09-2026 20:05:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:05:31
+
+[INFO] Failed email check started at 20:06:31 ─ 03-09-2026 20:06:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:06:35
+
+[INFO] Failed email check started at 20:07:35 ─ 03-09-2026 20:07:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:07:40
+
+[INFO] Failed email check started at 20:08:40 ─ 03-09-2026 20:08:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:08:43
+
+[INFO] Failed email check started at 20:09:43 ─ 03-09-2026 20:09:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:09:47
+
+[INFO] Failed email check started at 20:10:47 ─ 03-09-2026 20:10:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:10:50
+
+[INFO] Failed email check started at 20:11:50 ─ 03-09-2026 20:11:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:11:55
+
+[INFO] Failed email check started at 20:12:55 ─ 03-09-2026 20:12:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:12:58
+
+[INFO] Failed email check started at 20:13:58 ─ 03-09-2026 20:13:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:14:02
+
+[INFO] Failed email check started at 20:15:02 ─ 03-09-2026 20:15:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:15:06
+
+[INFO] Failed email check started at 20:16:06 ─ 03-09-2026 20:16:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:16:10
+
+[INFO] Failed email check started at 20:17:10 ─ 03-09-2026 20:17:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:17:13
+
+[INFO] Failed email check started at 20:18:13 ─ 03-09-2026 20:18:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:18:18
+
+[INFO] Failed email check started at 20:19:18 ─ 03-09-2026 20:19:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:19:23
+
+[INFO] Failed email check started at 20:20:23 ─ 03-09-2026 20:20:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:20:26
+
+[INFO] Failed email check started at 20:21:26 ─ 03-09-2026 20:21:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:21:29
+
+[INFO] Failed email check started at 20:22:29 ─ 03-09-2026 20:22:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:22:34
+
+[INFO] Failed email check started at 20:23:34 ─ 03-09-2026 20:23:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:23:37
+
+[INFO] Failed email check started at 20:24:37 ─ 03-09-2026 20:24:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:24:40
+
+[INFO] Failed email check started at 20:25:40 ─ 03-09-2026 20:25:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:25:47
+
+[INFO] Failed email check started at 20:26:47 ─ 03-09-2026 20:26:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:26:50
+
+[INFO] Failed email check started at 20:27:50 ─ 03-09-2026 20:27:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:27:55
+
+[INFO] Failed email check started at 20:28:55 ─ 03-09-2026 20:28:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:28:59
+
+[INFO] Failed email check started at 20:29:59 ─ 03-09-2026 20:29:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:30:11
+
+[INFO] Failed email check started at 20:31:11 ─ 03-09-2026 20:31:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:31:20
+
+[INFO] Failed email check started at 20:32:20 ─ 03-09-2026 20:32:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:32:24
+
+[INFO] Failed email check started at 20:33:24 ─ 03-09-2026 20:33:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:33:27
+
+[INFO] Failed email check started at 20:34:27 ─ 03-09-2026 20:34:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:34:30
+
+[INFO] Failed email check started at 20:35:30 ─ 03-09-2026 20:35:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:35:34
+
+[INFO] Failed email check started at 20:36:34 ─ 03-09-2026 20:36:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:36:37
+
+[INFO] Failed email check started at 20:37:37 ─ 03-09-2026 20:37:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:37:40
+
+[INFO] Failed email check started at 20:38:40 ─ 03-09-2026 20:38:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:38:43
+
+[INFO] Failed email check started at 20:39:43 ─ 03-09-2026 20:39:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:39:46
+
+[INFO] Failed email check started at 20:40:46 ─ 03-09-2026 20:40:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:40:49
+
+[INFO] Failed email check started at 20:41:49 ─ 03-09-2026 20:41:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:41:52
+
+[INFO] Failed email check started at 20:42:52 ─ 03-09-2026 20:42:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:42:56
+
+[INFO] Failed email check started at 20:43:56 ─ 03-09-2026 20:43:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:43:59
+
+[INFO] Failed email check started at 20:44:59 ─ 03-09-2026 20:44:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:45:02
+
+[INFO] Failed email check started at 20:46:02 ─ 03-09-2026 20:46:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:46:05
+
+[INFO] Failed email check started at 20:47:05 ─ 03-09-2026 20:47:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:47:08
+
+[INFO] Failed email check started at 20:48:08 ─ 03-09-2026 20:48:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:48:12
+
+[INFO] Failed email check started at 20:49:12 ─ 03-09-2026 20:49:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:49:15
+
+[INFO] Failed email check started at 20:50:15 ─ 03-09-2026 20:50:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:50:18
+
+[INFO] Failed email check started at 20:51:18 ─ 03-09-2026 20:51:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:51:21
+
+[INFO] Failed email check started at 20:52:21 ─ 03-09-2026 20:52:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:52:24
+
+[INFO] Failed email check started at 20:53:24 ─ 03-09-2026 20:53:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:53:28
+
+[INFO] Failed email check started at 20:54:28 ─ 03-09-2026 20:54:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:54:32
+
+[INFO] Failed email check started at 20:55:32 ─ 03-09-2026 20:55:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:55:36
+
+[INFO] Failed email check started at 20:56:36 ─ 03-09-2026 20:56:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:56:39
+
+[INFO] Failed email check started at 20:57:39 ─ 03-09-2026 20:57:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:57:42
+
+[INFO] Failed email check started at 20:58:42 ─ 03-09-2026 20:58:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:58:46
+
+[INFO] Failed email check started at 20:59:46 ─ 03-09-2026 20:59:46
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 20:59:49
+
+[INFO] Failed email check started at 21:00:49 ─ 03-09-2026 21:00:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:00:52
+
+[INFO] Failed email check started at 21:01:52 ─ 03-09-2026 21:01:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:01:55
+
+[INFO] Failed email check started at 21:02:55 ─ 03-09-2026 21:02:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:02:58
+
+[INFO] Failed email check started at 21:03:59 ─ 03-09-2026 21:03:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:04:02
+
+[INFO] Failed email check started at 21:05:02 ─ 03-09-2026 21:05:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:05:05
+
+[INFO] Failed email check started at 21:06:05 ─ 03-09-2026 21:06:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:06:08
+
+[INFO] Failed email check started at 21:07:08 ─ 03-09-2026 21:07:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:07:11
+
+[INFO] Failed email check started at 21:08:11 ─ 03-09-2026 21:08:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:08:15
+
+[INFO] Failed email check started at 21:09:15 ─ 03-09-2026 21:09:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:09:18
+
+[INFO] Failed email check started at 21:10:18 ─ 03-09-2026 21:10:18
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:10:21
+
+[INFO] Failed email check started at 21:11:21 ─ 03-09-2026 21:11:21
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:11:24
+
+[INFO] Failed email check started at 21:12:24 ─ 03-09-2026 21:12:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:12:27
+
+[INFO] Failed email check started at 21:13:27 ─ 03-09-2026 21:13:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:13:31
+
+[INFO] Failed email check started at 21:14:31 ─ 03-09-2026 21:14:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:14:36
+
+[INFO] Failed email check started at 21:15:36 ─ 03-09-2026 21:15:36
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:15:40
+
+[INFO] Failed email check started at 21:16:40 ─ 03-09-2026 21:16:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:16:43
+
+[INFO] Failed email check started at 21:17:43 ─ 03-09-2026 21:17:43
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:17:47
+
+[INFO] Failed email check started at 21:18:47 ─ 03-09-2026 21:18:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:18:53
+
+[INFO] Failed email check started at 21:19:53 ─ 03-09-2026 21:19:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:19:56
+
+[INFO] Failed email check started at 21:20:56 ─ 03-09-2026 21:20:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:21:00
+
+[INFO] Failed email check started at 21:22:00 ─ 03-09-2026 21:22:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:22:03
+
+[INFO] Failed email check started at 21:23:03 ─ 03-09-2026 21:23:03
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:23:06
+
+[INFO] Failed email check started at 21:24:06 ─ 03-09-2026 21:24:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:24:10
+
+[INFO] Failed email check started at 21:25:10 ─ 03-09-2026 21:25:10
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:25:13
+
+[INFO] Failed email check started at 21:26:13 ─ 03-09-2026 21:26:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:26:17
+
+[INFO] Failed email check started at 21:27:17 ─ 03-09-2026 21:27:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:27:20
+
+[INFO] Failed email check started at 21:28:20 ─ 03-09-2026 21:28:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:28:24
+
+[INFO] Failed email check started at 21:29:24 ─ 03-09-2026 21:29:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:29:27
+
+[INFO] Failed email check started at 21:30:27 ─ 03-09-2026 21:30:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:30:30
+
+[INFO] Failed email check started at 21:31:30 ─ 03-09-2026 21:31:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:31:34
+
+[INFO] Failed email check started at 21:32:34 ─ 03-09-2026 21:32:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:32:38
+
+[INFO] Failed email check started at 21:33:38 ─ 03-09-2026 21:33:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:33:41
+
+[INFO] Failed email check started at 21:34:41 ─ 03-09-2026 21:34:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:34:45
+
+[INFO] Failed email check started at 21:35:45 ─ 03-09-2026 21:35:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:35:48
+
+[INFO] Failed email check started at 21:36:48 ─ 03-09-2026 21:36:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:36:53
+
+[INFO] Failed email check started at 21:37:53 ─ 03-09-2026 21:37:53
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:37:57
+
+[INFO] Failed email check started at 21:38:57 ─ 03-09-2026 21:38:57
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:39:00
+
+[INFO] Failed email check started at 21:40:00 ─ 03-09-2026 21:40:00
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:40:03
+
+[INFO] Failed email check started at 21:41:03 ─ 03-09-2026 21:41:03
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:41:06
+
+[INFO] Failed email check started at 21:42:06 ─ 03-09-2026 21:42:06
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:42:09
+
+[INFO] Failed email check started at 21:43:09 ─ 03-09-2026 21:43:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:43:13
+
+[INFO] Failed email check started at 21:44:13 ─ 03-09-2026 21:44:13
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:44:16
+
+[INFO] Failed email check started at 21:45:16 ─ 03-09-2026 21:45:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:45:20
+
+[INFO] Failed email check started at 21:46:20 ─ 03-09-2026 21:46:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:46:24
+
+[INFO] Failed email check started at 21:47:24 ─ 03-09-2026 21:47:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:47:27
+
+[INFO] Failed email check started at 21:48:27 ─ 03-09-2026 21:48:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:48:31
+
+[INFO] Failed email check started at 21:49:31 ─ 03-09-2026 21:49:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:49:34
+
+[INFO] Failed email check started at 21:50:34 ─ 03-09-2026 21:50:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:50:37
+
+[INFO] Failed email check started at 21:51:37 ─ 03-09-2026 21:51:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:51:41
+
+[INFO] Failed email check started at 21:52:41 ─ 03-09-2026 21:52:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:52:44
+
+[INFO] Failed email check started at 21:53:44 ─ 03-09-2026 21:53:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:53:47
+
+[INFO] Failed email check started at 21:54:47 ─ 03-09-2026 21:54:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:54:51
+
+[INFO] Failed email check started at 21:55:51 ─ 03-09-2026 21:55:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:55:54
+
+[INFO] Failed email check started at 21:56:54 ─ 03-09-2026 21:56:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:56:58
+
+[INFO] Failed email check started at 21:57:58 ─ 03-09-2026 21:57:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:58:01
+
+[INFO] Failed email check started at 21:59:01 ─ 03-09-2026 21:59:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 21:59:04
+
+[INFO] Failed email check started at 22:00:04 ─ 03-09-2026 22:00:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:00:08
+
+[INFO] Failed email check started at 22:01:08 ─ 03-09-2026 22:01:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:01:11
+
+[INFO] Failed email check started at 22:02:11 ─ 03-09-2026 22:02:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:02:15
+
+[INFO] Failed email check started at 22:03:15 ─ 03-09-2026 22:03:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:03:28
+
+[INFO] Failed email check started at 22:04:28 ─ 03-09-2026 22:04:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:04:33
+
+[INFO] Failed email check started at 22:05:33 ─ 03-09-2026 22:05:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:05:38
+
+[INFO] Failed email check started at 22:06:38 ─ 03-09-2026 22:06:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:06:42
+
+[INFO] Failed email check started at 22:07:42 ─ 03-09-2026 22:07:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:07:45
+
+[INFO] Failed email check started at 22:08:45 ─ 03-09-2026 22:08:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:08:49
+
+[INFO] Failed email check started at 22:09:49 ─ 03-09-2026 22:09:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:09:52
+
+[INFO] Failed email check started at 22:10:52 ─ 03-09-2026 22:10:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:10:55
+
+[INFO] Failed email check started at 22:11:55 ─ 03-09-2026 22:11:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:11:59
+
+[INFO] Failed email check started at 22:12:59 ─ 03-09-2026 22:12:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:13:02
+
+[INFO] Failed email check started at 22:14:02 ─ 03-09-2026 22:14:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:14:07
+
+[INFO] Failed email check started at 22:15:08 ─ 03-09-2026 22:15:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:15:11
+
+[INFO] Failed email check started at 22:16:11 ─ 03-09-2026 22:16:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:16:16
+
+[INFO] Failed email check started at 22:17:16 ─ 03-09-2026 22:17:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:17:19
+
+[INFO] Failed email check started at 22:18:19 ─ 03-09-2026 22:18:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:18:23
+
+[INFO] Failed email check started at 22:19:23 ─ 03-09-2026 22:19:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:19:26
+
+[INFO] Failed email check started at 22:20:26 ─ 03-09-2026 22:20:26
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:20:29
+
+[INFO] Failed email check started at 22:21:29 ─ 03-09-2026 22:21:29
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:21:32
+
+[INFO] Failed email check started at 22:22:32 ─ 03-09-2026 22:22:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:22:37
+
+[INFO] Failed email check started at 22:23:37 ─ 03-09-2026 22:23:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:23:40
+
+[INFO] Failed email check started at 22:24:40 ─ 03-09-2026 22:24:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:24:44
+
+[INFO] Failed email check started at 22:25:44 ─ 03-09-2026 22:25:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:25:47
+
+[INFO] Failed email check started at 22:26:47 ─ 03-09-2026 22:26:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:26:51
+
+[INFO] Failed email check started at 22:27:51 ─ 03-09-2026 22:27:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:27:55
+
+[INFO] Failed email check started at 22:28:55 ─ 03-09-2026 22:28:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:28:58
+
+[INFO] Failed email check started at 22:29:58 ─ 03-09-2026 22:29:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:30:01
+
+[INFO] Failed email check started at 22:31:01 ─ 03-09-2026 22:31:01
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:31:04
+
+[INFO] Failed email check started at 22:32:04 ─ 03-09-2026 22:32:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:32:07
+
+[INFO] Failed email check started at 22:33:07 ─ 03-09-2026 22:33:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:33:11
+
+[INFO] Failed email check started at 22:34:11 ─ 03-09-2026 22:34:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:34:24
+
+[INFO] Failed email check started at 22:35:24 ─ 03-09-2026 22:35:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:35:27
+
+[INFO] Failed email check started at 22:36:27 ─ 03-09-2026 22:36:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:36:30
+
+[INFO] Failed email check started at 22:37:30 ─ 03-09-2026 22:37:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:37:33
+
+[INFO] Failed email check started at 22:38:33 ─ 03-09-2026 22:38:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:38:37
+
+[INFO] Failed email check started at 22:39:37 ─ 03-09-2026 22:39:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:39:41
+
+[INFO] Failed email check started at 22:40:41 ─ 03-09-2026 22:40:41
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:40:44
+
+[INFO] Failed email check started at 22:41:44 ─ 03-09-2026 22:41:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:41:47
+
+[INFO] Failed email check started at 22:42:47 ─ 03-09-2026 22:42:47
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:42:50
+
+[INFO] Failed email check started at 22:43:50 ─ 03-09-2026 22:43:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:43:54
+
+[INFO] Failed email check started at 22:44:54 ─ 03-09-2026 22:44:54
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:44:58
+
+[INFO] Failed email check started at 22:45:58 ─ 03-09-2026 22:45:58
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:46:02
+
+[INFO] Failed email check started at 22:47:02 ─ 03-09-2026 22:47:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:47:05
+
+[INFO] Failed email check started at 22:48:05 ─ 03-09-2026 22:48:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:48:08
+
+[INFO] Failed email check started at 22:49:08 ─ 03-09-2026 22:49:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:49:12
+
+[INFO] Failed email check started at 22:50:12 ─ 03-09-2026 22:50:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:50:16
+
+[INFO] Failed email check started at 22:51:16 ─ 03-09-2026 22:51:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:51:20
+
+[INFO] Failed email check started at 22:52:20 ─ 03-09-2026 22:52:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:52:23
+
+[INFO] Failed email check started at 22:53:23 ─ 03-09-2026 22:53:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:53:27
+
+[INFO] Failed email check started at 22:54:27 ─ 03-09-2026 22:54:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:54:30
+
+[INFO] Failed email check started at 22:55:30 ─ 03-09-2026 22:55:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:55:34
+
+[INFO] Failed email check started at 22:56:34 ─ 03-09-2026 22:56:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:56:37
+
+[INFO] Failed email check started at 22:57:37 ─ 03-09-2026 22:57:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:57:40
+
+[INFO] Failed email check started at 22:58:40 ─ 03-09-2026 22:58:40
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:58:44
+
+[INFO] Failed email check started at 22:59:44 ─ 03-09-2026 22:59:44
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 22:59:49
+
+[INFO] Failed email check started at 23:00:49 ─ 03-09-2026 23:00:49
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:00:52
+
+[INFO] Failed email check started at 23:01:52 ─ 03-09-2026 23:01:52
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:01:56
+
+[INFO] Failed email check started at 23:02:56 ─ 03-09-2026 23:02:56
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:03:04
+
+[INFO] Failed email check started at 23:04:04 ─ 03-09-2026 23:04:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:04:09
+
+[INFO] Failed email check started at 23:05:09 ─ 03-09-2026 23:05:09
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:05:12
+
+[INFO] Failed email check started at 23:06:12 ─ 03-09-2026 23:06:12
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:06:16
+
+[INFO] Failed email check started at 23:07:16 ─ 03-09-2026 23:07:16
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:07:20
+
+[INFO] Failed email check started at 23:08:20 ─ 03-09-2026 23:08:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:08:23
+
+[INFO] Failed email check started at 23:09:23 ─ 03-09-2026 23:09:23
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:09:27
+
+[INFO] Failed email check started at 23:10:27 ─ 03-09-2026 23:10:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:10:30
+
+[INFO] Failed email check started at 23:11:30 ─ 03-09-2026 23:11:30
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:11:33
+
+[INFO] Failed email check started at 23:12:33 ─ 03-09-2026 23:12:33
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:12:37
+
+[INFO] Failed email check started at 23:13:37 ─ 03-09-2026 23:13:37
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:13:45
+
+[INFO] Failed email check started at 23:14:45 ─ 03-09-2026 23:14:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:14:48
+
+[INFO] Failed email check started at 23:15:48 ─ 03-09-2026 23:15:48
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:15:51
+
+[INFO] Failed email check started at 23:16:51 ─ 03-09-2026 23:16:51
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:16:55
+
+[INFO] Failed email check started at 23:17:55 ─ 03-09-2026 23:17:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:17:59
+
+[INFO] Failed email check started at 23:18:59 ─ 03-09-2026 23:18:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:19:02
+
+[INFO] Failed email check started at 23:20:02 ─ 03-09-2026 23:20:02
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:20:05
+
+[INFO] Failed email check started at 23:21:05 ─ 03-09-2026 23:21:05
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:21:08
+
+[INFO] Failed email check started at 23:22:08 ─ 03-09-2026 23:22:08
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:22:14
+
+[INFO] Failed email check started at 23:23:14 ─ 03-09-2026 23:23:14
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:23:17
+
+[INFO] Failed email check started at 23:24:17 ─ 03-09-2026 23:24:17
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:24:20
+
+[INFO] Failed email check started at 23:25:20 ─ 03-09-2026 23:25:20
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:25:24
+
+[INFO] Failed email check started at 23:26:24 ─ 03-09-2026 23:26:24
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:26:27
+
+[INFO] Failed email check started at 23:27:27 ─ 03-09-2026 23:27:27
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:27:31
+
+[INFO] Failed email check started at 23:28:31 ─ 03-09-2026 23:28:31
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:28:34
+
+[INFO] Failed email check started at 23:29:34 ─ 03-09-2026 23:29:34
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:29:39
+
+[INFO] Failed email check started at 23:30:39 ─ 03-09-2026 23:30:39
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:30:42
+
+[INFO] Failed email check started at 23:31:42 ─ 03-09-2026 23:31:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:31:45
+
+[INFO] Failed email check started at 23:32:45 ─ 03-09-2026 23:32:45
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:32:50
+
+[INFO] Failed email check started at 23:33:50 ─ 03-09-2026 23:33:50
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:33:55
+
+[INFO] Failed email check started at 23:34:55 ─ 03-09-2026 23:34:55
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:34:59
+
+[INFO] Failed email check started at 23:35:59 ─ 03-09-2026 23:35:59
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:36:04
+
+[INFO] Failed email check started at 23:37:04 ─ 03-09-2026 23:37:04
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:37:07
+
+[INFO] Failed email check started at 23:38:07 ─ 03-09-2026 23:38:07
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:38:11
+
+[INFO] Failed email check started at 23:39:11 ─ 03-09-2026 23:39:11
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:39:15
+
+[INFO] Failed email check started at 23:40:15 ─ 03-09-2026 23:40:15
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:40:19
+
+[INFO] Failed email check started at 23:41:19 ─ 03-09-2026 23:41:19
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:41:22
+
+[INFO] Failed email check started at 23:42:22 ─ 03-09-2026 23:42:22
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:42:25
+
+[INFO] Failed email check started at 23:43:25 ─ 03-09-2026 23:43:25
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:43:28
+
+[INFO] Failed email check started at 23:44:28 ─ 03-09-2026 23:44:28
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:44:32
+
+[INFO] Failed email check started at 23:45:32 ─ 03-09-2026 23:45:32
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:45:35
+
+[INFO] Failed email check started at 23:46:35 ─ 03-09-2026 23:46:35
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:46:38
+
+[INFO] Failed email check started at 23:47:38 ─ 03-09-2026 23:47:38
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:47:42
+
+[INFO] Failed email check started at 23:48:42 ─ 03-09-2026 23:48:42
+
+[INFO] [Emailer] Bounce check: [0] bounce(s) detected. ─ 03-09-2026 23:49:04
+
+[INFO] Start Clearing Logs ─ 03-09-2026 23:50:00
+

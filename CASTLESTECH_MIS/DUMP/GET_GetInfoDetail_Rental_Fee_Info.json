@@ -1,0 +1,19 @@
+Date/Time: 2026-04-22 16:30:49
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Rental Fee Info
+SearchValue: 6
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Rental Fee Info&p_SearchValue=6&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "6|GPRS WIRELESS/ANDROID|2000.00"
+    }
+  ]
+}

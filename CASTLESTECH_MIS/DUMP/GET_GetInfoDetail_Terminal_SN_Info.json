@@ -1,0 +1,19 @@
+Date/Time: 2026-04-23 17:54:02
+Method: GET
+StatementType: Search
+MaintenanceType: Get Info Detail
+SearchBy: Terminal SN Info
+SearchValue: 103
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Terminal SN Info&p_SearchValue=103&action=GetInfoDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Record found",
+  "recordcount": "1",
+  "data": [
+    {
+      "outParamValue": "103|3|19|3|7|INSTALLED|181251702851|S1F2-A|ANDROID|S1F2-A|CASTLES|2025-06-05|2025-06-23|PRODUCTION|APOLINARIO SAMALCA JR.|CITAS|PO-0101|CT202505-009R|10526028|ALLOCATED|704|740|2025-06-05|2025-06-23|2025-09-29|0|0|21|BPI|7|INSTALLED|2025-12-18 12:02:22|JAY L GUINARES|18|PRODUCTION"
+    }
+  ]
+}

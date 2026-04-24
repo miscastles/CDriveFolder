@@ -1,0 +1,15 @@
+Date/Time: 2026-04-23 17:54:06
+Method: GET
+StatementType: Search
+MaintenanceType: Get Count
+SearchBy: Action Made Counter
+SearchValue: 119|1|NEGATIVE
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Action Made Counter&p_SearchValue=119|1|NEGATIVE&action=ViewCount
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

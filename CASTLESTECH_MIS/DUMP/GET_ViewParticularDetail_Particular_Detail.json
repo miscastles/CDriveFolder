@@ -1,0 +1,51 @@
+Date/Time: 2026-04-22 14:32:38
+Method: GET
+StatementType: Search
+MaintenanceType: Particular Detail
+SearchBy: Particular Detail
+SearchValue: 697|0
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=Search&p_SearchBy=Particular Detail&p_SearchValue=697|0&action=ViewParticularDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "List of Particular Detail",
+  "recordcount": "1",
+  "data": [
+    {
+      "ParticularID": "697",
+      "ParticularTypeID": "3",
+      "ParticularDescription": "EMPLOYEE",
+      "Name": "AJ DIAZ-BPI",
+      "Code": "",
+      "Address": "BPI",
+      "Address2": "-",
+      "Address3": "-",
+      "Address4": "-",
+      "ContactPerson": "-",
+      "TelNo": "",
+      "Mobile": "1234567890",
+      "Fax": "",
+      "Email": "ajadiaz@bpi.com.ph",
+      "ContractTerms": "",
+      "RegionID": "90",
+      "RegionType": "4",
+      "Region": "METRO MANILA",
+      "Province": "MAKATI CITY",
+      "EmploymentStatus": "CONTRACTUAL",
+      "DepartmentID": "5",
+      "Department": "OPERATIONS",
+      "PositionID": "15",
+      "Position": "OPERATION SUPERVISOR",
+      "ComputerName": "",
+      "isActive": "1",
+      "isWorkArrangement": "0",
+      "isTimeSheet": "0",
+      "isAppVersion": "1",
+      "RentalType": "0",
+      "RentalTerms": "0",
+      "AccountNo": "",
+      "CustomerNo": ""
+    }
+  ]
+}

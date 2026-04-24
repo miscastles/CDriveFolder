@@ -1,0 +1,24 @@
+Date/Time: 2026-04-23 18:37:49
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Asset Type
+SearchValue: 
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=bpi&p_StatementType=View&p_SearchBy=Asset Type&p_SearchValue=&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Asset Type",
+  "recordcount": "2",
+  "data": [
+    {
+      "ID": "17",
+      "Description": "CASTLES SG"
+    },
+    {
+      "ID": "18",
+      "Description": "CITAS"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Date/Time: 2026-04-01 17:55:39
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update IR Info
+SearchValue: 511215|23467|2022-02-04|2022-02-04|91000233|00000000000#N/A|21|METROBANK|10.233.205.10|10.233.205.10|4.0 ANDROID CASH OUT|2139D3B09|CASHOUT|REGULAR|-|-|-|STEPHEN I. DUMILI|2026-04-01 17:55:38|GPRS WIRELESS/ANDROID
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update IR Info","p_SearchValue":"511215|23467|2022-02-04|2022-02-04|91000233|00000000000#N/A|21|METROBANK|10.233.205.10|10.233.205.10|4.0 ANDROID CASH OUT|2139D3B09\r|CASHOUT|REGULAR|-|-|-|STEPHEN I. DUMILI|2026-04-01 17:55:38|GPRS WIRELESS/ANDROID"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=mcc&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update IR Info Table"
+}

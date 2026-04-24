@@ -1,0 +1,20 @@
+Date/Time: 2026-04-07 18:43:36
+Method: POST
+StatementType: Insert
+MaintenanceType: SIM Activity
+SearchBy: 
+SearchValue: 
+ContentBody: {"p_StatementType":"Insert","p_SearchBy":"","p_SearchValue":"","p_MaintenanceType":"SIM Activity","p_SQL":" ('2283',  '8944501109246041473',  '0',  '[NOT SPECIFIED]',  '7',  'INSTALLED',  '18',  'UPDATE',  '2026-04-07',  '18:43:36',  'MSP',  'STEPHEN I. DUMILI',  '2026-04-07 18:43:36',  'STEPHEN I. DUMILI',  '2026-04-07 18:43:36',  '0',  '-') "}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&action=InsertCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Save Success",
+  "recordcount": "0",
+  "data": [
+    {
+      "LastTableName": "SIM Activity",
+      "LastInsertID": "27410"
+    }
+  ]
+}

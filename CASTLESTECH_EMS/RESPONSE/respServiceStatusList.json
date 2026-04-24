@@ -1,0 +1,47 @@
+{
+  "resp_code": "200",
+  "message": "List of Service Type",
+  "recordcount": "4",
+  "data": [
+    {
+      "ServiceTypeID": "13",
+      "Description": "FOR NEGATIVE",
+      "Code": "4444",
+      "ServiceStatus": "2",
+      "ServiceStatusDescription": "NEGATIVE",
+      "JobType": "2",
+      "JobTypeDescription": "SVC REQ NEGATIVE",
+      "ServiceJobTypeDescription": "NEGATIVE"
+    },
+    {
+      "ServiceTypeID": "12",
+      "Description": "FOR INSTALLATION",
+      "Code": "5555",
+      "ServiceStatus": "1",
+      "ServiceStatusDescription": "INSTALLED",
+      "JobType": "1",
+      "JobTypeDescription": "SVC REQ INSTALLATION",
+      "ServiceJobTypeDescription": "INSTALLATION"
+    },
+    {
+      "ServiceTypeID": "14",
+      "Description": "FOR REPROGRAMMING",
+      "Code": "3333",
+      "ServiceStatus": "3",
+      "ServiceStatusDescription": "REPROGRAMMED",
+      "JobType": "3",
+      "JobTypeDescription": "SVC REQ REPROGRAMMING",
+      "ServiceJobTypeDescription": "REPROGRAMMING"
+    },
+    {
+      "ServiceTypeID": "15",
+      "Description": "FOR PULL-OUT",
+      "Code": "2222",
+      "ServiceStatus": "4",
+      "ServiceStatusDescription": "PULLED-OUT",
+      "JobType": "4",
+      "JobTypeDescription": "SVC REQ PULL-OUT",
+      "ServiceJobTypeDescription": "PULL-OUT"
+    }
+  ]
+}

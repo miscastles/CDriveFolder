@@ -1,0 +1,15 @@
+Date/Time: 2026-04-07 18:43:32
+Method: GET
+StatementType: Search
+MaintenanceType: CheckRecordExist
+SearchBy: SIMSN From IRDetail
+SearchValue: 0|2283
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=msp&p_StatementType=Search&p_SearchBy=SIMSN From IRDetail&p_SearchValue=0|2283&action=CheckRecordExist
+==============================
+{
+  "resp_code": "110",
+  "message": "Record not found",
+  "recordcount": "0",
+  "data": "None"
+}

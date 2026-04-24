@@ -1,0 +1,31 @@
+{
+  "resp_code": "200",
+  "message": "List of Region",
+  "recordcount": "6",
+  "data": [
+    {
+      "RegionID": "4",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1",
+      "Region": "LUZON"
+    },
+    {
+      "RegionID": "2",
+      "Region": "VISAYAS"
+    },
+    {
+      "RegionID": "3",
+      "Region": "MINDANAO"
+    },
+    {
+      "RegionID": "5",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "6",
+      "Region": "REGION"
+    }
+  ]
+}

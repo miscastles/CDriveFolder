@@ -1,0 +1,117 @@
+{
+"resp_code": "200",
+"message": "List of Bank",
+"recordcount": "2",
+"data": [
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "none",
+			"bank": "none",
+			"displayName": "[NOT SPECIFIED]",
+			"mainColor": "#800000",
+			"primaryColor": "#000080",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "21",
+			"isBillType": "0",
+			"code": "mcc",
+			"bank": "metrobank",
+			"displayName": "MCC",
+			"mainColor": "#262626",
+			"primaryColor": "#0053A0",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "msp",
+			"bank": "msp",
+			"displayName": "MSP",
+			"mainColor": "#262626",
+			"primaryColor": "#a300cc",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "1",
+			"code": "bpi",
+			"bank": "bpi",
+			"displayName": "BPI",
+			"mainColor": "#262626",
+			"primaryColor": "#cc3333",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "tbg",
+			"bank": "tbg",
+			"displayName": "CBG-AB",
+			"mainColor": "#262626",
+			"primaryColor": "#002766",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "clg",
+			"bank": "clg",
+			"displayName": "CBG-MP",
+			"mainColor": "#262626",
+			"primaryColor": "#002766",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "rcbc",
+			"bank": "rcbc",
+			"displayName": "RCBC",
+			"mainColor": "#262626",
+			"primaryColor": "#2d6bb0",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "wpy",
+			"bank": "wpy",
+			"displayName": "WPY",
+			"mainColor": "#262626",
+			"primaryColor": "#00bfa5",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "sec",
+			"bank": "sec",
+			"displayName": "SEC",
+			"mainColor": "#262626",
+			"primaryColor": "#003a8f",
+			"secondaryColor": "#333333"
+		},
+		{
+			"enable":"1",
+			"id": "0",
+			"isBillType": "0",
+			"code": "mcsi",
+			"bank": "mcsi",
+			"displayName": "MCSI",
+			"mainColor": "#262626",
+			"primaryColor": "#1677ff",
+			"secondaryColor": "#333333"
+		}
+	]
+}

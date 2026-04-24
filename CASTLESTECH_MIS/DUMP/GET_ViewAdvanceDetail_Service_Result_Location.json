@@ -1,0 +1,20 @@
+Date/Time: 2026-04-08 8:22:38
+Method: GET
+StatementType: View
+MaintenanceType: Advance Detail
+SearchBy: Service Result Location
+SearchValue: Deploy
+ContentBody: 
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&p_StatementType=View&p_SearchBy=Service Result Location&p_SearchValue=Deploy&action=ViewAdvanceDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Service Result Location",
+  "recordcount": "1",
+  "data": [
+    {
+      "ID": "18",
+      "Description": "PRODUCTION"
+    }
+  ]
+}

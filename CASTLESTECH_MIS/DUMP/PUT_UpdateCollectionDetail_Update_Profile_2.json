@@ -1,0 +1,15 @@
+Date/Time: 2026-04-12 5:32:15
+Method: PUT
+StatementType: Update
+MaintenanceType: 
+SearchBy: Update Profile 2
+SearchValue: 52001272|000009182454082|{"DCC (Yes/No)":"NO","Installment (Yes/No)":"YES","Manual Key Entry (MKE) (Yes/No)":"NO","Preauth (Yes/No)":"NO","Offline Sale (Yes/No)":"NO","Offline Sale Limit (To be specified)":"NO","Tip Adjust (Yes/No)":"NO","Tip Adjust Limit (To be specified)":"NO","Add-on Device  (To be specified)":"NO","ECR Integration (Yes/No)":"NO","ECR Cable Type":"NO"}
+ContentBody: {"p_StatementType":"Update","p_SearchBy":"Update Profile 2","p_SearchValue":"52001272|000009182454082|{\"DCC (Yes/No)\":\"NO\",\"Installment (Yes/No)\":\"YES\",\"Manual Key Entry (MKE) (Yes/No)\":\"NO\",\"Preauth (Yes/No)\":\"NO\",\"Offline Sale (Yes/No)\":\"NO\",\"Offline Sale Limit (To be specified)\":\"NO\",\"Tip Adjust (Yes/No)\":\"NO\",\"Tip Adjust Limit (To be specified)\":\"NO\",\"Add-on Device  (To be specified)\":\"NO\",\"ECR Integration (Yes/No)\":\"NO\",\"ECR Cable Type\":\"NO\"}"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=UpdateCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Update record successfully",
+  "recordcount": "1",
+  "data": "Update Profile 2 Table"
+}

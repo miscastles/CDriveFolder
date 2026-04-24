@@ -1,0 +1,15 @@
+Date/Time: 2026-04-20 16:19:35
+Method: DELETE
+StatementType: Delete
+MaintenanceType: Privacy Detail
+SearchBy: Privacy Detail
+SearchValue: 311
+ContentBody: {"p_StatementType":"Delete","p_SearchBy":"Privacy Detail","p_SearchValue":"311","p_MaintenanceType":"Privacy Detail"}
+EndPoint: https://citas.com.ph:443/miscastlestech/api/api.php?api_key=77b10e301b4b426d17a793edc9894d62&bank=clg&action=DeleteCollectionDetail
+==============================
+{
+  "resp_code": "200",
+  "message": "Delete record successfully",
+  "recordcount": "0",
+  "data": "'Privacy Detail' Table"
+}
