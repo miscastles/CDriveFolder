@@ -70,6 +70,17 @@
 		"connectiontimeout": "60000"
 	},
 	{
+		"code": "fiuu",
+		"source": "MYSQLSERVER",
+		"server": "citas.com.ph",
+		"database": "fiuu_miscastlesdb",
+		"username": "fiuu_miscastles",
+		"password": "G@X0_Fg.wae]",
+		"security": "false",
+		"port": "3306",
+		"connectiontimeout": "60000"
+	},
+	{
 		"code": "wpy",
 		"source": "MYSQLSERVER",
 		"server": "citas.com.ph",

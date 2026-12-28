@@ -1,8 +1,16 @@
 {
   "resp_code": "200",
   "message": "All Type list",
-  "recordcount": "122",
+  "recordcount": "154",
   "data": [
+    {
+      "TypeID": "139",
+      "Code": "-",
+      "Description": " VENDOR (TO)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
     {
       "TypeID": "37",
       "Code": "-",
@@ -92,6 +100,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "168",
+      "Code": "-",
+      "Description": "BANCNET ONLY",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "15",
       "Code": "-",
       "Description": "BDOPAY",
@@ -108,23 +124,7 @@
       "TypeValue": "0"
     },
     {
-      "TypeID": "100",
-      "Code": "-",
-      "Description": "BPI",
-      "Remarks": "0",
-      "QueryString": "-",
-      "TypeValue": "0"
-    },
-    {
-      "TypeID": "139",
-      "Code": "-",
-      "Description": "BPI TNS SIM",
-      "Remarks": "BPI TNS SIM",
-      "QueryString": "-",
-      "TypeValue": "0"
-    },
-    {
-      "TypeID": "141",
+      "TypeID": "147",
       "Code": "-",
       "Description": "BULK",
       "Remarks": "BULK",
@@ -167,6 +167,14 @@
       "TypeID": "98",
       "Code": "-",
       "Description": "CATEGORY 6",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "153",
+      "Code": "-",
+      "Description": "CHAT TEAMS",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -236,6 +244,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "158",
+      "Code": "-",
+      "Description": "COURIER",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "12",
       "Code": "-",
       "Description": "CREDIT",
@@ -263,7 +279,7 @@
       "TypeID": "133",
       "Code": "-",
       "Description": "DEBIT / BANCNET ISSUE\r\n",
-      "Remarks": "0",
+      "Remarks": "DEBIT / BANCNET ISSUE\r\n",
       "QueryString": "-",
       "TypeValue": "0"
     },
@@ -284,9 +300,25 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "157",
+      "Code": "-",
+      "Description": "DIRECT CALL",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "68",
       "Code": "-",
       "Description": "DRUGSTORES",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "156",
+      "Code": "-",
+      "Description": "EMAIL",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -304,6 +336,22 @@
       "Code": "-",
       "Description": "EMAIL (CB)",
       "Remarks": "EMAIL (CB)",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "141",
+      "Code": "-",
+      "Description": "EMAIL (CHARGEBACK)\r\n",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "140",
+      "Code": "-",
+      "Description": "EMAIL (CREDIT)\r\n",
+      "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
     },
@@ -380,6 +428,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "159",
+      "Code": "-",
+      "Description": "FIELD ENGINEER",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "65",
       "Code": "-",
       "Description": "FOOD SHOPS/FAST FOOD",
@@ -408,6 +464,30 @@
       "Code": "-",
       "Description": "GLOBE SIM",
       "Remarks": "GLOBE SIM",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "160",
+      "Code": "-",
+      "Description": "HARDWARE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "170",
+      "Code": "-",
+      "Description": "HOTEL SETUP",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "150",
+      "Code": "-",
+      "Description": "HUMAND",
+      "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
     },
@@ -460,6 +540,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "145",
+      "Code": "-",
+      "Description": "LOST POS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "107",
       "Code": "-",
       "Description": "MACQ SND",
@@ -472,6 +560,14 @@
       "Code": "-",
       "Description": "MAINTENANCE",
       "Remarks": "MAINTENANCE",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "102",
+      "Code": "-",
+      "Description": "MB-MERCHANT DEPENDENCY",
+      "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
     },
@@ -548,9 +644,25 @@
       "TypeValue": "0"
     },
     {
-      "TypeID": "102",
+      "TypeID": "100",
       "Code": "-",
-      "Description": "MERCHANT DEPENDENCY",
+      "Description": "METROBANK",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "149",
+      "Code": "-",
+      "Description": "MF:_MPOS_TERMINAL_CONCERN",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "152",
+      "Code": "-",
+      "Description": "MIGRATION PROJECT",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -596,6 +708,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "164",
+      "Code": "-",
+      "Description": "ON-SITE VISIT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "57",
       "Code": "-",
       "Description": "OTHERS",
@@ -605,6 +725,14 @@
     },
     {
       "TypeID": "118",
+      "Code": "-",
+      "Description": "OTHERS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "162",
       "Code": "-",
       "Description": "OTHERS",
       "Remarks": "0",
@@ -724,6 +852,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "163",
+      "Code": "-",
+      "Description": "PROACTIVE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "137",
       "Code": "-",
       "Description": "PULLOUT\r\n\r\n",
@@ -743,6 +879,30 @@
       "TypeID": "134",
       "Code": "-",
       "Description": "PULLOUT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "165",
+      "Code": "-",
+      "Description": "REGULAR",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "154",
+      "Code": "-",
+      "Description": "REGULAR SERVICING",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "155",
+      "Code": "-",
+      "Description": "REGULAR SERVICING",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -836,6 +996,14 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "169",
+      "Code": "-",
+      "Description": "RETAIL WITH INSTALLMENT",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "81",
       "Code": "-",
       "Description": "RETURNED-BANK",
@@ -852,9 +1020,41 @@
       "TypeValue": "0"
     },
     {
+      "TypeID": "166",
+      "Code": "-",
+      "Description": "RUSH",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "167",
+      "Code": "-",
+      "Description": "SCHEDULED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "144",
+      "Code": "-",
+      "Description": "SERVICING MACQ ROUNDS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
       "TypeID": "113",
       "Code": "-",
       "Description": "SETTLEMENT PROBLEM",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "173",
+      "Code": "-",
+      "Description": "SIM BASED",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -876,7 +1076,31 @@
       "TypeValue": "0"
     },
     {
-      "TypeID": "140",
+      "TypeID": "148",
+      "Code": "-",
+      "Description": "SMS (RM)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "151",
+      "Code": "-",
+      "Description": "SMS (TEAMS)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "161",
+      "Code": "-",
+      "Description": "SOFTWARE",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "146",
       "Code": "-",
       "Description": "STANDARD",
       "Remarks": "STANDARD",
@@ -903,6 +1127,22 @@
       "TypeID": "114",
       "Code": "-",
       "Description": "TAMPERED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "142",
+      "Code": "-",
+      "Description": "TEAMS (WORKCHAT)",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "143",
+      "Code": "-",
+      "Description": "TEAMS (WORKCHAT)_AUTHS",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"
@@ -951,6 +1191,22 @@
       "TypeID": "96",
       "Code": "-",
       "Description": "VERIFICATION IN PROGRESS",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "171",
+      "Code": "-",
+      "Description": "WIFI AND SIM BASED",
+      "Remarks": "0",
+      "QueryString": "-",
+      "TypeValue": "0"
+    },
+    {
+      "TypeID": "172",
+      "Code": "-",
+      "Description": "WIFI ONLY",
       "Remarks": "0",
       "QueryString": "-",
       "TypeValue": "0"

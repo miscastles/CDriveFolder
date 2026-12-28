@@ -1,0 +1,59 @@
+{
+  "resp_code": "200",
+  "message": "Expense List",
+  "recordcount": "13",
+  "data": [
+    {
+      "ID": "3",
+      "detail_info": "{\"ExpensesID\": 3, \"Description\": \"ACCOMODATION\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "5",
+      "detail_info": "{\"ExpensesID\": 5, \"Description\": \"COMMUNICATION\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "16",
+      "detail_info": "{\"ExpensesID\": 16, \"Description\": \"FUEL\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "4",
+      "detail_info": "{\"ExpensesID\": 4, \"Description\": \"MATERIALS/PARTS\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "2",
+      "detail_info": "{\"ExpensesID\": 2, \"Description\": \"MEALS/ALLOWANCE\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "6",
+      "detail_info": "{\"ExpensesID\": 6, \"Description\": \"MISCELLANEOUS\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "18",
+      "detail_info": "{\"ExpensesID\": 18, \"Description\": \"OTHERS\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "17",
+      "detail_info": "{\"ExpensesID\": 17, \"Description\": \"PARKING/TOLLS\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "14",
+      "detail_info": "{\"ExpensesID\": 14, \"Description\": \"PERMITS/FEES\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "13",
+      "detail_info": "{\"ExpensesID\": 13, \"Description\": \"SHIPPING/COURIER\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "15",
+      "detail_info": "{\"ExpensesID\": 15, \"Description\": \"SITE ACCESS\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "12",
+      "detail_info": "{\"ExpensesID\": 12, \"Description\": \"TOOLS/EQUIPMENT\", \"SequenceDisplay\": 0}"
+    },
+    {
+      "ID": "1",
+      "detail_info": "{\"ExpensesID\": 1, \"Description\": \"TRANSPORTATION\", \"SequenceDisplay\": 0}"
+    }
+  ]
+}

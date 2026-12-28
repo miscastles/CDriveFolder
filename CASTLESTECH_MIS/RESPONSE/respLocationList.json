@@ -1,7 +1,7 @@
 {
   "resp_code": "200",
   "message": "Location",
-  "recordcount": "26",
+  "recordcount": "25",
   "data": [
     {
       "ID": "1",
@@ -102,10 +102,6 @@
     {
       "ID": "25",
       "Description": "CDO"
-    },
-    {
-      "ID": "26",
-      "Description": "BPI"
     }
   ]
 }

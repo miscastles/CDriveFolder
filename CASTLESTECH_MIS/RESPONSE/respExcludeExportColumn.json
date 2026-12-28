@@ -210,6 +210,24 @@
 	"Header": "ServiceStatus_"
 },
 {
+	"Header": "JobType_"
+},
+{
+	"Header": "ServiceNo_"
+},
+{
+	"Header": "IRIDNo_"
+},
+{
+	"Header": "IRNo_"
+},
+{
+	"Header": "ReportedDate_"
+},
+{
+	"Header": "DateReportedToBank_"
+},
+{
 	"Header": "Dummy"
 }
 ]

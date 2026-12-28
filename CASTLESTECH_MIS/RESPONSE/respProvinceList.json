@@ -1,7 +1,7 @@
 {
   "resp_code": "200",
   "message": "List of Region Detail",
-  "recordcount": "628",
+  "recordcount": "873",
   "data": [
     {
       "RegionID": "648",
@@ -31,6 +31,24 @@
       "RegionID": "2",
       "RegionType": "5",
       "Province": "ABRA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1170",
+      "RegionType": "5",
+      "Province": "ABUCAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1290",
+      "RegionType": "5",
+      "Province": "ABULUG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1974",
+      "RegionType": "5",
+      "Province": "ABUYOG",
       "Region": "PROVINCIAL"
     },
     {
@@ -64,9 +82,21 @@
       "Region": "METRO MANILA"
     },
     {
+      "RegionID": "1358",
+      "RegionType": "5",
+      "Province": "ALABEL",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "814",
       "RegionType": "5",
       "Province": "ALAMINOS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1397",
+      "RegionType": "5",
+      "Province": "ALAMINOS CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -76,9 +106,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "856",
+      "RegionType": "5",
+      "Province": "ALANGALANG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "3",
       "RegionType": "5",
       "Province": "ALBAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "890",
+      "RegionType": "5",
+      "Province": "ALBUERA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1604",
+      "RegionType": "5",
+      "Province": "ALCALA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "928",
+      "RegionType": "5",
+      "Province": "ALEOSAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -97,6 +151,30 @@
       "RegionID": "589",
       "RegionType": "5",
       "Province": "ALICIA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1178",
+      "RegionType": "5",
+      "Province": "ALITAGTAG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1280",
+      "RegionType": "5",
+      "Province": "ALMERIA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1172",
+      "RegionType": "5",
+      "Province": "ALTAVAS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1559",
+      "RegionType": "5",
+      "Province": "ANEGELES CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -124,18 +202,6 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "926",
-      "RegionType": "5",
-      "Province": "ANTIPLOLO CITY",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "858",
-      "RegionType": "4",
-      "Province": "ANTIPOLO\r",
-      "Region": "METRO MANILA"
-    },
-    {
       "RegionID": "298",
       "RegionType": "4",
       "Province": "ANTIPOLO",
@@ -160,19 +226,13 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "859",
-      "RegionType": "5",
-      "Province": "ANTIQUE\r",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "41",
       "RegionType": "5",
       "Province": "ANTIQUE",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1010",
+      "RegionID": "1087",
       "RegionType": "5",
       "Province": "APALIT",
       "Region": "PROVINCIAL"
@@ -193,6 +253,18 @@
       "RegionID": "844",
       "RegionType": "5",
       "Province": "ARAYAT",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1339",
+      "RegionType": "5",
+      "Province": "ARGAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1378",
+      "RegionType": "5",
+      "Province": "ARTECHE",
       "Region": "PROVINCIAL"
     },
     {
@@ -220,6 +292,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1679",
+      "RegionType": "5",
+      "Province": "BACLAYON",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "208",
       "RegionType": "5",
       "Province": "BACOLOD",
@@ -238,6 +316,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "930",
+      "RegionType": "5",
+      "Province": "BACONG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "309",
       "RegionType": "5",
       "Province": "BACOOR",
@@ -250,9 +334,21 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1042",
+      "RegionID": "889",
       "RegionType": "5",
       "Province": "BACOOR CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1381",
+      "RegionType": "5",
+      "Province": "BAGABAG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1292",
+      "RegionType": "5",
+      "Province": "BAGAC",
       "Region": "PROVINCIAL"
     },
     {
@@ -262,15 +358,45 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1436",
+      "RegionType": "5",
+      "Province": "BAGO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "888",
+      "RegionType": "5",
+      "Province": "BAGUIO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "149",
       "RegionType": "5",
       "Province": "BAGUIO CITY",
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "895",
+      "RegionType": "5",
+      "Province": "BAIS CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "357",
       "RegionType": "5",
       "Province": "BALAGTAS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1970",
+      "RegionType": "5",
+      "Province": "BALAGTAS BIGAA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1093",
+      "RegionType": "5",
+      "Province": "BALAMBAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -286,15 +412,39 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1516",
+      "RegionType": "5",
+      "Province": "BALANGIGA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1369",
+      "RegionType": "5",
+      "Province": "BALAOAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1664",
+      "RegionType": "5",
+      "Province": "BALASAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "591",
       "RegionType": "5",
       "Province": "BALAYAN",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1024",
+      "RegionID": "1370",
       "RegionType": "5",
       "Province": "BALER",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1038",
+      "RegionType": "5",
+      "Province": "BALINGASAG",
       "Region": "PROVINCIAL"
     },
     {
@@ -304,13 +454,25 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1330",
+      "RegionType": "5",
+      "Province": "BALIUAG CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "314",
       "RegionType": "5",
       "Province": "BALIWAG",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1026",
+      "RegionID": "882",
+      "RegionType": "4",
+      "Province": "BALIWAG CITY",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1171",
       "RegionType": "5",
       "Province": "BAMBAN",
       "Region": "PROVINCIAL"
@@ -319,6 +481,12 @@
       "RegionID": "620",
       "RegionType": "5",
       "Province": "BAMBANG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1579",
+      "RegionType": "5",
+      "Province": "BANGA",
       "Region": "PROVINCIAL"
     },
     {
@@ -334,10 +502,52 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1641",
+      "RegionType": "5",
+      "Province": "BANSALAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1102",
+      "RegionType": "5",
+      "Province": "BANTAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1847",
+      "RegionType": "5",
+      "Province": "BANTAYAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "444",
       "RegionType": "4",
       "Province": "BARAS",
       "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1596",
+      "RegionType": "5",
+      "Province": "BARBAZA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1695",
+      "RegionType": "5",
+      "Province": "BAROBO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1796",
+      "RegionType": "5",
+      "Province": "BAROTAC VIEJO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1211",
+      "RegionType": "5",
+      "Province": "BASCO",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "58",
@@ -400,15 +610,51 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "859",
+      "RegionType": "5",
+      "Province": "BAY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "464",
       "RegionType": "5",
       "Province": "BAYAMBANG",
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1030",
+      "RegionType": "5",
+      "Province": "BAYAWAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1826",
+      "RegionType": "5",
+      "Province": "BAYAWAN TULONG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "458",
       "RegionType": "5",
       "Province": "BAYBAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1092",
+      "RegionType": "5",
+      "Province": "BAYBAY CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1371",
+      "RegionType": "5",
+      "Province": "BAYOMBONG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1296",
+      "RegionType": "5",
+      "Province": "BAYUGAN CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -421,12 +667,6 @@
       "RegionID": "546",
       "RegionType": "5",
       "Province": "BENIGNO AQUINO AVENUE",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "1007",
-      "RegionType": "5",
-      "Province": "BIAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -448,6 +688,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1014",
+      "RegionType": "5",
+      "Province": "BINALBAGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "465",
       "RegionType": "5",
       "Province": "BINALONAN",
@@ -460,7 +706,13 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "938",
+      "RegionID": "915",
+      "RegionType": "5",
+      "Province": "BINAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1160",
       "RegionType": "5",
       "Province": "BINAN LAGUNA",
       "Region": "PROVINCIAL"
@@ -484,15 +736,21 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "906",
-      "RegionType": "4",
-      "Province": "BINONDO MANILA",
-      "Region": "METRO MANILA"
+      "RegionID": "1675",
+      "RegionType": "5",
+      "Province": "BISLIG",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "326",
       "RegionType": "5",
       "Province": "BOCAUE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1740",
+      "RegionType": "5",
+      "Province": "BOGASONG",
       "Region": "PROVINCIAL"
     },
     {
@@ -517,6 +775,24 @@
       "RegionID": "779",
       "RegionType": "5",
       "Province": "BOLINAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1906",
+      "RegionType": "5",
+      "Province": "BOLJOON",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1212",
+      "RegionType": "5",
+      "Province": "BONGAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1429",
+      "RegionType": "5",
+      "Province": "BONTOC",
       "Region": "PROVINCIAL"
     },
     {
@@ -550,6 +826,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1958",
+      "RegionType": "5",
+      "Province": "BUENAVISTA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "955",
+      "RegionType": "5",
+      "Province": "BUGASONG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "59",
       "RegionType": "5",
       "Province": "BUKIDNON",
@@ -577,6 +865,18 @@
       "RegionID": "152",
       "RegionType": "5",
       "Province": "BULACAN PROVINCE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "861",
+      "RegionType": "5",
+      "Province": "BURUANGA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "974",
+      "RegionType": "5",
+      "Province": "BUSTOS",
       "Region": "PROVINCIAL"
     },
     {
@@ -634,9 +934,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1041",
+      "RegionID": "1025",
       "RegionType": "5",
       "Province": "CABUYAO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1812",
+      "RegionType": "5",
+      "Province": "CADIZ",
       "Region": "PROVINCIAL"
     },
     {
@@ -670,9 +976,9 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "955",
+      "RegionID": "1289",
       "RegionType": "5",
-      "Province": "CAGAYAN VALLEY",
+      "Province": "CAIBIRAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -682,9 +988,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1021",
+      "RegionID": "1995",
       "RegionType": "5",
       "Province": "CALACA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1502",
+      "RegionType": "5",
+      "Province": "CALACA CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -712,21 +1024,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1043",
+      "RegionID": "909",
       "RegionType": "5",
       "Province": "CALAPAN CITY",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "891",
+      "RegionID": "1101",
       "RegionType": "5",
       "Province": "CALASIAO",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "883",
-      "RegionType": "5",
-      "Province": "CALASIAO CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -736,7 +1042,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1025",
+      "RegionID": "1996",
       "RegionType": "5",
       "Province": "CALATAGAN",
       "Region": "PROVINCIAL"
@@ -745,6 +1051,12 @@
       "RegionID": "272",
       "RegionType": "5",
       "Province": "CALBAYOG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "855",
+      "RegionType": "5",
+      "Province": "CALBAYOG CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -766,9 +1078,21 @@
       "Region": "METRO MANILA"
     },
     {
+      "RegionID": "1460",
+      "RegionType": "5",
+      "Province": "CALUBIAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "402",
       "RegionType": "5",
       "Province": "CALUMPIT",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1599",
+      "RegionType": "5",
+      "Province": "CALUYA",
       "Region": "PROVINCIAL"
     },
     {
@@ -862,15 +1186,57 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1509",
+      "RegionType": "5",
+      "Province": "CARAMOAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "430",
       "RegionType": "5",
       "Province": "CARCAR",
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "865",
+      "RegionType": "5",
+      "Province": "CARCAR CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1091",
+      "RegionType": "5",
+      "Province": "CARIGARA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1083",
+      "RegionType": "5",
+      "Province": "CARMEN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "412",
       "RegionType": "5",
       "Province": "CARMONA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1150",
+      "RegionType": "5",
+      "Province": "CARMONA CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1058",
+      "RegionType": "5",
+      "Province": "CASTILLEJOS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1405",
+      "RegionType": "5",
+      "Province": "CATANAUAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -883,6 +1249,12 @@
       "RegionID": "517",
       "RegionType": "5",
       "Province": "CATARMAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1925",
+      "RegionType": "5",
+      "Province": "CATBALOGAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -901,6 +1273,12 @@
       "RegionID": "157",
       "RegionType": "5",
       "Province": "CAUAYAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1534",
+      "RegionType": "5",
+      "Province": "CAVINTI",
       "Region": "PROVINCIAL"
     },
     {
@@ -934,12 +1312,6 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "857",
-      "RegionType": "5",
-      "Province": "CEBU CITY\r",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "213",
       "RegionType": "5",
       "Province": "CEBU CITY",
@@ -952,9 +1324,45 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "885",
+      "RegionID": "1540",
+      "RegionType": "5",
+      "Province": "CITY OF CAUAYAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "914",
+      "RegionType": "5",
+      "Province": "CITY OF LUCENA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1464",
+      "RegionType": "4",
+      "Province": "CITY OF MAKATI",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1059",
+      "RegionType": "4",
+      "Province": "CITY OF MANILA",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1204",
       "RegionType": "5",
       "Province": "CITY OF SAN FERNANDO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1394",
+      "RegionType": "5",
+      "Province": "CITY OF SAN JOSE DEL MONTE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "929",
+      "RegionType": "5",
+      "Province": "CLARK",
       "Region": "PROVINCIAL"
     },
     {
@@ -964,9 +1372,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "898",
+      "RegionType": "5",
+      "Province": "CLARK FREEPORT ZONE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1671",
+      "RegionType": "5",
+      "Province": "CLAVER",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1127",
+      "RegionType": "5",
+      "Province": "COMPOSTELA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "61",
       "RegionType": "5",
       "Province": "COMPOSTELA VALLEY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1067",
+      "RegionType": "5",
+      "Province": "CONCEPCION",
       "Region": "PROVINCIAL"
     },
     {
@@ -982,7 +1414,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "886",
+      "RegionID": "1924",
       "RegionType": "5",
       "Province": "CORDON",
       "Region": "PROVINCIAL"
@@ -991,6 +1423,18 @@
       "RegionID": "345",
       "RegionType": "5",
       "Province": "CORDOVA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1316",
+      "RegionType": "5",
+      "Province": "CORDOVA CEBU",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1198",
+      "RegionType": "5",
+      "Province": "CORON",
       "Region": "PROVINCIAL"
     },
     {
@@ -1024,9 +1468,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1632",
+      "RegionType": "5",
+      "Province": "CULASI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1533",
+      "RegionType": "5",
+      "Province": "CULION",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1953",
+      "RegionType": "5",
+      "Province": "CUYAPO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "602",
       "RegionType": "5",
       "Province": "DAET",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "908",
+      "RegionType": "5",
+      "Province": "DAGAMI",
       "Region": "PROVINCIAL"
     },
     {
@@ -1048,6 +1516,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "875",
+      "RegionType": "5",
+      "Province": "DALAGUETE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1884",
+      "RegionType": "5",
+      "Province": "DAMARINAS CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "385",
       "RegionType": "5",
       "Province": "DANAO",
@@ -1060,27 +1540,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1251",
+      "RegionType": "5",
+      "Province": "DAPA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1387",
+      "RegionType": "5",
+      "Province": "DAPITAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "505",
       "RegionType": "5",
       "Province": "DARAGA",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "889",
+      "RegionID": "925",
       "RegionType": "5",
-      "Province": "DASAMARINAS CITY",
+      "Province": "DASMARINAS",
       "Region": "PROVINCIAL"
     },
     {
       "RegionID": "160",
       "RegionType": "5",
       "Province": "DASMARINAS CAVITE",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "860",
-      "RegionType": "5",
-      "Province": "DASMARINAS CITY\r",
       "Region": "PROVINCIAL"
     },
     {
@@ -1093,6 +1579,12 @@
       "RegionID": "404",
       "RegionType": "5",
       "Province": "DAU",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "860",
+      "RegionType": "5",
+      "Province": "DAUIS",
       "Region": "PROVINCIAL"
     },
     {
@@ -1111,12 +1603,6 @@
       "RegionID": "243",
       "RegionType": "5",
       "Province": "DAVAO CITY",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "922",
-      "RegionType": "5",
-      "Province": "DAVAO DAVAO DEL SUR",
       "Region": "PROVINCIAL"
     },
     {
@@ -1150,6 +1636,24 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1270",
+      "RegionType": "5",
+      "Province": "DEL CARMEN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1443",
+      "RegionType": "5",
+      "Province": "DELFIN ALBANO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1839",
+      "RegionType": "5",
+      "Province": "DIGOS",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "244",
       "RegionType": "5",
       "Province": "DIGOS CITY",
@@ -1168,6 +1672,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "987",
+      "RegionType": "5",
+      "Province": "DINGRAS",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "328",
       "RegionType": "5",
       "Province": "DIPOLOG",
@@ -1180,21 +1690,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "857",
+      "RegionType": "5",
+      "Province": "DOLORES",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "522",
       "RegionType": "5",
       "Province": "DUMAGUETE",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "861",
-      "RegionType": "5",
-      "Province": "DUMAGUETE CITY\r",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "271",
       "RegionType": "5",
       "Province": "DUMAGUETE CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1203",
+      "RegionType": "5",
+      "Province": "DUMANGAS",
       "Region": "PROVINCIAL"
     },
     {
@@ -1216,6 +1732,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1750",
+      "RegionType": "5",
+      "Province": "ENRILE",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "351",
       "RegionType": "4",
       "Province": "ERMITA",
@@ -1234,6 +1756,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1800",
+      "RegionType": "5",
+      "Province": "FLORIDABLANCA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "85",
       "RegionType": "4",
       "Province": "FORT BONIFACIO TAGUIG CITY",
@@ -1243,6 +1771,12 @@
       "RegionID": "649",
       "RegionType": "5",
       "Province": "GAMAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "961",
+      "RegionType": "5",
+      "Province": "GAMU",
       "Region": "PROVINCIAL"
     },
     {
@@ -1276,15 +1810,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1003",
+      "RegionType": "5",
+      "Province": "GEN TRIAS CAVITE PROVINCE",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "809",
       "RegionType": "5",
       "Province": "GEN. SANTOS CITY",
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "896",
+      "RegionType": "5",
+      "Province": "GENERAL LUNA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "843",
       "RegionType": "5",
       "Province": "GENERAL LUNA SIARGAO ISLAND",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1698",
+      "RegionType": "5",
+      "Province": "GENERAL MACARTHUR",
       "Region": "PROVINCIAL"
     },
     {
@@ -1300,12 +1852,6 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "864",
-      "RegionType": "5",
-      "Province": "GENERAL TRIAS\r",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "719",
       "RegionType": "5",
       "Province": "GENERAL TRIAS",
@@ -1318,15 +1864,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1799",
+      "RegionType": "5",
+      "Province": "GERONA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1844",
+      "RegionType": "5",
+      "Province": "GINGOOG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "647",
       "RegionType": "5",
       "Province": "GINGOOG CITY",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "853",
+      "RegionID": "891",
       "RegionType": "5",
-      "Province": "GMA",
+      "Province": "GLORIA",
       "Region": "PROVINCIAL"
     },
     {
@@ -1366,6 +1924,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1570",
+      "RegionType": "5",
+      "Province": "GUINDULMAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1442",
+      "RegionType": "5",
+      "Province": "GUIPOS",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "849",
       "RegionType": "5",
       "Province": "GUIUAN",
@@ -1384,7 +1954,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1016",
+      "RegionID": "1331",
       "RegionType": "5",
       "Province": "HAGONOY",
       "Region": "PROVINCIAL"
@@ -1396,15 +1966,45 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1631",
+      "RegionType": "5",
+      "Province": "HAMTIC",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "466",
       "RegionType": "5",
       "Province": "HERMOSA",
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1090",
+      "RegionType": "5",
+      "Province": "HILONGOS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1425",
+      "RegionType": "5",
+      "Province": "HINIGARAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1556",
+      "RegionType": "5",
+      "Province": "HINOBA-AN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "714",
       "RegionType": "5",
       "Province": "IBA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "879",
+      "RegionType": "5",
+      "Province": "IBAJAY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1432,9 +2032,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "865",
+      "RegionID": "1015",
       "RegionType": "5",
-      "Province": "ILIGAN CITY\r",
+      "Province": "ILAGAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1891",
+      "RegionType": "5",
+      "Province": "ILIGAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -1510,6 +2116,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1310",
+      "RegionType": "5",
+      "Province": "ILOLO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "502",
       "RegionType": "5",
       "Province": "IMUS",
@@ -1525,6 +2137,12 @@
       "RegionID": "425",
       "RegionType": "5",
       "Province": "INABANGA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1037",
+      "RegionType": "5",
+      "Province": "INDANG",
       "Region": "PROVINCIAL"
     },
     {
@@ -1570,21 +2188,93 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1630",
+      "RegionType": "5",
+      "Province": "ISABELA CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1307",
+      "RegionType": "5",
+      "Province": "ISLAND GARDEN CITY O",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "642",
       "RegionType": "5",
       "Province": "ISULAN",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1012",
+      "RegionID": "1196",
+      "RegionType": "5",
+      "Province": "IVISAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "852",
       "RegionType": "5",
       "Province": "JAEN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "972",
+      "RegionType": "5",
+      "Province": "JANIUAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1920",
+      "RegionType": "5",
+      "Province": "JARO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1321",
+      "RegionType": "5",
+      "Province": "JOLO",
       "Region": "PROVINCIAL"
     },
     {
       "RegionID": "435",
       "RegionType": "5",
       "Province": "JOMALIG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1488",
+      "RegionType": "5",
+      "Province": "JORDAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1949",
+      "RegionType": "5",
+      "Province": "JOSEFINA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1938",
+      "RegionType": "5",
+      "Province": "KABACAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1045",
+      "RegionType": "5",
+      "Province": "KABANGKALAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1741",
+      "RegionType": "5",
+      "Province": "KABANKALAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "943",
+      "RegionType": "5",
+      "Province": "KABANKALAN CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1630,9 +2320,33 @@
       "Region": "METRO MANILA"
     },
     {
+      "RegionID": "1841",
+      "RegionType": "5",
+      "Province": "KAPALONG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1726",
+      "RegionType": "5",
+      "Province": "KAPATAGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1283",
+      "RegionType": "5",
+      "Province": "KAWAYAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "379",
       "RegionType": "5",
       "Province": "KAWIT",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1496",
+      "RegionType": "5",
+      "Province": "KIDAPAWAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -1657,6 +2371,12 @@
       "RegionID": "397",
       "RegionType": "5",
       "Province": "KORONADAL CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1303",
+      "RegionType": "5",
+      "Province": "LA CARLOTA CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1696,6 +2416,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "851",
+      "RegionType": "5",
+      "Province": "LAGUINDINGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "22",
       "RegionType": "5",
       "Province": "LAGUNA",
@@ -1708,9 +2434,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1964",
+      "RegionType": "5",
+      "Province": "LAGUNA SINILOAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "789",
       "RegionType": "5",
       "Province": "LAGUNA STA ROSA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1913",
+      "RegionType": "5",
+      "Province": "LAMBANGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1605",
+      "RegionType": "5",
+      "Province": "LAMBUNAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1382",
+      "RegionType": "5",
+      "Province": "LAMUT",
       "Region": "PROVINCIAL"
     },
     {
@@ -1762,24 +2512,6 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1011",
-      "RegionType": "5",
-      "Province": "LAPU-LAPU CITY OPON",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "1006",
-      "RegionType": "4",
-      "Province": "LAS PIAS",
-      "Region": "METRO MANILA"
-    },
-    {
-      "RegionID": "948",
-      "RegionType": "4",
-      "Province": "LAS PIAS CITY",
-      "Region": "METRO MANILA"
-    },
-    {
       "RegionID": "87",
       "RegionType": "4",
       "Province": "LAS PINAS",
@@ -1792,9 +2524,27 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "887",
+      "RegionID": "1544",
       "RegionType": "5",
-      "Province": "LAUREL CITY",
+      "Province": "LAUA AN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "965",
+      "RegionType": "5",
+      "Province": "LAUREL",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "854",
+      "RegionType": "5",
+      "Province": "LAZI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "918",
+      "RegionType": "5",
+      "Province": "LEGASPI CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1828,6 +2578,24 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1322",
+      "RegionType": "5",
+      "Province": "LIAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1932",
+      "RegionType": "5",
+      "Province": "LIBAGON",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1961",
+      "RegionType": "5",
+      "Province": "LIBUNGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "832",
       "RegionType": "5",
       "Province": "LIGAO CITY",
@@ -1837,6 +2605,18 @@
       "RegionID": "551",
       "RegionType": "5",
       "Province": "LILOAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1116",
+      "RegionType": "5",
+      "Province": "LIMAY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1846",
+      "RegionType": "5",
+      "Province": "LINAMON",
       "Region": "PROVINCIAL"
     },
     {
@@ -1870,9 +2650,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1775",
+      "RegionType": "5",
+      "Province": "LLORENTE",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "286",
       "RegionType": "5",
       "Province": "LOBOC",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1075",
+      "RegionType": "5",
+      "Province": "LOON",
       "Region": "PROVINCIAL"
     },
     {
@@ -1885,6 +2677,12 @@
       "RegionID": "585",
       "RegionType": "5",
       "Province": "LOS BANOS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1219",
+      "RegionType": "5",
+      "Province": "LOS BANOS CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1924,9 +2722,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1923",
+      "RegionType": "5",
+      "Province": "MAASIN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "973",
+      "RegionType": "5",
+      "Province": "MAASIN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "603",
       "RegionType": "5",
       "Province": "MABALACAT",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "883",
+      "RegionType": "5",
+      "Province": "MABALACAT CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -1939,6 +2755,18 @@
       "RegionID": "349",
       "RegionType": "5",
       "Province": "MABINI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1205",
+      "RegionType": "5",
+      "Province": "MACABEBE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1125",
+      "RegionType": "5",
+      "Province": "MACO",
       "Region": "PROVINCIAL"
     },
     {
@@ -1972,9 +2800,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1672",
+      "RegionType": "5",
+      "Province": "MAGDALENA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "69",
       "RegionType": "5",
       "Province": "MAGUINDANAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1606",
+      "RegionType": "5",
+      "Province": "MAHAYAG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1730",
+      "RegionType": "5",
+      "Province": "MAIMBUNG",
       "Region": "PROVINCIAL"
     },
     {
@@ -1988,6 +2834,12 @@
       "RegionType": "4",
       "Province": "MAKATI CITY",
       "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1338",
+      "RegionType": "5",
+      "Province": "MAKATO",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "91",
@@ -2014,7 +2866,7 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "904",
+      "RegionID": "1155",
       "RegionType": "4",
       "Province": "MALATE MANILA",
       "Region": "METRO MANILA"
@@ -2056,9 +2908,21 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1008",
+      "RegionID": "1770",
+      "RegionType": "5",
+      "Province": "MALUSO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1705",
       "RegionType": "5",
       "Province": "MALVAR",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1842",
+      "RegionType": "5",
+      "Province": "MAMBAJAO",
       "Region": "PROVINCIAL"
     },
     {
@@ -2092,9 +2956,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1071",
+      "RegionType": "5",
+      "Province": "MANDURRIAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1279",
+      "RegionType": "5",
+      "Province": "MANDURRIAO DISTRICT",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "339",
       "RegionType": "5",
       "Province": "MANGALDAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1815",
+      "RegionType": "5",
+      "Province": "MANGANTAREM",
       "Region": "PROVINCIAL"
     },
     {
@@ -2116,9 +2998,57 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "1015",
+      "RegionID": "1078",
       "RegionType": "5",
-      "Province": "MAPANDAN",
+      "Province": "MANJUYOD",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1585",
+      "RegionType": "5",
+      "Province": "MANOLO FORTICH",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1997",
+      "RegionType": "5",
+      "Province": "MAPANDA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1510",
+      "RegionType": "5",
+      "Province": "MAPUN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1187",
+      "RegionType": "5",
+      "Province": "MARAGUSAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1441",
+      "RegionType": "5",
+      "Province": "MARAMAG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1760",
+      "RegionType": "5",
+      "Province": "MARAWI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1620",
+      "RegionType": "5",
+      "Province": "MARAWI CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1472",
+      "RegionType": "5",
+      "Province": "MARCOS",
       "Region": "PROVINCIAL"
     },
     {
@@ -2152,6 +3082,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1619",
+      "RegionType": "5",
+      "Province": "MARIPIPI",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "732",
       "RegionType": "5",
       "Province": "MARIVELES",
@@ -2176,6 +3112,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1183",
+      "RegionType": "5",
+      "Province": "MATANAO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "666",
       "RegionType": "5",
       "Province": "MATI",
@@ -2188,10 +3130,10 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1003",
-      "RegionType": "4",
-      "Province": "METRO MANILA",
-      "Region": "METRO MANILA"
+      "RegionID": "1863",
+      "RegionType": "5",
+      "Province": "MENDEZ MENDEZ-NUNEZ",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "304",
@@ -2206,7 +3148,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1045",
+      "RegionID": "944",
       "RegionType": "5",
       "Province": "MEYCAUAYAN CITY",
       "Region": "PROVINCIAL"
@@ -2215,6 +3157,18 @@
       "RegionID": "354",
       "RegionType": "5",
       "Province": "MEYCAUYAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "971",
+      "RegionType": "5",
+      "Province": "MIAG AO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1894",
+      "RegionType": "5",
+      "Province": "MIDSALIP",
       "Region": "PROVINCIAL"
     },
     {
@@ -2266,6 +3220,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1937",
+      "RegionType": "5",
+      "Province": "MLANG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1222",
+      "RegionType": "5",
+      "Province": "MOALBOAL",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "561",
       "RegionType": "5",
       "Province": "MOLAVE",
@@ -2290,9 +3256,9 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1027",
+      "RegionID": "1035",
       "RegionType": "5",
-      "Province": "MONTALBAN",
+      "Province": "MONKAYO",
       "Region": "PROVINCIAL"
     },
     {
@@ -2338,6 +3304,12 @@
       "Region": "METRO MANILA"
     },
     {
+      "RegionID": "1578",
+      "RegionType": "4",
+      "Province": "MUNTINLIPA CITY",
+      "Region": "METRO MANILA"
+    },
+    {
       "RegionID": "98",
       "RegionType": "4",
       "Province": "MUNTINLUPA",
@@ -2362,6 +3334,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1146",
+      "RegionType": "5",
+      "Province": "NABAS",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "617",
       "RegionType": "5",
       "Province": "NABUA",
@@ -2374,7 +3352,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "984",
+      "RegionID": "1044",
       "RegionType": "5",
       "Province": "NAGA",
       "Region": "PROVINCIAL"
@@ -2383,6 +3361,12 @@
       "RegionID": "172",
       "RegionType": "5",
       "Province": "NAGA CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1954",
+      "RegionType": "5",
+      "Province": "NAGUILIAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -2416,9 +3400,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "876",
+      "RegionType": "5",
+      "Province": "NAVAL",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "801",
       "RegionType": "4",
       "Province": "NAVOTAS",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1999",
+      "RegionType": "4",
+      "Province": "NAVOTAS CITY",
       "Region": "METRO MANILA"
     },
     {
@@ -2428,15 +3424,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "985",
-      "RegionType": "5",
-      "Province": "NEGROS OCCIDENTAL.",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "51",
       "RegionType": "5",
       "Province": "NEGROS ORIENTAL",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1848",
+      "RegionType": "5",
+      "Province": "NORSAGARAY",
       "Region": "PROVINCIAL"
     },
     {
@@ -2458,21 +3454,27 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "851",
+      "RegionID": "1177",
       "RegionType": "5",
       "Province": "NORZAGARAY",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "937",
+      "RegionID": "866",
       "RegionType": "5",
-      "Province": "NORZAGARAY BULACAN",
+      "Province": "NOVELETA",
       "Region": "PROVINCIAL"
     },
     {
       "RegionID": "173",
       "RegionType": "5",
       "Province": "NUEVA ECIJA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1453",
+      "RegionType": "5",
+      "Province": "NUEVA VALENCIA",
       "Region": "PROVINCIAL"
     },
     {
@@ -2512,6 +3514,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1408",
+      "RegionType": "5",
+      "Province": "OLANGAPO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "175",
       "RegionType": "5",
       "Province": "OLONGAPO",
@@ -2521,6 +3529,18 @@
       "RegionID": "276",
       "RegionType": "5",
       "Province": "OLONGAPO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1950",
+      "RegionType": "5",
+      "Province": "OMAR",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "853",
+      "RegionType": "5",
+      "Province": "OPOL",
       "Region": "PROVINCIAL"
     },
     {
@@ -2560,12 +3580,6 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "962",
-      "RegionType": "5",
-      "Province": "ORMOC LEYTE",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "750",
       "RegionType": "5",
       "Province": "OROQUIETA",
@@ -2588,6 +3602,18 @@
       "RegionType": "4",
       "Province": "ORTIGAS QC",
       "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1266",
+      "RegionType": "5",
+      "Province": "OSLOB",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1537",
+      "RegionType": "5",
+      "Province": "OTON",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "440",
@@ -2620,9 +3646,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1063",
+      "RegionType": "5",
+      "Province": "PAGBILAO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "837",
       "RegionType": "5",
       "Province": "PAGSANJAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1809",
+      "RegionType": "5",
+      "Province": "PAGSANJAN CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -2650,9 +3688,33 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1215",
+      "RegionType": "5",
+      "Province": "PALAYAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "487",
       "RegionType": "5",
       "Province": "PALO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1401",
+      "RegionType": "5",
+      "Province": "PALOMOLOK",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1506",
+      "RegionType": "5",
+      "Province": "PALOMPON",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1831",
+      "RegionType": "5",
+      "Province": "PAMBUJAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -2668,9 +3730,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1710",
+      "RegionType": "5",
+      "Province": "PANABO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "753",
       "RegionType": "5",
       "Province": "PANABO CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "985",
+      "RegionType": "5",
+      "Province": "PANAY",
       "Region": "PROVINCIAL"
     },
     {
@@ -2680,15 +3754,15 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "708",
+      "RegionID": "1274",
       "RegionType": "5",
-      "Province": "PANDI",
+      "Province": "PANDAN",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "935",
+      "RegionID": "708",
       "RegionType": "5",
-      "Province": "PANDI BULACAN",
+      "Province": "PANDI",
       "Region": "PROVINCIAL"
     },
     {
@@ -2704,10 +3778,16 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1023",
-      "RegionType": "4",
-      "Province": "PARAAQUE CITY",
-      "Region": "METRO MANILA"
+      "RegionID": "863",
+      "RegionType": "5",
+      "Province": "PANGLAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1065",
+      "RegionType": "5",
+      "Province": "PANIQUI",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "100",
@@ -2720,6 +3800,12 @@
       "RegionType": "4",
       "Province": "PARANAQUE CITY",
       "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1400",
+      "RegionType": "5",
+      "Province": "PARANG",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "102",
@@ -2752,6 +3838,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1263",
+      "RegionType": "5",
+      "Province": "PASSI CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "106",
       "RegionType": "4",
       "Province": "PATEROS",
@@ -2764,10 +3856,16 @@
       "Region": "METRO MANILA"
     },
     {
-      "RegionID": "936",
-      "RegionType": "4",
-      "Province": "PATEROS MANILA",
-      "Region": "METRO MANILA"
+      "RegionID": "862",
+      "RegionType": "5",
+      "Province": "PATNONGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "922",
+      "RegionType": "5",
+      "Province": "PATNONGON",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "442",
@@ -2779,6 +3877,12 @@
       "RegionID": "472",
       "RegionType": "5",
       "Province": "PILA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1195",
+      "RegionType": "5",
+      "Province": "PILAR",
       "Region": "PROVINCIAL"
     },
     {
@@ -2794,6 +3898,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1365",
+      "RegionType": "5",
+      "Province": "PLACER",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "414",
       "RegionType": "5",
       "Province": "PLARIDEL",
@@ -2806,9 +3916,33 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1018",
+      "RegionID": "1070",
+      "RegionType": "5",
+      "Province": "POLANGUI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1043",
+      "RegionType": "5",
+      "Province": "POLOMOLOK",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1117",
       "RegionType": "5",
       "Province": "PORAC",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1042",
+      "RegionType": "5",
+      "Province": "POTOTAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1813",
+      "RegionType": "5",
+      "Province": "POZZORRUBIO",
       "Region": "PROVINCIAL"
     },
     {
@@ -2816,6 +3950,12 @@
       "RegionType": "6",
       "Province": "PROVINCE",
       "Region": "REGION"
+    },
+    {
+      "RegionID": "992",
+      "RegionType": "5",
+      "Province": "PUERTO GALERA",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "491",
@@ -2830,21 +3970,9 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "882",
-      "RegionType": "5",
-      "Province": "PUERTO PRINCESACITY",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "493",
       "RegionType": "5",
       "Province": "PUERTO PRINSESA",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "890",
-      "RegionType": "5",
-      "Province": "PUERTO PRINSESA CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -2860,12 +3988,6 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "863",
-      "RegionType": "4",
-      "Province": "QUEZON CITY\r",
-      "Region": "METRO MANILA"
-    },
-    {
       "RegionID": "107",
       "RegionType": "4",
       "Province": "QUEZON CITY",
@@ -2878,9 +4000,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "988",
+      "RegionType": "4",
+      "Province": "QUIAPO",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1454",
+      "RegionType": "4",
+      "Province": "QUIAPO MANILA",
+      "Region": "METRO MANILA"
+    },
+    {
       "RegionID": "34",
       "RegionType": "5",
       "Province": "QUIRINO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1682",
+      "RegionType": "5",
+      "Province": "RAJAH BUAYAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -2938,9 +4078,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1849",
+      "RegionType": "5",
+      "Province": "SAGAY",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "252",
       "RegionType": "5",
       "Province": "SAGAY CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1860",
+      "RegionType": "5",
+      "Province": "SALCEDO",
       "Region": "PROVINCIAL"
     },
     {
@@ -2959,6 +4111,18 @@
       "RegionID": "53",
       "RegionType": "5",
       "Province": "SAMAR (WESTERN SAMAR)",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1081",
+      "RegionType": "4",
+      "Province": "SAMPALOC",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1612",
+      "RegionType": "5",
+      "Province": "SAN ANTONIO",
       "Region": "PROVINCIAL"
     },
     {
@@ -3004,13 +4168,49 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1076",
+      "RegionType": "5",
+      "Province": "SAN FERNANDO PAMPANGA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "978",
+      "RegionType": "5",
+      "Province": "SAN FRANCISCO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "858",
+      "RegionType": "5",
+      "Province": "SAN GUILLERMO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1284",
+      "RegionType": "5",
+      "Province": "SAN ILDEFONSO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1733",
+      "RegionType": "5",
+      "Province": "SAN ISIDRO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "462",
       "RegionType": "5",
       "Province": "SAN JOSE",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "888",
+      "RegionID": "1098",
+      "RegionType": "5",
+      "Province": "SAN JOSE CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1653",
       "RegionType": "5",
       "Province": "SAN JOSE DE BUENAVISTA",
       "Region": "PROVINCIAL"
@@ -3022,15 +4222,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1019",
+      "RegionID": "1142",
       "RegionType": "5",
-      "Province": "SAN JOSE DEL MONTE CITY",
+      "Province": "SAN JOSE DEL MONTE C",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1009",
+      "RegionID": "984",
       "RegionType": "5",
-      "Province": "SAN JOSE OCCIDENTAL MINDORO",
+      "Province": "SAN JOSE DEL MONTE CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -3049,6 +4249,18 @@
       "RegionID": "726",
       "RegionType": "5",
       "Province": "SAN LEONARDO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1221",
+      "RegionType": "5",
+      "Province": "SAN MANUEL",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "962",
+      "RegionType": "5",
+      "Province": "SAN MARCELINO",
       "Region": "PROVINCIAL"
     },
     {
@@ -3076,6 +4288,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1499",
+      "RegionType": "5",
+      "Province": "SAN NARCISO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "306",
       "RegionType": "5",
       "Province": "SAN NICOLAS",
@@ -3088,7 +4306,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1013",
+      "RegionID": "1049",
       "RegionType": "5",
       "Province": "SAN PABLO CITY",
       "Region": "PROVINCIAL"
@@ -3106,13 +4324,25 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "905",
+      "RegionID": "1138",
       "RegionType": "5",
-      "Province": "SAN PEDRO LAGUNA",
+      "Province": "SAN PEDRO CITY",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1017",
+      "RegionID": "1182",
+      "RegionType": "5",
+      "Province": "SAN RAFAEL",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1364",
+      "RegionType": "5",
+      "Province": "SAN REMIGIO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1998",
       "RegionType": "5",
       "Province": "SAN SIMON",
       "Region": "PROVINCIAL"
@@ -3121,6 +4351,18 @@
       "RegionID": "543",
       "RegionType": "5",
       "Province": "SAN VICENTE",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1647",
+      "RegionType": "5",
+      "Province": "SANCHEZ-MIRA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1086",
+      "RegionType": "5",
+      "Province": "SANTA ANA",
       "Region": "PROVINCIAL"
     },
     {
@@ -3136,21 +4378,39 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1505",
+      "RegionType": "5",
+      "Province": "SANTA LUCIA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "845",
       "RegionType": "5",
       "Province": "SANTA MARIA",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1044",
+      "RegionID": "1220",
+      "RegionType": "5",
+      "Province": "SANTA RITA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "870",
       "RegionType": "5",
       "Province": "SANTA ROSA",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1020",
+      "RegionID": "945",
       "RegionType": "5",
       "Province": "SANTA ROSA CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1253",
+      "RegionType": "5",
+      "Province": "SANTIAGO",
       "Region": "PROVINCIAL"
     },
     {
@@ -3166,6 +4426,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "993",
+      "RegionType": "5",
+      "Province": "SANTO TOMAS CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1428",
+      "RegionType": "5",
+      "Province": "SARA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "72",
       "RegionType": "5",
       "Province": "SARANGANI",
@@ -3178,9 +4450,45 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1580",
+      "RegionType": "5",
+      "Province": "SBFZ",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1610",
+      "RegionType": "5",
+      "Province": "SEN NINOY AQUINO",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "842",
       "RegionType": "5",
       "Province": "SIARGAO",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1191",
+      "RegionType": "5",
+      "Province": "SIASI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1571",
+      "RegionType": "5",
+      "Province": "SIBALOM",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1471",
+      "RegionType": "5",
+      "Province": "SIBONGA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "970",
+      "RegionType": "5",
+      "Province": "SIBULAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -3196,15 +4504,39 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1014",
+      "RegionID": "1845",
+      "RegionType": "5",
+      "Province": "SINDANGAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1836",
       "RegionType": "5",
       "Province": "SINILOAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1355",
+      "RegionType": "5",
+      "Province": "SIPALAY CITY",
       "Region": "PROVINCIAL"
     },
     {
       "RegionID": "54",
       "RegionType": "5",
       "Province": "SIQUIJOR",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1790",
+      "RegionType": "5",
+      "Province": "SITANGKAI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "913",
+      "RegionType": "5",
+      "Province": "SOCORRO",
       "Region": "PROVINCIAL"
     },
     {
@@ -3250,6 +4582,18 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1386",
+      "RegionType": "5",
+      "Province": "STA BARBARA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1495",
+      "RegionType": "5",
+      "Province": "STA CATALINA",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "577",
       "RegionType": "5",
       "Province": "STA CRUZ",
@@ -3286,7 +4630,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "996",
+      "RegionID": "904",
       "RegionType": "5",
       "Province": "STA ROSA CITY",
       "Region": "PROVINCIAL"
@@ -3298,21 +4642,15 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "884",
-      "RegionType": "5",
-      "Province": "STA. ROSA",
-      "Region": "PROVINCIAL"
-    },
-    {
-      "RegionID": "892",
-      "RegionType": "5",
-      "Province": "STA. ROSA CITY",
-      "Region": "PROVINCIAL"
-    },
-    {
       "RegionID": "317",
       "RegionType": "5",
       "Province": "STO TOMAS",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "938",
+      "RegionType": "5",
+      "Province": "STO TOMAS CITY",
       "Region": "PROVINCIAL"
     },
     {
@@ -3334,9 +4672,9 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "942",
+      "RegionID": "1242",
       "RegionType": "5",
-      "Province": "SUBIC BAY",
+      "Province": "SUBIC BAY FREEPORT Z",
       "Region": "PROVINCIAL"
     },
     {
@@ -3346,9 +4684,27 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1526",
+      "RegionType": "5",
+      "Province": "SUDIPEN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1903",
+      "RegionType": "5",
+      "Province": "SULOP",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "74",
       "RegionType": "5",
       "Province": "SULTAN KUDARAT",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "878",
+      "RegionType": "5",
+      "Province": "SULTAN NAGA DIMAPORO",
       "Region": "PROVINCIAL"
     },
     {
@@ -3388,7 +4744,7 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "1022",
+      "RegionID": "963",
       "RegionType": "5",
       "Province": "TAAL",
       "Region": "PROVINCIAL"
@@ -3412,7 +4768,13 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "975",
+      "RegionID": "952",
+      "RegionType": "5",
+      "Province": "TABUK CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1656",
       "RegionType": "5",
       "Province": "TACLOBAN",
       "Region": "PROVINCIAL"
@@ -3430,15 +4792,21 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1840",
+      "RegionType": "5",
+      "Province": "TACURONG",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "816",
       "RegionType": "5",
       "Province": "TACURONG CITY",
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "893",
+      "RegionID": "1141",
       "RegionType": "5",
-      "Province": "TAGAYTAGAY CITY",
+      "Province": "TAFT",
       "Region": "PROVINCIAL"
     },
     {
@@ -3463,6 +4831,18 @@
       "RegionID": "228",
       "RegionType": "5",
       "Province": "TAGBILARAN CITY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1926",
+      "RegionType": "5",
+      "Province": "TAGKAWAYAN",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1590",
+      "RegionType": "5",
+      "Province": "TAGOLOAN",
       "Region": "PROVINCIAL"
     },
     {
@@ -3502,6 +4882,12 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "935",
+      "RegionType": "5",
+      "Province": "TALIBON",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "757",
       "RegionType": "5",
       "Province": "TALISAY",
@@ -3536,6 +4922,18 @@
       "RegionType": "4",
       "Province": "TANAY",
       "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1978",
+      "RegionType": "5",
+      "Province": "TANDAG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1864",
+      "RegionType": "5",
+      "Province": "TANGUB CITY",
+      "Region": "PROVINCIAL"
     },
     {
       "RegionID": "391",
@@ -3586,10 +4984,34 @@
       "Region": "PROVINCIAL"
     },
     {
+      "RegionID": "1727",
+      "RegionType": "5",
+      "Province": "TAYSAN",
+      "Region": "PROVINCIAL"
+    },
+    {
       "RegionID": "312",
       "RegionType": "5",
       "Province": "TAYTAY",
       "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "864",
+      "RegionType": "4",
+      "Province": "TAYTAY RIZAL",
+      "Region": "METRO MANILA"
+    },
+    {
+      "RegionID": "1778",
+      "RegionType": "5",
+      "Province": "TAYUG",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1121",
+      "RegionType": "0",
+      "Province": "TERESA",
+      "Region": "[NOT SPECIFIED]"
     },
     {
       "RegionID": "447",
@@ -3610,15 +5032,39 @@
       "Region": "PROVINCIAL"
     },
     {
-      "RegionID": "852",
+      "RegionID": "1415",
       "RegionType": "5",
-      "Province": "TOLEDO",
+      "Province": "TOLEDO CITY",
       "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1372",
+      "RegionType": "4",
+      "Province": "TONDO",
+      "Region": "METRO MANILA"
     },
     {
       "RegionID": "313",
       "RegionType": "5",
       "Province": "TRECE MARTIRES",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1252",
+      "RegionType": "5",
+      "Province": "TRECE MARTIREZ",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1064",
+      "RegionType": "5",
+      "Province": "TUBA",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1843",
+      "RegionType": "5",
+      "Province": "TUBIGON",
       "Region": "PROVINCIAL"
     },
     {
@@ -3643,6 +5089,24 @@
       "RegionID": "638",
       "RegionType": "5",
       "Province": "TUMAUINI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1359",
+      "RegionType": "5",
+      "Province": "TUPI",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1066",
+      "RegionType": "5",
+      "Province": "TUY",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1683",
+      "RegionType": "5",
+      "Province": "UBAY",
       "Region": "PROVINCIAL"
     },
     {
@@ -3703,6 +5167,12 @@
       "RegionID": "560",
       "RegionType": "5",
       "Province": "VIGAN ILOCOS SUR",
+      "Region": "PROVINCIAL"
+    },
+    {
+      "RegionID": "1430",
+      "RegionType": "5",
+      "Province": "VIRAC",
       "Region": "PROVINCIAL"
     },
     {

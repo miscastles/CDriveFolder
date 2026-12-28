@@ -1,6 +1,34 @@
 {
-  "resp_code": "110",
-  "message": "Record not found",
-  "recordcount": "0",
-  "data": "None"
+  "resp_code": "200",
+  "message": "List of Particular",
+  "recordcount": "1",
+  "data": [
+    {
+      "ParticularID": "4",
+      "Name": "CASTLES PH",
+      "Address": "PASIG",
+      "Mobile": "09177289481",
+      "ContactPerson": "RONICO VILLAMEA",
+      "TelNo": "6325843540",
+      "Email": "RONICA@CASTECH.ASIA",
+      "Department": "-",
+      "Position": "-",
+      "EmploymentStatus": "0",
+      "IRIDNo": "0",
+      "IRNo": "-",
+      "TID": "-",
+      "MID": "-",
+      "IRStatus": "0",
+      "IRStatusDescription": "-",
+      "ClientID": "0",
+      "Region": "REGION",
+      "Province": "PROVINCE",
+      "ZoneID": "0",
+      "Zone": "-",
+      "ZRegion": "-",
+      "Area": "-",
+      "CityMunicipal": "-",
+      "Cluster": "-"
+    }
+  ]
 }

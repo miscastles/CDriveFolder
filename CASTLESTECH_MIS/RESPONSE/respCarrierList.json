@@ -1,7 +1,7 @@
 {
   "resp_code": "200",
   "message": "Carrier",
-  "recordcount": "10",
+  "recordcount": "9",
   "data": [
     {
       "ID": "30",
@@ -38,10 +38,6 @@
     {
       "ID": "47",
       "Description": "CITAS SIM"
-    },
-    {
-      "ID": "139",
-      "Description": "BPI TNS SIM"
     }
   ]
 }

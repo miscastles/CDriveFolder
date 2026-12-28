@@ -1,7 +1,7 @@
 {
   "resp_code": "200",
   "message": "List of Terminal Model",
-  "recordcount": "30",
+  "recordcount": "31",
   "data": [
     {
       "TerminalModelID": "30",
@@ -24,8 +24,8 @@
     {
       "TerminalModelID": "31",
       "Description": "S1E MINI2",
-      "TerminalTypeID": "3",
-      "TerminalTypeDescription": "ANDROID"
+      "TerminalTypeID": "24",
+      "TerminalTypeDescription": "S1EMINI-2"
     },
     {
       "TerminalModelID": "7",
@@ -92,6 +92,12 @@
       "Description": "S1FB-A",
       "TerminalTypeID": "20",
       "TerminalTypeDescription": "ANDROID BASE"
+    },
+    {
+      "TerminalModelID": "32",
+      "Description": "SOUND BOX",
+      "TerminalTypeID": "25",
+      "TerminalTypeDescription": "SOUND BOX"
     },
     {
       "TerminalModelID": "18",

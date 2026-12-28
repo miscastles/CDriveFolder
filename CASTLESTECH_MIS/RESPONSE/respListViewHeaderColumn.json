@@ -13,7 +13,7 @@
 },
 {
 "Field": "ID",
-"Width": "0",
+"Width": "60",
 "Title": "ID",
 "Align": "Left",
 "Visible": "True",
@@ -391,7 +391,7 @@
 },
 {
 "Field": "Name",
-"Width": "150",
+"Width": "210",
 "Title": "Merchant",
 "Align": "Left",
 "Visible": "True",
@@ -697,7 +697,7 @@
 },
 {
 "Field": "Merchant",
-"Width": "160",
+"Width": "210",
 "Title": "Merchant",
 "Align": "Left",
 "Visible": "True",
@@ -995,7 +995,7 @@
 },
 {
 "Field": "Schedule Date",
-"Width": "90",
+"Width": "110",
 "Title": "Schedule Date",
 "Align": "Left",
 "Visible": "True",
@@ -1184,7 +1184,7 @@
 },
 {
 "Field": "ReferenceNo",
-"Width": "130",
+"Width": "150",
 "Title": "Reference No",
 "Align": "Left",
 "Visible": "True",
@@ -1553,7 +1553,7 @@
 },
 {
 "Field": "TerminalID",
-"Width": "80",
+"Width": "90",
 "Title": "TerminalID",
 "Align": "Left",
 "Visible": "True",
@@ -1645,6 +1645,357 @@
 "Field": "ReasonIsInput",
 "Width": "0",
 "Title": "ReasonIsInput",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FSRMode",
+"Width": "120",
+"Title": "FSR Mode",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FunctionID",
+"Width": "120",
+"Title": "FunctionID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ZoneID",
+"Width": "90",
+"Title": "ZoneID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Cluster",
+"Width": "120",
+"Title": "Cluster",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Zone",
+"Width": "120",
+"Title": "Zone",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ZRegion",
+"Width": "120",
+"Title": "ZRegion",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Area",
+"Width": "120",
+"Title": "Area",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "CityMunicipal",
+"Width": "120",
+"Title": "City/Municipal",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Dependency",
+"Width": "120",
+"Title": "Dependency",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "StatusReason",
+"Width": "120",
+"Title": "Status Reason",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "AppVersion",
+"Width": "120",
+"Title": "App Version",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "AppCRC",
+"Width": "70",
+"Title": "App CRC",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TTotal",
+"Width": "80",
+"Title": "Total",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TCompleted",
+"Width": "80",
+"Title": "Completed",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TProcessing",
+"Width": "80",
+"Title": "Dispatch",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TPending",
+"Width": "80",
+"Title": "Pending",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TSuccess",
+"Width": "80",
+"Title": "Success",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TNegative",
+"Width": "80",
+"Title": "Negative",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ServiceStatusDescription",
+"Width": "120",
+"Title": "Service Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "TATStatus",
+"Width": "120",
+"Title": "TAT Status",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "DaysOverDue",
+"Width": "120",
+"Title": "Days OverDue",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "JobCount",
+"Width": "120",
+"Title": "Job Count",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Dispatcher",
+"Width": "160",
+"Title": "Dispatcher",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "HelpDesk",
+"Width": "160",
+"Title": "HelpDesk",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FieldEngineer",
+"Width": "160",
+"Title": "Field Engineer",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "IssueCategory",
+"Width": "160",
+"Title": "Issue Category",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "IssueDescription",
+"Width": "210",
+"Title": "Issue Description",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "RecommendedAction",
+"Width": "210",
+"Title": "Recommended Action",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "Receipt",
+"Width": "210",
+"Title": "Receipt",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ReceiptAmount",
+"Width": "90",
+"Title": "Amount",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "ReceiptRemarks",
+"Width": "210",
+"Title": "Remarks",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ReceiptDate",
+"Width": "120",
+"Title": "Receipt Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ExpensesID",
+"Width": "90",
+"Title": "ExpensesID",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ExpensesNo",
+"Width": "90",
+"Title": "ExpensesNo",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ExpensesDate",
+"Width": "120",
+"Title": "Expenses Date",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ExpensesType",
+"Width": "260",
+"Title": "Expenses Type",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "ExpensesAmount",
+"Width": "120",
+"Title": "Amount",
+"Align": "Right",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "{0:#,##0}"
+},
+{
+"Field": "ExpensesRemarks",
+"Width": "380",
+"Title": "Remarks",
+"Align": "Left",
+"Visible": "True",
+"AutoWidth": "False",
+"Format": "None"
+},
+{
+"Field": "FileName",
+"Width": "210",
+"Title": "FileName",
 "Align": "Left",
 "Visible": "True",
 "AutoWidth": "False",
